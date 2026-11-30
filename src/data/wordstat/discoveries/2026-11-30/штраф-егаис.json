@@ -1,0 +1,99 @@
+{
+  "seed": "штраф ЕГАИС",
+  "slug": "штраф-егаис",
+  "category": "intent",
+  "cluster": "egais",
+  "fetchedAt": "2026-11-30T14:46:11.875Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 19,
+  "phrases": [
+    {
+      "phrase": "штрафы егаис",
+      "count": 467
+    },
+    {
+      "phrase": "штраф без егаис",
+      "count": 159
+    },
+    {
+      "phrase": "штрафы егаис пиво",
+      "count": 140
+    },
+    {
+      "phrase": "штрафы пиво без егаис",
+      "count": 104
+    },
+    {
+      "phrase": "продажи без егаис штраф",
+      "count": 100
+    },
+    {
+      "phrase": "егаис какие штрафы",
+      "count": 83
+    },
+    {
+      "phrase": "продажа пива без егаис штраф",
+      "count": 83
+    },
+    {
+      "phrase": "егаис штраф ип",
+      "count": 70
+    },
+    {
+      "phrase": "штраф ип без егаис",
+      "count": 53
+    },
+    {
+      "phrase": "пиво без егаис штраф ип",
+      "count": 50
+    },
+    {
+      "phrase": "штрафы егаис пиво для ип",
+      "count": 47
+    },
+    {
+      "phrase": "штраф егаис алкоголь",
+      "count": 46
+    },
+    {
+      "phrase": "продажа пива без егаис штраф для ип",
+      "count": 39
+    },
+    {
+      "phrase": "какой штраф без егаис",
+      "count": 33
+    },
+    {
+      "phrase": "остатки егаис штрафы",
+      "count": 28
+    },
+    {
+      "phrase": "штрафы за нарушение егаис",
+      "count": 25
+    },
+    {
+      "phrase": "штрафы егаис лес",
+      "count": 24
+    },
+    {
+      "phrase": "штраф торговля без егаис",
+      "count": 16
+    },
+    {
+      "phrase": "штраф за отсутствие егаис",
+      "count": 11
+    }
+  ]
+}

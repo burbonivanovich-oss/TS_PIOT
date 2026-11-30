@@ -1,0 +1,43 @@
+{
+  "seed": "штраф за просрочку отчётности",
+  "slug": "штраф-за-просрочку-отч-тности",
+  "category": "intent",
+  "cluster": "otchetnost-edo",
+  "fetchedAt": "2026-11-30T14:46:10.885Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 5,
+  "phrases": [
+    {
+      "phrase": "штраф за просрочку отчетности",
+      "count": 247
+    },
+    {
+      "phrase": "штраф за просрочку сдачи отчетности",
+      "count": 62
+    },
+    {
+      "phrase": "как избежать штрафов за просрочку отчетности",
+      "count": 43
+    },
+    {
+      "phrase": "консультация юриста по штрафам за просрочку отчетности",
+      "count": 26
+    },
+    {
+      "phrase": "как снизить штраф за просрочку отчетности",
+      "count": 25
+    }
+  ]
+}
