@@ -1,0 +1,39 @@
+{
+  "seed": "признак способа расчёта в чеке",
+  "slug": "признак-способа-расч-та-в-чеке",
+  "category": "entity",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-02T11:52:58.679Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 4,
+  "phrases": [
+    {
+      "phrase": "признаки способов расчета в чеке",
+      "count": 458
+    },
+    {
+      "phrase": "признак способа расчета в кассовом чеке",
+      "count": 213
+    },
+    {
+      "phrase": "признак способа расчета в чеке 1с",
+      "count": 45
+    },
+    {
+      "phrase": "признак способа расчета в кассовом чеке 4",
+      "count": 23
+    }
+  ]
+}
