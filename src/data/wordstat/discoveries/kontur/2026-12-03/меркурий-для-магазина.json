@@ -1,0 +1,51 @@
+{
+  "seed": "Меркурий для магазина",
+  "slug": "меркурий-для-магазина",
+  "category": "audience",
+  "cluster": "merkuriy",
+  "fetchedAt": "2026-12-03T15:57:35.604Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 7,
+  "phrases": [
+    {
+      "phrase": "меркурий для магазина",
+      "count": 428
+    },
+    {
+      "phrase": "меркурий для розничных магазинов",
+      "count": 54
+    },
+    {
+      "phrase": "меркурий для магазина продуктов",
+      "count": 41
+    },
+    {
+      "phrase": "регистрация в меркурий для магазина",
+      "count": 31
+    },
+    {
+      "phrase": "меркурий для продуктового магазина",
+      "count": 27
+    },
+    {
+      "phrase": "вид объекта для меркурия магазин",
+      "count": 24
+    },
+    {
+      "phrase": "вид объекта в меркурии для розничного магазина",
+      "count": 12
+    }
+  ]
+}
