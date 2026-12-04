@@ -1,0 +1,59 @@
+{
+  "seed": "как зарегистрировать кассу в налоговой",
+  "slug": "как-зарегистрировать-кассу-в-налоговой",
+  "category": "intent",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-04T20:46:06.214Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "как зарегистрировать кассу в налоговой",
+      "count": 442
+    },
+    {
+      "phrase": "как зарегистрировать кассу в налоговой для ип",
+      "count": 108
+    },
+    {
+      "phrase": "как зарегистрировать кассу в налоговой лично",
+      "count": 71
+    },
+    {
+      "phrase": "как зарегистрировать онлайн кассу в налоговой",
+      "count": 69
+    },
+    {
+      "phrase": "как самостоятельно зарегистрировать кассу в налоговой",
+      "count": 46
+    },
+    {
+      "phrase": "как зарегистрировать кассу эвотор в налоговой",
+      "count": 30
+    },
+    {
+      "phrase": "как зарегистрировать новую кассу в налоговой",
+      "count": 20
+    },
+    {
+      "phrase": "как зарегистрировать кассу атол в налоговой",
+      "count": 16
+    },
+    {
+      "phrase": "как зарегистрировать облачную кассу в налоговой",
+      "count": 8
+    }
+  ]
+}

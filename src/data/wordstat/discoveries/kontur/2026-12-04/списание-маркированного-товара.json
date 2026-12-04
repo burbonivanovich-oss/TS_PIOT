@@ -1,0 +1,59 @@
+{
+  "seed": "списание маркированного товара",
+  "slug": "списание-маркированного-товара",
+  "category": "intent",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-04T20:46:37.038Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "списание маркированного товара",
+      "count": 727
+    },
+    {
+      "phrase": "списание в честном знаке маркированного товара",
+      "count": 179
+    },
+    {
+      "phrase": "1с списание маркированного товара",
+      "count": 95
+    },
+    {
+      "phrase": "акт списания маркированного товара",
+      "count": 56
+    },
+    {
+      "phrase": "списание маркированного товара эвотор",
+      "count": 23
+    },
+    {
+      "phrase": "сбис списание маркированного товара",
+      "count": 18
+    },
+    {
+      "phrase": "списание маркированного товара в 1с розница",
+      "count": 7
+    },
+    {
+      "phrase": "списание маркированных товаров ветис в 1с ут",
+      "count": 7
+    },
+    {
+      "phrase": "списание маркированного товара в производство",
+      "count": 5
+    }
+  ]
+}
