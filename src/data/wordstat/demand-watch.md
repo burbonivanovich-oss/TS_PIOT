@@ -1,6 +1,6 @@
 # Demand watch — спрос по кластерам (Wordstat)
 
-Сгенерирован 2026-11-30 скриптом `scripts/wordstat/demand-watch.mjs` по `keys.json` (lastFullUpdate: 2026-11-30).
+Сгенерирован 2026-12-07 скриптом `scripts/wordstat/demand-watch.mjs` по `keys.json` (lastFullUpdate: 2026-12-07).
 Кластеров: 9. Итого сигналов: 📈 12 · 🔁 0 · 🆕 34 · 📉 1.
 Интерпретирует и предлагает правки скилл `/demand-watch`.
 
