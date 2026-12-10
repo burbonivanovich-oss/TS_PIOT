@@ -1,0 +1,75 @@
+{
+  "seed": "маркировка бакалеи",
+  "slug": "маркировка-бакалеи",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-10T02:58:01.895Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 13,
+  "phrases": [
+    {
+      "phrase": "маркировка бакалеи",
+      "count": 904
+    },
+    {
+      "phrase": "бакалея маркировка честный знак",
+      "count": 190
+    },
+    {
+      "phrase": "бакалея сроки маркировки",
+      "count": 120
+    },
+    {
+      "phrase": "обязательная маркировка бакалеи",
+      "count": 49
+    },
+    {
+      "phrase": "этапы маркировки бакалеи",
+      "count": 47
+    },
+    {
+      "phrase": "маркировка бакалеи честный знак сроки",
+      "count": 31
+    },
+    {
+      "phrase": "бакалея подлежащая маркировке",
+      "count": 26
+    },
+    {
+      "phrase": "бакалея маркировка остатков",
+      "count": 22
+    },
+    {
+      "phrase": "маркировка бакалея что входит",
+      "count": 20
+    },
+    {
+      "phrase": "честный знак бакалея этапы маркировки",
+      "count": 13
+    },
+    {
+      "phrase": "эвотор маркировка бакалея",
+      "count": 12
+    },
+    {
+      "phrase": "маркировка бакалеи с 1 сентября",
+      "count": 11
+    },
+    {
+      "phrase": "оборудование для маркировки бакалеи",
+      "count": 10
+    }
+  ]
+}

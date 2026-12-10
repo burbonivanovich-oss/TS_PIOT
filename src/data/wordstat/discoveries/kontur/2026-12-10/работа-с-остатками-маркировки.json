@@ -1,0 +1,39 @@
+{
+  "seed": "работа с остатками маркировки",
+  "slug": "работа-с-остатками-маркировки",
+  "category": "intent",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-10T02:58:08.470Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 4,
+  "phrases": [
+    {
+      "phrase": "обучение работе с системой маркировки остатков",
+      "count": 26
+    },
+    {
+      "phrase": "программа для работы с маркировкой остатков",
+      "count": 25
+    },
+    {
+      "phrase": "консультация по работе с маркировкой остатков",
+      "count": 20
+    },
+    {
+      "phrase": "сервис для работы с маркировкой остатков",
+      "count": 15
+    }
+  ]
+}
