@@ -1,0 +1,63 @@
+{
+  "seed": "нужна ли касса для ИП",
+  "slug": "нужна-ли-касса-для-ип",
+  "category": "intent",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-11T05:49:35.282Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 10,
+  "phrases": [
+    {
+      "phrase": "нужна ли касса для ип",
+      "count": 982
+    },
+    {
+      "phrase": "нужна ли онлайн касса для ип",
+      "count": 281
+    },
+    {
+      "phrase": "нужна ли касса на патенте для ип",
+      "count": 199
+    },
+    {
+      "phrase": "нужна ли касса для ип на усн",
+      "count": 152
+    },
+    {
+      "phrase": "нужна ли касса для такси ип",
+      "count": 63
+    },
+    {
+      "phrase": "нужна ли касса для ип услуги",
+      "count": 57
+    },
+    {
+      "phrase": "нужна ли онлайн касса для ип такси",
+      "count": 45
+    },
+    {
+      "phrase": "нужна ли касса для ип на аусн",
+      "count": 43
+    },
+    {
+      "phrase": "нужна ли касса для ип на нпд",
+      "count": 40
+    },
+    {
+      "phrase": "обязательно ли нужна касса для ип",
+      "count": 18
+    }
+  ]
+}
