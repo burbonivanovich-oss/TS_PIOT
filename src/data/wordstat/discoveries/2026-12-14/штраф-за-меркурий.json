@@ -1,0 +1,79 @@
+{
+  "seed": "штраф за Меркурий",
+  "slug": "штраф-за-меркурий",
+  "category": "intent",
+  "cluster": "merkuriy",
+  "fetchedAt": "2026-12-14T20:15:31.696Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 14,
+  "phrases": [
+    {
+      "phrase": "штрафы за меркурий",
+      "count": 329
+    },
+    {
+      "phrase": "штрафы за всд меркурий",
+      "count": 51
+    },
+    {
+      "phrase": "какой штраф за меркурий",
+      "count": 44
+    },
+    {
+      "phrase": "штраф за отсутствие меркурия",
+      "count": 32
+    },
+    {
+      "phrase": "штрафы за нарушения меркурий",
+      "count": 27
+    },
+    {
+      "phrase": "штраф за меркурий для ип",
+      "count": 25
+    },
+    {
+      "phrase": "штрафы за работу без меркурия",
+      "count": 21
+    },
+    {
+      "phrase": "штрафы за систему меркурий",
+      "count": 18
+    },
+    {
+      "phrase": "штраф за продажу без меркурия",
+      "count": 17
+    },
+    {
+      "phrase": "штраф за непогашенный меркурий",
+      "count": 17
+    },
+    {
+      "phrase": "меркурий штрафы за неподтверждение",
+      "count": 14
+    },
+    {
+      "phrase": "штраф за работу без меркурия для ип",
+      "count": 10
+    },
+    {
+      "phrase": "штраф за непогашение всд в меркурии",
+      "count": 10
+    },
+    {
+      "phrase": "штраф за отсутствие меркурия у ип",
+      "count": 6
+    }
+  ]
+}

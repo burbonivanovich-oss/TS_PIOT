@@ -1,0 +1,83 @@
+{
+  "seed": "отказали в патенте",
+  "slug": "отказали-в-патенте",
+  "category": "problem",
+  "cluster": "nalogi",
+  "fetchedAt": "2026-12-14T20:15:48.511Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 15,
+  "phrases": [
+    {
+      "phrase": "отказали в патенте",
+      "count": 1869
+    },
+    {
+      "phrase": "отказали в выдаче патента",
+      "count": 425
+    },
+    {
+      "phrase": "отказали в патенте ип",
+      "count": 288
+    },
+    {
+      "phrase": "налоговая отказала в патенте",
+      "count": 273
+    },
+    {
+      "phrase": "почему отказывают в патенте",
+      "count": 261
+    },
+    {
+      "phrase": "могут ли отказать в патенте",
+      "count": 174
+    },
+    {
+      "phrase": "отказали в уменьшении патента",
+      "count": 171
+    },
+    {
+      "phrase": "отказали в получении патента",
+      "count": 103
+    },
+    {
+      "phrase": "налоговая отказала в уменьшении патента",
+      "count": 91
+    },
+    {
+      "phrase": "если отказали в патенте что делать",
+      "count": 74
+    },
+    {
+      "phrase": "могут ли отказать в выдаче патента",
+      "count": 52
+    },
+    {
+      "phrase": "почему налоговая отказывает в уменьшении патента",
+      "count": 33
+    },
+    {
+      "phrase": "в каком случае отказывают в патенте",
+      "count": 31
+    },
+    {
+      "phrase": "почему могут отказать в выдаче патента",
+      "count": 18
+    },
+    {
+      "phrase": "почему могут отказать в патенте ип",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "seed": "штраф за отсутствие ЭТрН",
+  "slug": "штраф-за-отсутствие-этрн",
+  "category": "problem",
+  "cluster": "logistika",
+  "fetchedAt": "2026-12-14T20:16:15.522Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 12,
+  "phrases": [
+    {
+      "phrase": "штраф за отсутствие этрн",
+      "count": 533
+    },
+    {
+      "phrase": "штрафы за отсутствие этрн с 1",
+      "count": 133
+    },
+    {
+      "phrase": "штрафы за отсутствие этрн с 1 сентября",
+      "count": 88
+    },
+    {
+      "phrase": "штрафы за отсутствие этрн 2026",
+      "count": 82
+    },
+    {
+      "phrase": "штраф за отсутствие этрн с 01.09 2026",
+      "count": 61
+    },
+    {
+      "phrase": "какие штрафы за отсутствие этрн",
+      "count": 58
+    },
+    {
+      "phrase": "штрафы за отсутствие этрн с 1 марта",
+      "count": 47
+    },
+    {
+      "phrase": "консультация по штрафам за отсутствие этрн",
+      "count": 11
+    },
+    {
+      "phrase": "штраф грузоотправителю за отсутствие этрн",
+      "count": 10
+    },
+    {
+      "phrase": "штраф за отсутствие этрн с 01.03 2027",
+      "count": 10
+    },
+    {
+      "phrase": "есть ли штрафы за отсутствие этрн",
+      "count": 10
+    },
+    {
+      "phrase": "штраф водителю за отсутствие этрн",
+      "count": 9
+    }
+  ]
+}
