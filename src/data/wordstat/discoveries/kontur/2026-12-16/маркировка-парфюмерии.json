@@ -1,0 +1,83 @@
+{
+  "seed": "маркировка парфюмерии",
+  "slug": "маркировка-парфюмерии",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-16T05:55:31.233Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 15,
+  "phrases": [
+    {
+      "phrase": "маркировка парфюмерии",
+      "count": 763
+    },
+    {
+      "phrase": "маркировка парфюмерии честный",
+      "count": 229
+    },
+    {
+      "phrase": "маркировка парфюмерии честный знак",
+      "count": 229
+    },
+    {
+      "phrase": "маркировка косметика и парфюмерия",
+      "count": 66
+    },
+    {
+      "phrase": "парфюмерия сроки маркировки",
+      "count": 53
+    },
+    {
+      "phrase": "парфюмерия обязательная маркировка",
+      "count": 51
+    },
+    {
+      "phrase": "оборудование для маркировки парфюмерии",
+      "count": 43
+    },
+    {
+      "phrase": "услуги по маркировке парфюмерии",
+      "count": 38
+    },
+    {
+      "phrase": "консультация по маркировке парфюмерии",
+      "count": 33
+    },
+    {
+      "phrase": "парфюмерия подлежащая маркировке",
+      "count": 20
+    },
+    {
+      "phrase": "маркировка парфюмерии нужна",
+      "count": 13
+    },
+    {
+      "phrase": "консультация по маркировке парфюмерии честный знак",
+      "count": 8
+    },
+    {
+      "phrase": "проверка подлинности парфюмерии по коду маркировки",
+      "count": 7
+    },
+    {
+      "phrase": "оборудование для маркировки парфюмерии честный знак",
+      "count": 6
+    },
+    {
+      "phrase": "маркировка остатков парфюмерии сроки",
+      "count": 5
+    }
+  ]
+}
