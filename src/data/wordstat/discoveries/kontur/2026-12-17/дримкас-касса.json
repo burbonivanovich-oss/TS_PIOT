@@ -1,0 +1,59 @@
+{
+  "seed": "Дримкас касса",
+  "slug": "дримкас-касса",
+  "category": "system",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-17T18:31:45.963Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "касса дримкас",
+      "count": 785
+    },
+    {
+      "phrase": "касса дримкас ф",
+      "count": 160
+    },
+    {
+      "phrase": "онлайн касса дримкас",
+      "count": 28
+    },
+    {
+      "phrase": "дримкас касса личный кабинет",
+      "count": 16
+    },
+    {
+      "phrase": "обновление кассы дримкас",
+      "count": 10
+    },
+    {
+      "phrase": "как добавить товар в кассу дримкас",
+      "count": 8
+    },
+    {
+      "phrase": "дримкас кассы купить",
+      "count": 8
+    },
+    {
+      "phrase": "разрешительный режим на кассе дримкас ф",
+      "count": 5
+    },
+    {
+      "phrase": "перечеркнутое пустое облако на кассе дримкас",
+      "count": 5
+    }
+  ]
+}
