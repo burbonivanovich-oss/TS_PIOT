@@ -1,0 +1,91 @@
+{
+  "seed": "маркировка бакалеи",
+  "slug": "маркировка-бакалеи",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-20T17:18:00.414Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 17,
+  "phrases": [
+    {
+      "phrase": "маркировка бакалеи",
+      "count": 973
+    },
+    {
+      "phrase": "маркировка бакалеи честный знак",
+      "count": 227
+    },
+    {
+      "phrase": "бакалея сроки маркировки",
+      "count": 118
+    },
+    {
+      "phrase": "обязательная маркировка бакалеи",
+      "count": 70
+    },
+    {
+      "phrase": "бакалея этапы маркировки",
+      "count": 37
+    },
+    {
+      "phrase": "оборудование для маркировки бакалеи",
+      "count": 26
+    },
+    {
+      "phrase": "бакалея подлежащая маркировке",
+      "count": 23
+    },
+    {
+      "phrase": "маркировка остатков бакалеи",
+      "count": 22
+    },
+    {
+      "phrase": "консультация по маркировке бакалеи",
+      "count": 21
+    },
+    {
+      "phrase": "маркировка бакалея что входит",
+      "count": 20
+    },
+    {
+      "phrase": "маркировка бакалеи честный знак сроки",
+      "count": 20
+    },
+    {
+      "phrase": "маркировка бакалеи с 1 сентября",
+      "count": 14
+    },
+    {
+      "phrase": "услуги по маркировке бакалеи честный знак",
+      "count": 12
+    },
+    {
+      "phrase": "консультация по маркировке бакалеи честный знак",
+      "count": 11
+    },
+    {
+      "phrase": "честный знак бакалея этапы маркировки",
+      "count": 11
+    },
+    {
+      "phrase": "эвотор маркировка бакалея",
+      "count": 8
+    },
+    {
+      "phrase": "производитель бакалеи видео уроки по маркировке",
+      "count": 6
+    }
+  ]
+}
