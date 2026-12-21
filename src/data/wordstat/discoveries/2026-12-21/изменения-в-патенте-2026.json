@@ -1,0 +1,71 @@
+{
+  "seed": "изменения в патенте 2026",
+  "slug": "изменения-в-патенте-2026",
+  "category": "intent",
+  "cluster": "nalogi",
+  "fetchedAt": "2026-12-21T11:25:34.512Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 12,
+  "phrases": [
+    {
+      "phrase": "изменения патента в 2026 году",
+      "count": 779
+    },
+    {
+      "phrase": "патент в 2026 году какие изменения",
+      "count": 439
+    },
+    {
+      "phrase": "ип на патенте в 2026 году изменения",
+      "count": 316
+    },
+    {
+      "phrase": "изменения для ип на патенте в 2026",
+      "count": 301
+    },
+    {
+      "phrase": "изменение по патенту в 2026",
+      "count": 208
+    },
+    {
+      "phrase": "налоговые изменения в 2026 патент",
+      "count": 43
+    },
+    {
+      "phrase": "патент в 2026 год изменения лимит",
+      "count": 40
+    },
+    {
+      "phrase": "изменения патента в 2026 законодательство",
+      "count": 30
+    },
+    {
+      "phrase": "налоговые изменения в 2026 году патент",
+      "count": 29
+    },
+    {
+      "phrase": "изменение стоимости патента в 2026",
+      "count": 28
+    },
+    {
+      "phrase": "усн и патент в 2026 году изменения",
+      "count": 11
+    },
+    {
+      "phrase": "изменения в миграционной политике 2026 получение патента",
+      "count": 5
+    }
+  ]
+}

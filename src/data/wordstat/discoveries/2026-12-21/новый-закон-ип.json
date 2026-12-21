@@ -1,0 +1,95 @@
+{
+  "seed": "новый закон ИП",
+  "slug": "новый-закон-ип",
+  "category": "intent",
+  "cluster": "zakonodatelstvo",
+  "fetchedAt": "2026-12-21T11:25:30.660Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 18,
+  "phrases": [
+    {
+      "phrase": "новые законы для ип",
+      "count": 584
+    },
+    {
+      "phrase": "новый закон ип 2026",
+      "count": 158
+    },
+    {
+      "phrase": "новые законы для ип в 2027",
+      "count": 64
+    },
+    {
+      "phrase": "новые законы 2025 для ип",
+      "count": 48
+    },
+    {
+      "phrase": "новый закон для ип усн",
+      "count": 42
+    },
+    {
+      "phrase": "новые законы для ип с 2027 года",
+      "count": 41
+    },
+    {
+      "phrase": "новые законы про ип",
+      "count": 39
+    },
+    {
+      "phrase": "какие новые законы для ип",
+      "count": 35
+    },
+    {
+      "phrase": "новый закон по налогам для ип",
+      "count": 32
+    },
+    {
+      "phrase": "новый закон о патенте для ип",
+      "count": 24
+    },
+    {
+      "phrase": "самозанятый и ип новый закон",
+      "count": 24
+    },
+    {
+      "phrase": "новые законы для ип в 2026 году",
+      "count": 18
+    },
+    {
+      "phrase": "изменение новое закон ип",
+      "count": 14
+    },
+    {
+      "phrase": "новый закон ип ндс",
+      "count": 14
+    },
+    {
+      "phrase": "с 1 октября ип новый закон",
+      "count": 11
+    },
+    {
+      "phrase": "новый закон о налогах 2026 для ип",
+      "count": 9
+    },
+    {
+      "phrase": "новый закон для ип о налогах 2027",
+      "count": 8
+    },
+    {
+      "phrase": "новый налоговый закон 2026 для ип",
+      "count": 8
+    }
+  ]
+}
