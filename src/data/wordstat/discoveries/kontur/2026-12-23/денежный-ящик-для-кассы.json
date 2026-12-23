@@ -1,0 +1,51 @@
+{
+  "seed": "денежный ящик для кассы",
+  "slug": "денежный-ящик-для-кассы",
+  "category": "entity",
+  "cluster": "oborudovanie",
+  "fetchedAt": "2026-12-23T19:39:03.588Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 7,
+  "phrases": [
+    {
+      "phrase": "денежный ящик для кассы",
+      "count": 488
+    },
+    {
+      "phrase": "денежный ящик для кассы купить",
+      "count": 134
+    },
+    {
+      "phrase": "замок для денежного ящика кассы",
+      "count": 73
+    },
+    {
+      "phrase": "купить денежный ящик для кассы б у",
+      "count": 21
+    },
+    {
+      "phrase": "денежный ящик для кассы атол",
+      "count": 19
+    },
+    {
+      "phrase": "денежный ящик для кассы авито",
+      "count": 12
+    },
+    {
+      "phrase": "денежный ящик для кассы эвотор",
+      "count": 8
+    }
+  ]
+}
