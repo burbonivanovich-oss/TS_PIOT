@@ -9,6 +9,7 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Picture from '../components/Picture.astro';
 import Header from '../components/Header.astro';
+import TaskRouter from '../components/TaskRouter.astro';
 import {
 	CATEGORIES,
 	SITE_TITLE,
@@ -17,7 +18,10 @@ import {
 	SIDEBAR_BANNER,
 } from '../consts';
 import { CPA_BANNERS, CATEGORY_DEFAULT_CPA, ARTICLE_PAID_FALLBACK, PRODUCT_CATALOG } from '../data/cpa-banners';
+import offerRegistry from '../data/offer-registry.json';
+import ordErids from '../data/ord-erids.json';
 import { articleCpa } from '../utils/article-cpa.mjs';
+import { routeArticle } from '../utils/offer-routing.mjs';
 import { faqPageJsonLd } from '../utils/article-faq.mjs';
 import { articleProductEntry } from '../utils/article-product-entry.mjs';
 import { tagSlug } from '../utils/tags';
@@ -149,6 +153,11 @@ const cpaBanner = CPA_BANNERS[cpaBannerId] ?? CPA_BANNERS['default-ts-piot'];
    розничных офферов с действующим erid. Первичный внешний CTA не меняется;
    ссылка без data-cpa-* не считается CPA-кликом и не шлёт событий. */
 const productPath = articleProductEntry(cpaBannerId, { catalog: PRODUCT_CATALOG, banners: CPA_BANNERS });
+/* Пилот «задача читателя»: в режиме router прежние CPA-блоки страницы
+   не выводятся, вместо них работает один TaskRouter после тела статьи. */
+const route = currentSlug
+	? routeArticle(currentSlug, { registry: offerRegistry, erids: ordErids })
+	: { mode: 'legacy' as const };
 
 const catAccent =
 	primaryCategory === 'ts-piot' ? '#111' :
@@ -283,7 +292,7 @@ const shareTitle = encodeURIComponent(title);
 
 					<!-- Врезка в середину текста: тот же платный оффер. Переносится
 					     скриптом (utils/inline-offer.mjs), если в статье нет своей. -->
-					{cpaBanner.erid && (
+					{(route.mode !== 'router' && cpaBanner.erid) && (
 						<template id="inline-offer">
 							<div class="cpa-block cpa-block--inline" data-pagefind-ignore data-cpa-placement="inline">
 								<div class="cpa-visual" style={`background:${cpaBanner.visual.bg}`}>
@@ -312,6 +321,9 @@ const shareTitle = encodeURIComponent(title);
 					)}
 
 					<!-- CPA врезка -->
+					{route.mode === 'router' ? (
+						<TaskRouter route={route} slug={currentSlug ?? ''} />
+					) : (
 					<div class="cpa-block" data-pagefind-ignore>
 						<div class="cpa-visual" style={`background:${cpaBanner.visual.bg}`}>
 							<span class:list={["cpa-visual-letter", { "is-long": cpaBanner.visual.abbrev.length >= 4 }]}>{cpaBanner.visual.abbrev}</span>
@@ -342,6 +354,7 @@ const shareTitle = encodeURIComponent(title);
 							<div class="cpa-erid">Реклама · erid: {cpaBanner.erid}</div>
 						)}
 					</div>
+					)}
 
 					<!-- Второй CPA-баннер в подвале убран: задача inline-врезки
 					     <CpaCallout> внутри тела статьи (см. content-writer.md).

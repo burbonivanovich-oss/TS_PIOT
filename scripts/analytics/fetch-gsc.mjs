@@ -14,12 +14,18 @@
 // Запись: src/data/analytics/gsc.json
 //   { fetchedAt, days, byPage: { "/blog/...": { clicks, impressions, position, ctr } } }
 
-import { writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  classifyFailure,
+  recordSourceOutcome,
+  writeJsonAtomic,
+} from './lib/source-status.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT_DIR = join(ROOT, 'src', 'data', 'analytics');
+const OUT_DIR = process.env.ANALYTICS_DIR
+  ? resolve(process.env.ANALYTICS_DIR)
+  : join(ROOT, 'src', 'data', 'analytics');
 const OUT_FILE = join(OUT_DIR, 'gsc.json');
 
 const CLIENT_ID = process.env.GSC_CLIENT_ID || '';
@@ -29,14 +35,33 @@ const SITE_URL = process.env.GSC_SITE_URL || '';
 const DAYS = parseInt(process.env.DAYS || '28', 10);
 const DRY_RUN = process.env.DRY_RUN === '1';
 
-if (!SITE_URL) {
-  console.error('GSC_SITE_URL не задан (например "https://etiketka-media.ru/" или "sc-domain:etiketka-media.ru")');
+function recordFailure(details) {
+  if (DRY_RUN) return;
+  try {
+    recordSourceOutcome(OUT_DIR, 'gsc', { ok: false, error: classifyFailure(details) });
+  } catch (error) {
+    console.error(`Не удалось обновить статус источника: ${error.message}`);
+  }
+}
+
+function fail(details, message) {
+  console.error(message);
+  recordFailure(details);
   process.exit(1);
 }
 
+if (!SITE_URL) {
+  fail(
+    { envMissing: 'GSC_SITE_URL' },
+    'GSC_SITE_URL не задан (например "https://etiketka-media.ru/" или "sc-domain:etiketka-media.ru")',
+  );
+}
+
 if (!DRY_RUN && (!CLIENT_ID || !CLIENT_SECRET || !REFRESH_TOKEN)) {
-  console.error('Нужны GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN. Гайд: docs/analytics.md');
-  process.exit(1);
+  fail(
+    { envMissing: 'GSC_CLIENT_ID/GSC_CLIENT_SECRET/GSC_REFRESH_TOKEN' },
+    'Нужны GSC_CLIENT_ID, GSC_CLIENT_SECRET, GSC_REFRESH_TOKEN. Гайд: docs/analytics.md',
+  );
 }
 
 const today = new Date();
@@ -66,7 +91,12 @@ async function getAccessToken() {
     }),
   });
   const text = await res.text();
-  if (!res.ok) throw new Error(`OAuth refresh ${res.status}: ${text.slice(0, 400)}`);
+  if (!res.ok) {
+    const error = new Error(`OAuth refresh ${res.status}: ${text.slice(0, 400)}`);
+    error.httpStatus = res.status;
+    error.bodyText = text;
+    throw error;
+  }
   return JSON.parse(text).access_token;
 }
 
@@ -83,18 +113,34 @@ async function searchAnalytics(accessToken, body) {
     body: JSON.stringify(body),
   });
   const text = await res.text();
-  if (!res.ok) throw new Error(`GSC API ${res.status}: ${text.slice(0, 400)}`);
+  if (!res.ok) {
+    const error = new Error(`GSC API ${res.status}: ${text.slice(0, 400)}`);
+    error.httpStatus = res.status;
+    error.bodyText = text;
+    throw error;
+  }
   return JSON.parse(text);
 }
 
-const accessToken = await getAccessToken();
-
-const data = await searchAnalytics(accessToken, {
-  startDate: fmt(startDate),
-  endDate: fmt(today),
-  dimensions: ['page'],
-  rowLimit: 5000,
-});
+let accessToken;
+let data;
+try {
+  accessToken = await getAccessToken();
+  data = await searchAnalytics(accessToken, {
+    startDate: fmt(startDate),
+    endDate: fmt(today),
+    dimensions: ['page'],
+    rowLimit: 5000,
+  });
+} catch (error) {
+  fail(
+    {
+      httpStatus: error?.httpStatus,
+      bodyText: `${error?.message || error} ${error?.cause?.code || ''}`,
+    },
+    `GSC: сбой запроса — ${error?.message || error}`,
+  );
+}
 
 const byPage = {};
 let totalClicks = 0;
@@ -119,21 +165,29 @@ for (const row of data.rows || []) {
   totalImpr += row.impressions;
 }
 
-mkdirSync(OUT_DIR, { recursive: true });
-writeFileSync(
-  OUT_FILE,
-  JSON.stringify(
-    {
-      fetchedAt: today.toISOString(),
-      days: DAYS,
-      siteUrl: SITE_URL,
-      totals: { pages: Object.keys(byPage).length, clicks: totalClicks, impressions: totalImpr },
-      byPage,
+const payload = {
+  fetchedAt: today.toISOString(),
+  days: DAYS,
+  siteUrl: SITE_URL,
+  totals: { pages: Object.keys(byPage).length, clicks: totalClicks, impressions: totalImpr },
+  byPage,
+};
+
+writeJsonAtomic(OUT_FILE, payload);
+
+try {
+  recordSourceOutcome(OUT_DIR, 'gsc', {
+    ok: true,
+    coverage: {
+      date1: fmt(startDate),
+      date2: fmt(today),
+      rows: Object.keys(byPage).length,
+      complete: true,
     },
-    null,
-    2,
-  ),
-);
+  });
+} catch (error) {
+  console.error(`Не удалось обновить статус источника: ${error.message}`);
+}
 
 console.log(`Готово. Страниц с трафиком: ${Object.keys(byPage).length}, кликов: ${totalClicks}, показов: ${totalImpr}`);
 console.log(`Записано в ${OUT_FILE}`);

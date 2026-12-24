@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "_comment": "Реестр предложений (ТЗ монетизации 12.12.2026, раздел 03). Предложение показывается в пилоте сценариев только со status=active, действующим erid и reviewBy не раньше даты сборки. Статус active ставится после сверки кабинета партнёра: ссылка закреплена за владельцем, продукт активен, условия для сценария проверены. Пилот включается полем pilot.enabled.",
+  "pilot": {
+    "enabled": false,
+    "startedAt": null,
+    "variant": "task-router",
+    "slugs": [
+      "2026-06-24-snyatie-kkt-s-ucheta",
+      "2026-05-03-markirovka-konservov-2026",
+      "2026-05-28-ts-piot-1c",
+      "2026-06-09-kto-ne-nuzhen-ts-piot",
+      "2026-05-25-140-fz-epd-perehod-msb",
+      "2026-06-09-kassa-dlya-kafe-2026"
+    ]
+  },
+  "offers": {
+    "kontur-ofd": { "partnerId": "kontur", "scenario": "Новая касса или замена кассы: договор ОФД", "restrictions": "Проверить, начисляется ли вознаграждение при смене ОФД у существующего клиента", "destination": "cpa-banners.ts → kontur-ofd.ctaHref", "status": "unverified", "checkedAt": null, "termsSource": "https://kontur.ru/partnership/online/rules", "reviewBy": null },
+    "kontur-markirovka": { "partnerId": "kontur", "scenario": "Запуск учёта маркировки: производитель, импортёр, розница", "restrictions": "Проверить, для какой роли и масштаба бизнеса применим тариф", "destination": "cpa-banners.ts → kontur-markirovka.ctaHref", "status": "unverified", "checkedAt": null, "termsSource": "https://kontur.ru/partnership/online/rules", "reviewBy": null },
+    "ts-piot-provider": { "partnerId": "kontur", "scenario": "Подключение ТС ПИоТ к существующей кассе", "restrictions": "Показывать в сценарии 1С только при документированной интеграции", "destination": "cpa-banners.ts → ts-piot-provider.ctaHref", "status": "unverified", "checkedAt": null, "termsSource": null, "reviewBy": null },
+    "diadoc-logistika": { "partnerId": "kontur", "scenario": "Электронные перевозочные документы (ЭПД, ЭТрН)", "restrictions": "Проверить роль клиента и оплачиваемый продукт", "destination": "cpa-banners.ts → diadoc-logistika.ctaHref", "status": "unverified", "checkedAt": null, "termsSource": "https://kontur.ru/partnership/online/rules", "reviewBy": null },
+    "kontur-market": { "partnerId": "kontur", "scenario": "Касса и товарный учёт для кафе и магазина", "restrictions": "Проверить поддержку конфигурации и тарифа", "destination": "cpa-banners.ts → kontur-market.ctaHref", "status": "unverified", "checkedAt": null, "termsSource": "https://kontur.ru/partnership/online/rules", "reviewBy": null }
+  }
+}

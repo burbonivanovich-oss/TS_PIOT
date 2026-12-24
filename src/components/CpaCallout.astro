@@ -6,6 +6,9 @@
 // «Реклама · erid: …». Без erid — рендерится как
 // информационный блок без маркировки рекламы.
 import { CPA_BANNERS } from '../data/cpa-banners';
+import offerRegistry from '../data/offer-registry.json';
+import ordErids from '../data/ord-erids.json';
+import { suppressLegacyCpa } from '../utils/offer-routing.mjs';
 
 interface Props {
 	/** id баннера из src/data/cpa-banners.ts */
@@ -24,9 +27,16 @@ if (!banner) {
 }
 
 const isAd = !!banner?.erid;
+
+/* В режиме пилота «задача читателя» врезки в тексте не выводятся:
+   единственный рекламный блок страницы живёт внутри TaskRouter. */
+const pageSlug = Astro.url.pathname.match(/\/blog\/([^/]+)\/?$/)?.[1] ?? null;
+const suppressed = pageSlug
+	? suppressLegacyCpa(pageSlug, { registry: offerRegistry, erids: ordErids })
+	: false;
 ---
 
-{banner && (
+{banner && !suppressed && (
 	<div class={`cpa-block ${className ?? ''}`} data-pagefind-ignore data-cpa-placement="inline">
 		<div class="cpa-visual" style={`background:${banner.visual.bg}`}>
 			<span class="cpa-visual-letter">{banner.visual.abbrev}</span>

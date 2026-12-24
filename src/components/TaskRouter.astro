@@ -1,0 +1,237 @@
+---
+// Блок «задача читателя»: вопрос и ветки-инструкции на нативных <details>.
+// Работает без JavaScript; реклама выводится только в тех ветках, где
+// маршрутизация разрешила предложение (offer не null).
+import { slug as ghSlug } from 'github-slugger';
+import { CPA_BANNERS } from '../data/cpa-banners';
+import { u } from '../utils/url';
+
+interface Branch {
+	intent: string;
+	label: string;
+	next: string;
+	section?: string;
+	article?: string;
+	offer: string | null;
+}
+
+interface Props {
+	route: {
+		variant: string;
+		question: string;
+		branches: Branch[];
+	};
+	slug: string;
+}
+
+const { route, slug } = Astro.props;
+---
+
+<section class="task-router" data-pagefind-ignore data-task-router={slug}>
+	<h2 class="tr-question">{route.question}</h2>
+	<p class="tr-hint">Выберите свой случай — покажем следующий шаг.</p>
+
+	{route.branches.map((branch) => {
+		const banner = branch.offer ? CPA_BANNERS[branch.offer] : null;
+		const href = branch.section
+			? `#${ghSlug(branch.section)}`
+			: branch.article
+				? u(`/blog/${branch.article}/`)
+				: null;
+		const linkLabel = branch.section ? 'Перейти к разделу' : 'Открыть инструкцию';
+		return (
+			<details class="tr-branch">
+				<summary>{branch.label}</summary>
+				<div class="tr-body">
+					<p class="tr-next-text">{branch.next}</p>
+					{href && (
+						<a class="tr-next-link" href={href}>{linkLabel} →</a>
+					)}
+					{banner && (
+						<div class="cpa-block tr-offer">
+							<div class="cpa-visual" style={`background:${banner.visual.bg}`}>
+								<span class="cpa-visual-letter">{banner.visual.abbrev}</span>
+							</div>
+							<div class="cpa-body">
+								<div class="cpa-eyebrow">{banner.eyebrow}</div>
+								<div class="cpa-title">{banner.title}</div>
+								<p class="cpa-desc">{banner.description}</p>
+							</div>
+							<div class="cpa-action">
+								<a
+									href={banner.ctaHref}
+									class="cpa-btn"
+									data-cpa-id={banner.id}
+									data-cpa-placement="decision"
+									data-cpa-variant={route.variant}
+									data-cpa-intent={branch.intent}
+									target={banner.ctaHref.startsWith('http') ? '_blank' : undefined}
+									rel="noopener noreferrer sponsored"
+								>
+									{banner.cta}
+								</a>
+							</div>
+							{banner.erid && (
+								<div class="cpa-erid">Реклама · erid: {banner.erid}</div>
+							)}
+						</div>
+					)}
+				</div>
+			</details>
+		);
+	})}
+</section>
+
+<!-- Трекинг кликов уже инициализирует BlogPost (initCpaTracking на странице
+     статьи), поэтому отдельный клиентский скрипт здесь не нужен. -->
+<style is:inline>
+	.task-router {
+		margin: 2.5rem 0;
+		max-width: 100%;
+		box-sizing: border-box;
+	}
+	.tr-question {
+		margin: 0 0 0.4rem;
+		font-size: 1.4rem;
+		line-height: 1.25;
+		color: var(--dark, #111);
+	}
+	.tr-hint {
+		margin: 0 0 1rem;
+		font-size: 0.92rem;
+		color: var(--ink-3, #666);
+	}
+	.tr-branch {
+		box-sizing: border-box;
+		border: 2px solid var(--dark, #111);
+		background: #fff;
+	}
+	.tr-branch + .tr-branch { margin-top: -2px; }
+	.tr-branch summary {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		padding: 0.8rem 1rem;
+		font-weight: 700;
+		line-height: 1.3;
+		color: var(--dark, #111);
+		cursor: pointer;
+		list-style: none;
+	}
+	.tr-branch summary::-webkit-details-marker { display: none; }
+	.tr-branch summary::after {
+		content: '+';
+		flex: 0 0 auto;
+		font-size: 1.2rem;
+		color: var(--pink, #9E2B4F);
+	}
+	.tr-branch[open] summary {
+		background: var(--sand-l, #F6F4EE);
+		border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+	}
+	.tr-branch[open] summary::after { content: '−'; }
+	.tr-branch summary:focus-visible {
+		outline: 2px solid var(--pink, #9E2B4F);
+		outline-offset: -2px;
+	}
+	.tr-body {
+		min-width: 0;
+		padding: 1rem;
+	}
+	.tr-next-text {
+		margin: 0 0 0.6rem;
+		font-size: 0.95rem;
+		line-height: 1.55;
+		color: var(--ink-2, #3a3a3a);
+	}
+	.tr-next-link {
+		display: inline-block;
+		color: var(--pink, #9E2B4F);
+		font-weight: 700;
+		text-decoration: underline;
+		text-underline-offset: 2px;
+	}
+	.tr-next-link:hover { color: var(--pink-dark, #7d2240); }
+
+	/* Рекламная карточка внутри ветки: та же разметка, что у CpaCallout,
+	   но одной колонкой — блок не должен давать горизонтальную прокрутку
+	   даже на ширине 360 px. */
+	.tr-offer {
+		display: grid;
+		grid-template-columns: 1fr;
+		box-sizing: border-box;
+		max-width: 100%;
+		margin: 1rem 0 0;
+		border: 2px solid var(--dark, #111);
+		overflow: hidden;
+	}
+	.tr-offer .cpa-visual {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 56px;
+		color: #fff;
+	}
+	.tr-offer .cpa-visual-letter {
+		font-family: 'Bebas Neue', sans-serif;
+		font-size: 2rem;
+		letter-spacing: 0.04em;
+	}
+	.tr-offer .cpa-body {
+		display: flex;
+		flex-direction: column;
+		gap: 0.45rem;
+		min-width: 0;
+		padding: 1rem;
+	}
+	.tr-offer .cpa-eyebrow {
+		font-size: 0.7rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: var(--ink-3, #666);
+	}
+	.tr-offer .cpa-title {
+		font-size: 1.05rem;
+		font-weight: 700;
+		line-height: 1.3;
+		color: var(--dark, #111);
+	}
+	.tr-offer .cpa-desc {
+		margin: 0;
+		font-size: 0.9rem;
+		line-height: 1.5;
+		color: var(--ink-2, #3a3a3a);
+	}
+	.tr-offer .cpa-action {
+		display: flex;
+		padding: 0 1rem 1rem;
+	}
+	.tr-offer .cpa-btn {
+		display: inline-block;
+		box-sizing: border-box;
+		max-width: 100%;
+		padding: 0.7em 1.25em;
+		background: var(--dark, #111);
+		color: var(--lime, #AFCC00);
+		font-size: 0.8rem;
+		font-weight: 700;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		text-decoration: none;
+		white-space: normal;
+		overflow-wrap: anywhere;
+		transition: background 0.15s ease;
+	}
+	.tr-offer .cpa-btn:hover { background: var(--pink, #9E2B4F); color: #fff; }
+	.tr-offer .cpa-erid {
+		min-width: 0;
+		padding: 0.4rem 1rem;
+		background: var(--sand-l, #F6F4EE);
+		color: var(--ink-3, #666);
+		font-size: 0.7rem;
+		overflow-wrap: anywhere;
+		border-top: 1px solid rgba(0, 0, 0, 0.06);
+	}
+</style>

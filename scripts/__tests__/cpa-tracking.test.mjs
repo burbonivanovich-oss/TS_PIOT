@@ -2,11 +2,21 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { cpaClickPayload, registerCpaTracking } from '../../src/utils/cpa-tracking.mjs';
 const contentId = 'a'.repeat(64);
-test('article click adds only controlled offer, content identifier and placement; disabled context preserves historical payload', () => {
-  assert.deepEqual(cpaClickPayload({offer:'diadoc-logistika',contentId,placement:'inline',contextEnabled:true}),{event:'cpa-click',params:{offer:'diadoc-logistika',contentId,placement:'inline'}});
+test('article click adds only controlled context; disabled context preserves historical payload', () => {
+  assert.deepEqual(cpaClickPayload({offer:'diadoc-logistika',contentId,placement:'inline',variant:'control',intent:'close-point',contextEnabled:true}),
+    {event:'cpa-click',params:{offer:'diadoc-logistika',contentId,placement:'inline',variant:'control',intent:'close-point',schemaVersion:2}});
   assert.deepEqual(cpaClickPayload({offer:'diadoc-logistika',contentId,placement:'inline'}),{event:'cpa-click',params:{offer:'diadoc-logistika'}});
   assert.equal(cpaClickPayload({offer:'private@example.org',contentId,contextEnabled:true}),null);
-  assert.deepEqual(cpaClickPayload({offer:'kontur-ofd',contentId:'https://site/?email=private',placement:'personal text',contextEnabled:true}).params,{offer:'kontur-ofd'});
+  assert.deepEqual(cpaClickPayload({offer:'kontur-ofd',contentId:'https://site/?email=private',placement:'personal text',contextEnabled:true}).params,
+    {offer:'kontur-ofd',placement:'other',schemaVersion:2});
+});
+test('decision passes, unknown variant and intent are dropped, schemaVersion appears only with context', () => {
+  assert.deepEqual(cpaClickPayload({offer:'kontur-ofd',placement:'decision',intent:'replace-kkt',contextEnabled:true}).params,
+    {offer:'kontur-ofd',placement:'decision',intent:'replace-kkt',schemaVersion:2});
+  assert.deepEqual(cpaClickPayload({offer:'kontur-ofd',placement:'inline',variant:'experiment-b',intent:'buy-now',contextEnabled:true}).params,
+    {offer:'kontur-ofd',placement:'inline',schemaVersion:2});
+  const legacy = cpaClickPayload({offer:'kontur-ofd',variant:'control',intent:'replace-kkt'}).params;
+  assert.deepEqual(legacy,{offer:'kontur-ofd'});
 });
 test('one delegated handler covers nested inline and footer clicks without double counting or breaking navigation', () => {
   const listeners=[],sent=[];
@@ -15,13 +25,38 @@ test('one delegated handler covers nested inline and footer clicks without doubl
   assert.equal(registerCpaTracking({document,send,contextEnabled:true}),true);
   assert.equal(registerCpaTracking({document,send,contextEnabled:true}),false);
   const article={dataset:{commercialContentId:contentId}};
-  const anchor={dataset:{cpaId:'kontur-ofd',cpaPlacement:'article-footer'},closest:selector=>selector.startsWith('article')?article:null};
+  const block={dataset:{cpaPlacement:'decision',cpaVariant:'task-router',cpaIntent:'replace-kkt'}};
+  const anchor={dataset:{cpaId:'kontur-ofd'},closest:selector=>selector.startsWith('article')?article:selector.startsWith('[data-cpa-')?block:null};
+  const event={target:{closest:()=>anchor}};
+  listeners[0](event);
+  assert.equal(sent.length,1);
+  assert.deepEqual(sent[0].params,{offer:'kontur-ofd',contentId,placement:'decision',variant:'task-router',intent:'replace-kkt',schemaVersion:2});
+  listeners[0](event);
+  assert.equal(sent.length,1);
   listeners[0]({target:{closest:()=>anchor}});
-  assert.equal(sent.length,1);assert.equal(sent[0].params.contentId,contentId);assert.equal(sent[0].params.placement,'article-footer');
-  listeners[0]({target:{closest:()=>null}});assert.equal(sent.length,1);
+  assert.equal(sent.length,1);
+  listeners[0]({target:{closest:()=>null}});
+  assert.equal(sent.length,1);
   const broken={addEventListener:(_,handler)=>listeners.push(handler)};
   registerCpaTracking({document:broken,send:()=>{throw Error('counter blocked')},contextEnabled:true});
   assert.doesNotThrow(()=>listeners[1]({target:{closest:()=>anchor}}));
+});
+test('the same link sends again only after the 500 ms window and never blocks the link itself', () => {
+  const listeners=[],sent=[];
+  registerCpaTracking({document:{addEventListener:(_,handler)=>listeners.push(handler)},send:(event,params)=>sent.push({event,params}),contextEnabled:true});
+  const anchor={dataset:{cpaId:'kontur-ofd'},closest:()=>null};
+  const realNow=Date.now;let clock=1_000_000;Date.now=()=>clock;
+  try {
+    listeners[0]({target:{closest:()=>anchor}});clock+=499;
+    listeners[0]({target:{closest:()=>anchor}});assert.equal(sent.length,1);
+    clock+=1;listeners[0]({target:{closest:()=>anchor}});assert.equal(sent.length,2);
+  } finally {Date.now=realNow;}
+  let prevented=false;
+  const blocker={addEventListener:(_,handler)=>listeners.push(handler)};
+  registerCpaTracking({document:blocker,send:()=>{throw Error('counter blocked')},contextEnabled:true});
+  const failure={target:{closest:()=>anchor},preventDefault:()=>{prevented=true}};
+  assert.doesNotThrow(()=>listeners[1](failure));
+  assert.equal(prevented,false);
 });
 
 test('built content index resolves the rendered id and rejects mismatched article identity', async () => {

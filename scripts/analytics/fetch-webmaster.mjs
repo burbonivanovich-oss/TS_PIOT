@@ -17,12 +17,18 @@
 //   DAYS=28 — окно по умолчанию.
 //   DRY_RUN=1 — печатает план и выходит.
 
-import { writeFileSync, mkdirSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  classifyFailure,
+  recordSourceOutcome,
+  writeJsonAtomic,
+} from './lib/source-status.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const OUT_DIR = join(ROOT, 'src', 'data', 'analytics');
+const OUT_DIR = process.env.ANALYTICS_DIR
+  ? resolve(process.env.ANALYTICS_DIR)
+  : join(ROOT, 'src', 'data', 'analytics');
 const OUT_FILE = join(OUT_DIR, 'webmaster.json');
 
 const TOKEN = process.env.WEBMASTER_OAUTH_TOKEN || '';
@@ -30,9 +36,23 @@ const HOST = (process.env.WEBMASTER_HOST || 'etiketka-media.ru').trim();
 const DAYS = parseInt(process.env.DAYS || '28', 10);
 const DRY_RUN = process.env.DRY_RUN === '1';
 
-if (!TOKEN && !DRY_RUN) {
-  console.error('WEBMASTER_OAUTH_TOKEN не задан. Гайд: docs/analytics.md');
+function recordFailure(details) {
+  if (DRY_RUN) return;
+  try {
+    recordSourceOutcome(OUT_DIR, 'webmaster', { ok: false, error: classifyFailure(details) });
+  } catch (error) {
+    console.error(`Не удалось обновить статус источника: ${error.message}`);
+  }
+}
+
+function fail(details, message) {
+  console.error(message);
+  recordFailure(details);
   process.exit(1);
+}
+
+if (!TOKEN && !DRY_RUN) {
+  fail({ envMissing: 'WEBMASTER_OAUTH_TOKEN' }, 'WEBMASTER_OAUTH_TOKEN не задан. Гайд: docs/analytics.md');
 }
 
 const today = new Date();
@@ -55,27 +75,58 @@ async function api(path, params) {
   const url = params
     ? `${API_BASE}${path}?${new URLSearchParams(params).toString()}`
     : `${API_BASE}${path}`;
-  const res = await fetch(url, {
-    headers: { 'Authorization': `OAuth ${TOKEN}` },
-  });
-  const text = await res.text();
-  if (!res.ok) {
-    throw new Error(`GET ${path} → ${res.status}: ${text.slice(0, 400)}`);
+  let res;
+  let text;
+  try {
+    res = await fetch(url, {
+      headers: { 'Authorization': `OAuth ${TOKEN}` },
+    });
+    text = await res.text();
+  } catch (error) {
+    const wrapped = new Error(`${error?.message || error} ${error?.cause?.code || ''}`.trim());
+    wrapped.networkError = true;
+    throw wrapped;
   }
-  return JSON.parse(text);
+  if (!res.ok) {
+    const error = new Error(`GET ${path} → ${res.status}: ${text.slice(0, 400)}`);
+    error.httpStatus = res.status;
+    error.bodyText = text;
+    throw error;
+  }
+  try {
+    return JSON.parse(text);
+  } catch {
+    const error = new Error(`GET ${path} → ответ не JSON`);
+    error.httpStatus = res.status;
+    error.bodyText = 'не JSON';
+    throw error;
+  }
+}
+
+async function guard(promise) {
+  try {
+    return await promise;
+  } catch (error) {
+    fail(
+      {
+        httpStatus: error?.httpStatus,
+        bodyText: `${error?.message || error} ${error?.cause?.code || ''}`,
+      },
+      `Вебмастер: сбой запроса — ${error?.message || error}`,
+    );
+  }
 }
 
 // ─── 1. Получаем user_id ──────────────────────────────────────────────────────
-const user = await api('/user');
+const user = await guard(api('/user'));
 const userId = user.user_id;
 if (!userId) {
-  console.error('Не удалось получить user_id. Ответ API:', JSON.stringify(user).slice(0, 200));
-  process.exit(1);
+  fail({ bodyText: 'user_id отсутствует в ответе' }, `Не удалось получить user_id. Ответ API: ${JSON.stringify(user).slice(0, 200)}`);
 }
 console.log(`user_id: ${userId}`);
 
 // ─── 2. Находим host_id по hostname ────────────────────────────────────────────
-const hostsResp = await api(`/user/${userId}/hosts`);
+const hostsResp = await guard(api(`/user/${userId}/hosts`));
 const hosts = hostsResp.hosts || [];
 const matched = hosts.find(h => {
   // host_id для подтверждённых хостов выглядит как "https:etiketka-media.ru:443"
@@ -83,9 +134,10 @@ const matched = hosts.find(h => {
   return u.includes(HOST);
 });
 if (!matched) {
-  console.error(`Хост "${HOST}" не найден среди подтверждённых. Доступны:`);
-  for (const h of hosts) console.error(`  - ${h.unicode_host_url || h.ascii_host_url}`);
-  process.exit(1);
+  fail(
+    { bodyText: `хост ${HOST} не найден` },
+    `Хост "${HOST}" не найден среди подтверждённых. Доступны: ${hosts.map((h) => h.unicode_host_url || h.ascii_host_url).join(', ')}`,
+  );
 }
 const hostId = matched.host_id;
 console.log(`host_id: ${hostId}`);
@@ -104,16 +156,15 @@ try {
 }
 
 // ─── 4. Топ запросов ──────────────────────────────────────────────────────────
-const popularResp = await api(
-  `/user/${userId}/hosts/${hostId}/search-queries/popular/`,
-  {
+const popularResp = await guard(
+  api(`/user/${userId}/hosts/${hostId}/search-queries/popular/`, {
     order_by: 'TOTAL_SHOWS',
     query_indicator: 'TOTAL_SHOWS,TOTAL_CLICKS,AVG_SHOW_POSITION,AVG_CLICK_POSITION,AVG_CTR',
     device_type_indicator: 'ALL',
     date_from: fmtDate(startDate),
     date_to: fmtDate(today),
     limit: '500',
-  },
+  }),
 );
 
 const queries = (popularResp.queries || []).map(q => {
@@ -131,27 +182,35 @@ const queries = (popularResp.queries || []).map(q => {
 const totalShows = queries.reduce((s, q) => s + q.shows, 0);
 const totalClicks = queries.reduce((s, q) => s + q.clicks, 0);
 
-mkdirSync(OUT_DIR, { recursive: true });
-writeFileSync(
-  OUT_FILE,
-  JSON.stringify(
-    {
-      fetchedAt: today.toISOString(),
-      days: DAYS,
-      host: HOST,
-      hostId,
-      summary,
-      totals: {
-        queries: queries.length,
-        totalShows,
-        totalClicks,
-      },
-      queries,
+const payload = {
+  fetchedAt: today.toISOString(),
+  days: DAYS,
+  host: HOST,
+  hostId,
+  summary,
+  totals: {
+    queries: queries.length,
+    totalShows,
+    totalClicks,
+  },
+  queries,
+};
+
+writeJsonAtomic(OUT_FILE, payload);
+
+try {
+  recordSourceOutcome(OUT_DIR, 'webmaster', {
+    ok: true,
+    coverage: {
+      date1: fmtDate(startDate),
+      date2: fmtDate(today),
+      rows: queries.length,
+      complete: queries.length < 500,
     },
-    null,
-    2,
-  ),
-);
+  });
+} catch (error) {
+  console.error(`Не удалось обновить статус источника: ${error.message}`);
+}
 
 console.log(`Готово. Запросов в выгрузке: ${queries.length}, показов: ${totalShows}, кликов: ${totalClicks}`);
 if (summary.sqi != null) console.log(`SQI: ${summary.sqi}, проблем сайта: ${summary.siteProblems ?? '?'}`);
