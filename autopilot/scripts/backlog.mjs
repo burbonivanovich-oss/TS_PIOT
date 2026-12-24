@@ -76,6 +76,44 @@ export function retireDisallowed(topics, intents, day) {
   return { topics: next, retired };
 }
 
+/**
+ * Год, под который пишутся новые темы. С декабря — следующий: статья попадает
+ * в поиск через недели, и «в 2026 году», вышедшее под Новый год, устаревает
+ * раньше, чем его найдут.
+ */
+export function topicYear(now = new Date()) {
+  return now.getUTCFullYear() + (now.getUTCMonth() === 11 ? 1 : 0);
+}
+
+/**
+ * Темы запаса с прошедшим годом переводятся на актуальный: заголовок, запросы
+ * и адрес (пока по нему нет файла). Тема, совпавшая после перевода с уже
+ * известной, снимается с причиной. Активные и выпущенные темы не трогаются.
+ */
+export function rolloverYear(topics, { year, day, hasArticle = () => false }) {
+  const stale = (text) => String(text ?? '').replace(/(?<!\d)20\d{2}(?!\d)/g, (y) => (Number(y) < year ? String(year) : y));
+  const alive = (t) => ['planned', 'deferred'].includes(t.status);
+  const slugs = new Set(topics.map((t) => t.slug));
+  const titles = new Set(topics.filter((t) => !alive(t) || stale(t.title) === t.title).map((t) => canonicalKey(t.title)));
+  let rolled = 0;
+  let dropped = 0;
+  const next = topics.map((t) => {
+    if (!alive(t) || stale(t.title) === t.title) return t;
+    const title = stale(t.title);
+    const slug = hasArticle(t.slug) ? t.slug : articleSlug(title);
+    const key = canonicalKey(title);
+    if (titles.has(key) || (slug !== t.slug && slugs.has(slug))) {
+      dropped++;
+      return { ...t, status: 'dropped', droppedAt: day, dropReason: `после перевода на ${year} год совпала с другой темой` };
+    }
+    titles.add(key);
+    slugs.add(slug);
+    rolled++;
+    return { ...t, title, slug, keywords: (t.keywords || []).map(stale), ...(slug === t.slug ? {} : { previousSlug: t.slug }), updatedAt: day };
+  });
+  return { topics: next, rolled, dropped };
+}
+
 function entitiesFromCorpus(articles, seeds) {
   const freq = new Map();
   for (const a of articles) {
@@ -137,7 +175,7 @@ function scoreTopic({ entity, coverage, intentWeight, segmentWeight }, seeds) {
 
 function generateCandidates(seeds, articles) {
   const entities = entitiesFromCorpus(articles, seeds);
-  const year = new Date().getUTCFullYear();
+  const year = topicYear();
   const out = [];
 
   for (const { entity, coverage } of entities) {
@@ -213,7 +251,9 @@ function refillInner({ target } = {}) {
   const backlog = readBacklog();
   const articles = loadArticles();
   const retirement = retireDisallowed(backlog.topics, seeds.intents, today());
-  backlog.topics = retirement.topics;
+  const written = new Set(articles.map((a) => a.slug));
+  const rollover = rolloverYear(retirement.topics, { year: topicYear(), day: today(), hasArticle: (slug) => written.has(slug) });
+  backlog.topics = rollover.topics;
 
   // Запас считается от коэффициента конфига, а не от магической 1.3: порог
   // должен иметь одного владельца и проверяться схемой (AP-P0-03).
@@ -247,6 +287,8 @@ function refillInner({ target } = {}) {
 
   const stats = {
     retired: retirement.retired,
+    yearRolled: rollover.rolled,
+    yearDropped: rollover.dropped,
     candidates: 0,
     accepted: 0,
     blocked: 0,

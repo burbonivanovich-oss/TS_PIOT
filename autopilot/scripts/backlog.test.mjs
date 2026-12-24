@@ -5,7 +5,7 @@ import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { selectDiverse, entityFromTag, intentAllows, retireDisallowed, focusBoost, orderByWeekPlan } from './backlog.mjs';
+import { selectDiverse, entityFromTag, intentAllows, retireDisallowed, focusBoost, orderByWeekPlan, topicYear, rolloverYear } from './backlog.mjs';
 import { isoWeek } from './lib/week.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -262,4 +262,37 @@ test('real week plan is built from ranked topics and take() follows it', () => {
   proc = run("import { take } from './scripts/backlog.mjs'; console.log(JSON.stringify(take(1)))");
   assert.equal(proc.status, 0, proc.stderr);
   assert.equal(JSON.parse(proc.stdout)[0].slug, 'low');
+});
+
+test('год тем: с декабря — следующий, остальное время — текущий', () => {
+  assert.equal(topicYear(new Date('2026-11-30T23:00:00Z')), 2026);
+  assert.equal(topicYear(new Date('2026-12-01T00:00:00Z')), 2027);
+  assert.equal(topicYear(new Date('2027-01-01T00:00:00Z')), 2027);
+});
+
+test('темы запаса с прошедшим годом переводятся, готовые и активные не трогаются', () => {
+  const topics = [
+    { slug: '2026-08-10-a-shtrafy-v-2026-godu', title: 'Вода: штрафы в 2026 году', keywords: ['штраф вода 2026'], status: 'planned' },
+    { slug: 'b', title: 'Молоко: штрафы в 2026 году', keywords: [], status: 'released' },
+    { slug: 'c', title: 'Обувь: штрафы в 2026 году', keywords: [], status: 'writing' },
+    { slug: 'd', title: 'Табак: сроки 2026 года', keywords: [], status: 'deferred' },
+    { slug: 'e', title: 'Табак: сроки 2027 года', keywords: [], status: 'planned' },
+    { slug: 'f', title: 'Касса: сроки 2026 года', keywords: [], status: 'planned' },
+    { slug: 'g', title: 'Приказ 12026 и касса', keywords: [], status: 'planned' },
+  ];
+  const r = rolloverYear(topics, { year: 2027, day: '2026-12-25', hasArticle: (slug) => slug === 'f' });
+  const by = (title) => r.topics.find((t) => t.title === title);
+  assert.equal(r.rolled, 2);
+  assert.equal(r.dropped, 1);
+  const water = by('Вода: штрафы в 2027 году');
+  assert.deepEqual(water.keywords, ['штраф вода 2027']);
+  assert.equal(water.previousSlug, '2026-08-10-a-shtrafy-v-2026-godu');
+  assert.ok(!/2026/.test(water.slug));
+  assert.equal(by('Касса: сроки 2027 года').slug, 'f', 'адрес с уже созданным файлом не меняется');
+  assert.equal(r.topics.find((t) => t.slug === 'd').status, 'dropped', 'дубль после перевода снимается');
+  assert.equal(r.topics.find((t) => t.slug === 'b').title, 'Молоко: штрафы в 2026 году');
+  assert.equal(r.topics.find((t) => t.slug === 'c').title, 'Обувь: штрафы в 2026 году');
+  assert.equal(r.topics.find((t) => t.slug === 'g').title, 'Приказ 12026 и касса');
+  const again = rolloverYear(r.topics, { year: 2027, day: '2026-12-26' });
+  assert.equal(again.rolled + again.dropped, 0, 'повторный проход ничего не меняет');
 });
