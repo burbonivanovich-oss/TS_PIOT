@@ -20,15 +20,15 @@ const NDFL_RATE = 0.13;
 const DIVIDEND_TAX_RATE = 0.13;
 
 // НДС-2026 для УСН (те же пороги, что в UsnNdsCalc)
-const NDS_THRESHOLD = 60_000_000;
-const NDS_LO_LIMIT = 250_000_000;
-const NDS_HI_LIMIT = 450_000_000;
+const NDS_THRESHOLD = 20_000_000;
+const NDS_LO_LIMIT = 272_500_000;
+const NDS_HI_LIMIT = 490_500_000;
 
 function ndsRate(turnover: number): { rate: number; label: string } {
   if (turnover <= NDS_THRESHOLD) return { rate: 0, label: 'без НДС' };
   if (turnover <= NDS_LO_LIMIT) return { rate: 0.05, label: '5%' };
   if (turnover <= NDS_HI_LIMIT) return { rate: 0.07, label: '7%' };
-  return { rate: 0.20, label: '20%' };
+  return { rate: 0.22, label: '22%' };
 }
 
 interface IpResult {

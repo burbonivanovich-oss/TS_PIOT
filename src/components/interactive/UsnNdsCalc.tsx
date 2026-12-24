@@ -11,15 +11,15 @@ const fmt = (v: number) =>
 
 const USN_DOXODY_RATE = 0.06;
 const USN_DOXODY_RASXODY_RATE = 0.15;
-const NDS_THRESHOLD = 60_000_000;       // ₽/год, лимит освобождения от НДС
-const NDS_LO_LIMIT = 250_000_000;       // ₽/год, верхняя граница ставки 5%
-const NDS_HI_LIMIT = 450_000_000;       // ₽/год, верхняя граница ставки 7%
+const NDS_THRESHOLD = 20_000_000;       // ₽/год, лимит освобождения от НДС
+const NDS_LO_LIMIT = 272_500_000;       // ₽/год, верхняя граница ставки 5%
+const NDS_HI_LIMIT = 490_500_000;       // ₽/год, верхняя граница ставки 7%
 
 function ndsRate(turnover: number): { rate: number; label: string; note?: string } {
-  if (turnover <= NDS_THRESHOLD) return { rate: 0, label: 'без НДС', note: 'оборот ≤ 60 млн ₽' };
+  if (turnover <= NDS_THRESHOLD) return { rate: 0, label: 'без НДС', note: 'оборот ≤ 20 млн ₽' };
   if (turnover <= NDS_LO_LIMIT) return { rate: 0.05, label: '5%' };
   if (turnover <= NDS_HI_LIMIT) return { rate: 0.07, label: '7%' };
-  return { rate: 0.20, label: '20%', note: 'переход на ОСН — здесь приблизительно' };
+  return { rate: 0.22, label: '22%', note: 'переход на ОСН — здесь приблизительно' };
 }
 
 export default function UsnNdsCalc() {
@@ -76,7 +76,7 @@ export default function UsnNdsCalc() {
             aria-label="Годовой оборот в миллионах рублей"
           />
           <div className="usn-ticks" aria-hidden="true">
-            <span>1</span><span>60</span><span>250</span><span>450</span><span>500</span>
+            <span>1</span><span>125</span><span>250</span><span>375</span><span>500</span>
           </div>
         </label>
 
