@@ -1,0 +1,271 @@
+---
+// Калькулятор взносов ИП «за себя». Суммы и сроки — src/utils/ip-contributions.mjs
+// (ст. 430 и 432 НК РФ). Без скриптов страница остаётся полезной: таблица и примеры.
+import BaseHead from '../components/BaseHead.astro';
+import CpaCallout from '../components/CpaCallout.astro';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { CONTRIBUTION_YEARS, ipContributions } from '../utils/ip-contributions.mjs';
+import { u } from '../utils/url';
+
+const title = 'Калькулятор взносов ИП за себя: 2026 и 2027 год';
+const description =
+	'Рассчитайте фиксированные взносы ИП за 2026 и 2027 год и 1% с дохода свыше 300 000 ₽, в том числе за неполный год. Суммы, сроки уплаты и уменьшение налога УСН.';
+
+const NBSP = '\u00a0';
+const rub = (v: number) => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 2 }).format(v) + NBSP + '₽';
+const date = (iso: string) =>
+	new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+		.format(new Date(`${iso}T00:00:00Z`)).replace(/\s?г\.$/, '');
+
+const years = [2026, 2027] as const;
+const examples = [300_000, 1_000_000, 3_000_000, 10_000_000];
+const LAW_430 = 'https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/';
+const LAW_432 = 'https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/';
+const FNS_NEWS = 'https://www.nalog.gov.ru/rn06/news/activities_fts/16624741/';
+
+const FAQ_ITEMS = [
+	{
+		question: 'Сколько взносов платит ИП за себя в 2027 году?',
+		answer: `Фиксированная часть — ${rub(CONTRIBUTION_YEARS[2027].fixed)} за полный год. Если доход больше 300 000 ₽, добавляется 1% с превышения, но не больше ${rub(CONTRIBUTION_YEARS[2027].extraCap)}.`,
+	},
+	{
+		question: 'До какого числа платить взносы?',
+		answer: `Фиксированные взносы за 2026 год — не позднее ${date(CONTRIBUTION_YEARS[2026].fixedDue)}, 1% с дохода за 2026 год — не позднее ${date(CONTRIBUTION_YEARS[2026].extraDue)}. За 2027 год — ${date(CONTRIBUTION_YEARS[2027].fixedDue)} и ${date(CONTRIBUTION_YEARS[2027].extraDue)}: 1 июля 2028 года выпадает на субботу.`,
+	},
+	{
+		question: 'Нужно ли платить, если дохода не было?',
+		answer: 'Да. Фиксированная часть не зависит от дохода: её платят, пока ИП зарегистрирован. Не нужно платить 1%, если доход за год не превысил 300 000 ₽.',
+	},
+	{
+		question: 'Как считать взносы, если ИП открыт не с начала года?',
+		answer: 'Фиксированная часть считается пропорционально: полные месяцы плюс дни неполного месяца. Порог 300 000 ₽ при этом не уменьшается. Укажите дату открытия в калькуляторе — он посчитает сам.',
+	},
+	{
+		question: 'Какой доход брать для расчёта 1%?',
+		answer: 'На УСН «доходы» — все доходы. На УСН «доходы минус расходы» — доходы за вычетом расходов. На патенте — потенциально возможный доход из патента, а не фактическую выручку. Если режимов несколько, доходы складывают.',
+	},
+];
+
+const jsonLd = [
+	{
+		'@context': 'https://schema.org', '@type': 'BreadcrumbList',
+		itemListElement: [
+			{ '@type': 'ListItem', position: 1, name: 'Главная', item: new URL('/', Astro.site).toString() },
+			{ '@type': 'ListItem', position: 2, name: 'Инструменты', item: new URL('/instrumenty/', Astro.site).toString() },
+			{ '@type': 'ListItem', position: 3, name: title, item: new URL('/kalkulyator-vznosov-ip/', Astro.site).toString() },
+		],
+	},
+	{
+		'@context': 'https://schema.org', '@type': 'WebApplication', name: title, description,
+		url: new URL('/kalkulyator-vznosov-ip/', Astro.site).toString(),
+		applicationCategory: 'FinanceApplication', operatingSystem: 'Any', inLanguage: 'ru',
+		offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+	},
+	{
+		'@context': 'https://schema.org', '@type': 'FAQPage',
+		mainEntity: FAQ_ITEMS.map((i) => ({ '@type': 'Question', name: i.question, acceptedAnswer: { '@type': 'Answer', text: i.answer } })),
+	},
+];
+const initial = ipContributions({ year: 2027, base: 1_000_000 });
+---
+
+<!doctype html>
+<html lang="ru">
+	<head>
+		<BaseHead title={title} description={description} jsonLd={jsonLd} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<nav class="crumbs" aria-label="Хлебные крошки">
+				<a href={u('/')}>Главная</a> <span>›</span> <a href={u('/instrumenty/')}>Инструменты</a> <span>›</span>
+				<span aria-current="page">Взносы ИП</span>
+			</nav>
+
+			<header class="head">
+				<h1>{title}</h1>
+				<p class="lead">
+					В 2026 году ИП платит за себя {rub(CONTRIBUTION_YEARS[2026].fixed)}, в 2027 году —
+					{' '}{rub(CONTRIBUTION_YEARS[2027].fixed)}. С дохода больше {rub(300_000)} добавляется 1%.
+					Введите свои данные — посчитаем сумму и сроки.
+				</p>
+			</header>
+
+			<form class="calc" id="vznosy" onsubmit="return false">
+				<div class="fields">
+					<label>За какой год
+						<select name="year">{years.map((y) => <option value={y} selected={y === 2027}>{y}</option>)}</select>
+					</label>
+					<label>Налоговый режим
+						<select name="mode">
+							<option value="usn6">УСН «доходы»</option>
+							<option value="usn15">УСН «доходы минус расходы»</option>
+							<option value="psn">Патент</option>
+							<option value="osno">Общий режим</option>
+						</select>
+					</label>
+					<label><span data-label="income">Доход за год, ₽</span>
+						<input name="income" type="text" inputmode="numeric" autocomplete="off" value="1 000 000" />
+					</label>
+					<label data-field="expenses" hidden>Расходы за год, ₽
+						<input name="expenses" type="text" inputmode="numeric" autocomplete="off" value="0" />
+					</label>
+					<details class="partial">
+						<summary>ИП работал не весь год</summary>
+						<label>Дата открытия
+							<input name="from" type="date" />
+						</label>
+						<label>Дата закрытия
+							<input name="to" type="date" />
+						</label>
+					</details>
+				</div>
+				<div class="result" aria-live="polite">
+					<div class="total"><span>Всего взносов</span><strong data-out="total">{rub(initial.total)}</strong></div>
+					<dl>
+						<div><dt>Фиксированная часть</dt><dd data-out="fixed">{rub(initial.fixed)}</dd></div>
+						<div class="due" data-out="fixedDue">заплатить не позднее {date(initial.fixedDue)}</div>
+						<div><dt>1% с дохода свыше 300 000 ₽</dt><dd data-out="extra">{rub(initial.extra)}</dd></div>
+						<div class="due" data-out="extraDue">заплатить не позднее {date(initial.extraDue)}</div>
+						<div data-row="usn"><dt>Налог УСН 6% после вычета взносов</dt><dd data-out="usn">{rub(0)}</dd></div>
+					</dl>
+					<p class="note" data-out="note">Налог посчитан для ИП без работников и ставки 6%.</p>
+				</div>
+			</form>
+
+			<CpaCallout id="kontur-elba" />
+
+			<section>
+				<h2>Взносы ИП по годам</h2>
+				<div class="scroll">
+					<table>
+						<thead><tr><th>Год</th><th>Фиксированная часть</th><th>Предел для 1%</th><th>Срок фиксированной</th><th>Срок 1%</th></tr></thead>
+						<tbody>
+							{Object.entries(CONTRIBUTION_YEARS).map(([y, r]) => (
+								<tr><td>{y}</td><td>{rub(r.fixed)}</td><td>{rub(r.extraCap)}</td><td>{date(r.fixedDue)}</td><td>{date(r.extraDue)}</td></tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+				<p class="src">
+					Суммы закреплены в <a href={LAW_430} rel="nofollow noopener" target="_blank">ст. 430 Налогового кодекса</a>,
+					сроки — в <a href={LAW_432} rel="nofollow noopener" target="_blank">ст. 432</a>.
+					Сумму за 2026 год подтверждает <a href={FNS_NEWS} rel="nofollow noopener" target="_blank">ФНС</a>.
+				</p>
+			</section>
+
+			<section>
+				<h2>Примеры за полный год</h2>
+				<div class="scroll">
+					<table>
+						<thead><tr><th>Доход за год</th>{years.map((y) => <th>Взносы за {y}</th>)}</tr></thead>
+						<tbody>
+							{examples.map((base) => (
+								<tr><td>{rub(base)}</td>{years.map((year) => <td>{rub(ipContributions({ year, base }).total)}</td>)}</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<section>
+				<h2>Как взносы уменьшают налог</h2>
+				<p>
+					На УСН «доходы» ИП без работников вычитает взносы из налога полностью, хоть до нуля.
+					С работниками — не больше половины налога. На «доходах минус расходах» взносы
+					включают в расходы. Подробно: <a href={u('/blog/2026-06-13-kak-umenshit-nalog-usn-2026/')}>как уменьшить налог УСН</a>
+					{' '}и <a href={u('/blog/2026-06-12-avansovye-platezhi-usn-2026/')}>авансовые платежи по УСН</a>.
+				</p>
+				<p>
+					ИП, который закрылся, платит взносы в течение 15 календарных дней после снятия с учёта.
+					На автоматизированной УСН фиксированных взносов нет, самозанятые платят их по желанию.
+				</p>
+			</section>
+
+			<section>
+				<h2>Частые вопросы</h2>
+				{FAQ_ITEMS.map((i) => <details><summary>{i.question}</summary><p>{i.answer}</p></details>)}
+			</section>
+
+			<section>
+				<h2>Читайте также</h2>
+				<ul>
+					<li><a href={u('/blog/2026-06-22-vznosy-ip-bez-rabotnikov-2026/')}>Взносы ИП без работников: фиксированные и 1%</a></li>
+					<li><a href={u('/blog/2026-05-19-kakoy-nalog-vybrat-ip/')}>Какой налог выбрать ИП</a></li>
+					<li><a href={u('/blog/2026-05-01-usn-nds-rasschet/')}>НДС на УСН: какую ставку выбрать</a></li>
+				</ul>
+				<p class="src">Расчёт справочный. Льготные периоды (служба, уход за ребёнком до полутора лет) и региональные ставки калькулятор не учитывает.</p>
+			</section>
+		</main>
+		<Footer />
+		<script>
+			import { ipContributions, usnIncomeTax } from '../utils/ip-contributions.mjs';
+			const form = document.querySelector<HTMLFormElement>('#vznosy');
+			if (form) {
+				const rub = (v: number) => new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 2 }).format(v) + '\u00a0₽';
+				const day = (iso: string) => new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`)).replace(/\s?г\.$/, '');
+				const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+				const out = (n: string, text: string) => { const el = form.querySelector(`[data-out="${n}"]`); if (el) el.textContent = text; };
+				const num = (n: string) => Number(field(n).value.replace(/[^\d]/g, '')) || 0;
+				const render = () => {
+					const year = field('year').value, mode = field('mode').value;
+					for (const n of ['from', 'to']) { field(n).min = `${year}-01-01`; field(n).max = `${year}-12-31`; }
+					form.querySelector<HTMLElement>('[data-field="expenses"]')!.hidden = !['usn15', 'osno'].includes(mode);
+					form.querySelector('[data-label="income"]')!.textContent = mode === 'psn' ? 'Потенциальный доход по патенту, ₽' : 'Доход за год, ₽';
+					const income = num('income');
+					const base = ['usn15', 'osno'].includes(mode) ? income - num('expenses') : income;
+					const inYear = (n: string) => (field(n).value.startsWith(year) ? field(n).value : null);
+					let r;
+					try { r = ipContributions({ year, base, from: inYear('from'), to: inYear('to') }); }
+					catch { for (const n of ['total', 'fixed', 'extra', 'usn']) out(n, '—'); out('note', 'Проверьте даты: закрытие не может быть раньше открытия.'); return; }
+					out('total', rub(r.total)); out('fixed', rub(r.fixed)); out('extra', rub(r.extra));
+					const closed = inYear('to');
+					out('fixedDue', closed ? 'заплатить в течение 15 дней после закрытия ИП' : `заплатить не позднее ${day(r.fixedDue)}`);
+					out('extraDue', closed ? 'заплатить в течение 15 дней после закрытия ИП' : `заплатить не позднее ${day(r.extraDue)}`);
+					const usn = form.querySelector<HTMLElement>('[data-row="usn"]')!;
+					usn.hidden = mode !== 'usn6';
+					if (mode === 'usn6') out('usn', rub(usnIncomeTax({ income, contributions: r.total }).toPay));
+					out('note', [mode === 'usn6' ? 'Налог посчитан для ИП без работников и ставки 6%.' : '', r.capped ? 'Взнос 1% достиг годового предела.' : ''].filter(Boolean).join(' '));
+				};
+				for (const n of ['income', 'expenses']) field(n).addEventListener('blur', () => { field(n).value = new Intl.NumberFormat('ru-RU').format(num(n)); });
+				form.addEventListener('input', render); form.addEventListener('change', render); render();
+			}
+		</script>
+		<style>
+			main { max-width: 900px; }
+			.crumbs { font-size: 0.88rem; color: #666; margin-top: 1rem; }
+			.crumbs a { color: inherit; }
+			.head h1 { margin: 1.25rem 0 0.75rem; line-height: 1.1; }
+			.lead { font-size: 1.1rem; line-height: 1.55; max-width: 44em; }
+			.calc { display: grid; grid-template-columns: 1fr 1fr; border: 2px solid #111; margin: 1.75rem 0; }
+			.fields { display: grid; gap: 1rem; padding: 1.25rem; align-content: start; }
+			.fields label { display: grid; gap: 0.35rem; font-size: 0.9rem; font-weight: 600; }
+			.fields label[hidden] { display: none; }
+			.partial { border: 0; padding: 0; }
+			.partial summary { min-height: 44px; display: flex; align-items: center; text-decoration: underline; text-underline-offset: 3px; }
+			.partial label { margin-top: 0.75rem; }
+			.fields input, .fields select { font: inherit; font-weight: 400; font-size: 1rem; padding: 0.6rem 0.7rem; min-height: 44px; width: 100%; box-sizing: border-box; border: 1px solid #111; border-radius: 0; background: #fff; color: #111; }
+			.fields :is(input, select):focus-visible { outline: 3px solid #AFCC00; outline-offset: 1px; }
+			.result { background: #111; color: #fff; padding: 1.25rem; }
+			.total span { display: block; font-size: 0.9rem; }
+			.total strong { display: block; font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.15; color: #AFCC00; font-variant-numeric: tabular-nums; }
+			.result dl { margin: 1.25rem 0 0; }
+			.result dl > div:not(.due) { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #444; padding-top: 0.7rem; }
+			.result dl > div[hidden] { display: none; }
+			.result dt { font-size: 0.92rem; }
+			.result dd { margin: 0; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+			.due { font-size: 0.85rem; color: #ccc; padding: 0.15rem 0 0.7rem; }
+			.note { font-size: 0.85rem; color: #ccc; margin: 1rem 0 0; min-height: 1.2em; }
+			section { margin-top: 2.25rem; }
+			section p, section li { line-height: 1.6; }
+			.scroll { overflow-x: auto; }
+			table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+			th, td { text-align: left; padding: 0.6rem 0.7rem; border-bottom: 1px solid #ddd; white-space: nowrap; }
+			.src { font-size: 0.9rem; color: #555; }
+			section details { border-bottom: 1px solid #ddd; padding: 0.8rem 0; }
+			summary { cursor: pointer; font-weight: 600; }
+			@media (max-width: 720px) { .calc { grid-template-columns: 1fr; } }
+		</style>
+	</body>
+</html>

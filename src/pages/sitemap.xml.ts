@@ -55,6 +55,7 @@ export const GET: APIRoute = async () => {
 		entry('/test-tsepochka-edo/', '0.6', 'monthly'),
 		entry('/scenario/kofeynya-za-30-dney/', '0.6', 'monthly'),
 		entry('/scenario/perekhod-ip-na-ooo-za-60-dney/', '0.6', 'monthly'),
+		entry('/kalkulyator-vznosov-ip/', '0.8', 'weekly'),
 		entry('/kalkulyator-shtrafov/', '0.7', 'monthly'),
 		entry('/kalendar-markirovki/', '0.6', 'weekly'),
 		// Справочные
