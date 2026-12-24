@@ -1,0 +1,95 @@
+{
+  "seed": "алкодекларация",
+  "slug": "алкодекларация",
+  "category": "entity",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-16T06:40:23.607Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 18,
+  "phrases": [
+    {
+      "phrase": "алкодекларация",
+      "count": 384
+    },
+    {
+      "phrase": "алкодекларация 2026",
+      "count": 56
+    },
+    {
+      "phrase": "сдам алкодекларацию",
+      "count": 48
+    },
+    {
+      "phrase": "алкодекларация контур",
+      "count": 40
+    },
+    {
+      "phrase": "алкодекларация в 2026 году",
+      "count": 38
+    },
+    {
+      "phrase": "алкодекларация программа",
+      "count": 21
+    },
+    {
+      "phrase": "подать алкодекларацию",
+      "count": 18
+    },
+    {
+      "phrase": "егаис алкодекларация",
+      "count": 16
+    },
+    {
+      "phrase": "алкодекларация скачать",
+      "count": 16
+    },
+    {
+      "phrase": "контур маркет алкодекларация",
+      "count": 9
+    },
+    {
+      "phrase": "сдача алкодекларации",
+      "count": 8
+    },
+    {
+      "phrase": "алкодекларация вход",
+      "count": 8
+    },
+    {
+      "phrase": "вход в контур алкодекларация",
+      "count": 8
+    },
+    {
+      "phrase": "алкодекларацию личный",
+      "count": 7
+    },
+    {
+      "phrase": "алкодекларация контур вход в личный кабинет",
+      "count": 7
+    },
+    {
+      "phrase": "алкодекларация личный кабинет",
+      "count": 7
+    },
+    {
+      "phrase": "алкодекларация пиво",
+      "count": 6
+    },
+    {
+      "phrase": "алкодекларация для общепита",
+      "count": 4
+    }
+  ]
+}

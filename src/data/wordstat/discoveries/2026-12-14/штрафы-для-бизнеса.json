@@ -1,0 +1,63 @@
+{
+  "seed": "штрафы для бизнеса",
+  "slug": "штрафы-для-бизнеса",
+  "category": "intent",
+  "cluster": "zakonodatelstvo",
+  "fetchedAt": "2026-12-14T20:16:17.828Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 10,
+  "phrases": [
+    {
+      "phrase": "штрафах для бизнеса",
+      "count": 729
+    },
+    {
+      "phrase": "штраф для малого бизнеса",
+      "count": 185
+    },
+    {
+      "phrase": "штрафы для бизнеса 2027",
+      "count": 64
+    },
+    {
+      "phrase": "штрафы для бизнеса 2026",
+      "count": 54
+    },
+    {
+      "phrase": "консультация юриста по штрафам для бизнеса",
+      "count": 52
+    },
+    {
+      "phrase": "штрафы для малого и среднего бизнеса",
+      "count": 52
+    },
+    {
+      "phrase": "новые штрафы для бизнеса",
+      "count": 47
+    },
+    {
+      "phrase": "консультация юриста по штрафам для малого бизнеса",
+      "count": 32
+    },
+    {
+      "phrase": "штрафы для бизнеса в 2026 году",
+      "count": 22
+    },
+    {
+      "phrase": "штрафы для бизнеса в 2027 году",
+      "count": 19
+    }
+  ]
+}

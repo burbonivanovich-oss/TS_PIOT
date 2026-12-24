@@ -1,0 +1,51 @@
+{
+  "seed": "возврат алкоголя ЕГАИС",
+  "slug": "возврат-алкоголя-егаис",
+  "category": "intent",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-14T04:27:29.937Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 7,
+  "phrases": [
+    {
+      "phrase": "возврат алкоголя в егаис",
+      "count": 361
+    },
+    {
+      "phrase": "возврат алкоголя через егаис",
+      "count": 64
+    },
+    {
+      "phrase": "возврат алкоголя поставщику егаис",
+      "count": 44
+    },
+    {
+      "phrase": "возврат алкоголя поставщику через егаис",
+      "count": 24
+    },
+    {
+      "phrase": "как сделать возврат алкоголя в егаис",
+      "count": 23
+    },
+    {
+      "phrase": "как сделать возврат алкоголя через егаис",
+      "count": 15
+    },
+    {
+      "phrase": "как сделать возврат алкоголя поставщику через егаис",
+      "count": 10
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "seed": "договор с ОФД",
+  "slug": "договор-с-офд",
+  "category": "intent",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-14T03:45:33.391Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 17,
+  "phrases": [
+    {
+      "phrase": "договор с офд",
+      "count": 620
+    },
+    {
+      "phrase": "заключенный договор с офд",
+      "count": 142
+    },
+    {
+      "phrase": "договор с оператором фискальных данных офд",
+      "count": 63
+    },
+    {
+      "phrase": "как заключить договор с офд",
+      "count": 42
+    },
+    {
+      "phrase": "продление договора с офд",
+      "count": 36
+    },
+    {
+      "phrase": "заключение договора с офд",
+      "count": 24
+    },
+    {
+      "phrase": "сколько стоит договор с офд",
+      "count": 24
+    },
+    {
+      "phrase": "расторжение договора с офд",
+      "count": 22
+    },
+    {
+      "phrase": "как расторгнуть договор с офд",
+      "count": 16
+    },
+    {
+      "phrase": "договор с офд цена",
+      "count": 14
+    },
+    {
+      "phrase": "договор с офд для ккт",
+      "count": 11
+    },
+    {
+      "phrase": "как продлить договор с офд",
+      "count": 9
+    },
+    {
+      "phrase": "как заключить договор с офд самостоятельно",
+      "count": 8
+    },
+    {
+      "phrase": "договор с офд такском",
+      "count": 7
+    },
+    {
+      "phrase": "договор с офд на 15 месяцев цена",
+      "count": 6
+    },
+    {
+      "phrase": "юридическая помощь при расторжении договора с офд",
+      "count": 5
+    },
+    {
+      "phrase": "как оформить договор с офд",
+      "count": 5
+    }
+  ]
+}

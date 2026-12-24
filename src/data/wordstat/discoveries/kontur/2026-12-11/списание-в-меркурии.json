@@ -1,0 +1,59 @@
+{
+  "seed": "списание в Меркурии",
+  "slug": "списание-в-меркурии",
+  "category": "intent",
+  "cluster": "merkuriy",
+  "fetchedAt": "2026-12-11T06:40:18.354Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "списание в меркурии",
+      "count": 305
+    },
+    {
+      "phrase": "списание продукции в меркурии",
+      "count": 67
+    },
+    {
+      "phrase": "списание товара в меркурии",
+      "count": 58
+    },
+    {
+      "phrase": "списание остатков в меркурии",
+      "count": 31
+    },
+    {
+      "phrase": "как сделать списание в меркурии",
+      "count": 11
+    },
+    {
+      "phrase": "списание в меркурии пошаговая инструкция",
+      "count": 9
+    },
+    {
+      "phrase": "списание остатков в меркурий хс",
+      "count": 9
+    },
+    {
+      "phrase": "оформление списание товаров в реализацию в меркурии",
+      "count": 7
+    },
+    {
+      "phrase": "списание продукции в меркурии через госуслуги",
+      "count": 5
+    }
+  ]
+}

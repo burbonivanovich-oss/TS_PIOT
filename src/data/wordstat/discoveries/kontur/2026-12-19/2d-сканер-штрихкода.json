@@ -1,0 +1,83 @@
+{
+  "seed": "2D сканер штрихкода",
+  "slug": "2d-сканер-штрихкода",
+  "category": "entity",
+  "cluster": "oborudovanie",
+  "fetchedAt": "2026-12-19T17:43:51.459Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 15,
+  "phrases": [
+    {
+      "phrase": "2d сканер штрихкодов",
+      "count": 929
+    },
+    {
+      "phrase": "беспроводной 2d сканер штрихкодов",
+      "count": 287
+    },
+    {
+      "phrase": "2d сканер штрихкодов для маркировки",
+      "count": 90
+    },
+    {
+      "phrase": "2d сканер штрихкодов для честного знака",
+      "count": 79
+    },
+    {
+      "phrase": "купить 2d сканер штрихкодов",
+      "count": 63
+    },
+    {
+      "phrase": "сканер штрихкодов asens беспроводной для пвз 2d",
+      "count": 20
+    },
+    {
+      "phrase": "сканер штрихкодов youjie yj4600 2d",
+      "count": 19
+    },
+    {
+      "phrase": "2d сканер штрихкодов для 1с",
+      "count": 17
+    },
+    {
+      "phrase": "2d сканер штрихкодов для кассы",
+      "count": 12
+    },
+    {
+      "phrase": "2d сканер штрихкодов для склада",
+      "count": 11
+    },
+    {
+      "phrase": "bestson сканер штрихкодов 2d",
+      "count": 10
+    },
+    {
+      "phrase": "bestson сканер штрихкодов 2d беспроводной",
+      "count": 10
+    },
+    {
+      "phrase": "сканер 2d штрихкодов csi scan alpha",
+      "count": 8
+    },
+    {
+      "phrase": "bestson сканер штрихкодов 2d беспроводной qr",
+      "count": 6
+    },
+    {
+      "phrase": "настольный 2d сканер штрихкодов купить",
+      "count": 6
+    }
+  ]
+}

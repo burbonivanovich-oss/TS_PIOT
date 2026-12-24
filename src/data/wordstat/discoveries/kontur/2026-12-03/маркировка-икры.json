@@ -1,0 +1,99 @@
+{
+  "seed": "маркировка икры",
+  "slug": "маркировка-икры",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-03T15:02:26.617Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 19,
+  "phrases": [
+    {
+      "phrase": "маркировка икры",
+      "count": 1413
+    },
+    {
+      "phrase": "маркировка красной икры",
+      "count": 314
+    },
+    {
+      "phrase": "маркировка икры честный знак",
+      "count": 288
+    },
+    {
+      "phrase": "маркировка банок икры",
+      "count": 187
+    },
+    {
+      "phrase": "икра без маркировки",
+      "count": 151
+    },
+    {
+      "phrase": "икра подлежит маркировке",
+      "count": 110
+    },
+    {
+      "phrase": "маркировка лососевой икры",
+      "count": 87
+    },
+    {
+      "phrase": "маркировка красной икры честный знак",
+      "count": 60
+    },
+    {
+      "phrase": "обязательная маркировка икры",
+      "count": 57
+    },
+    {
+      "phrase": "маркировка осетровой икры",
+      "count": 48
+    },
+    {
+      "phrase": "проверка маркировки икры",
+      "count": 45
+    },
+    {
+      "phrase": "оборудование для маркировки икры",
+      "count": 41
+    },
+    {
+      "phrase": "продажа икры без маркировки",
+      "count": 37
+    },
+    {
+      "phrase": "консультация по маркировке икры",
+      "count": 34
+    },
+    {
+      "phrase": "маркировка икры осетровых и лососевых",
+      "count": 28
+    },
+    {
+      "phrase": "правила маркировки икры",
+      "count": 25
+    },
+    {
+      "phrase": "постановление маркировка икры",
+      "count": 20
+    },
+    {
+      "phrase": "маркировка икры осетровых и лососевых рыб",
+      "count": 5
+    },
+    {
+      "phrase": "покупка оборудования для маркировки икры",
+      "count": 5
+    }
+  ]
+}

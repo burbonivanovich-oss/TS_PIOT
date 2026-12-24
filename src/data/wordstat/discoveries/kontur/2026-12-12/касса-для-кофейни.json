@@ -1,0 +1,59 @@
+{
+  "seed": "касса для кофейни",
+  "slug": "касса-для-кофейни",
+  "category": "audience",
+  "cluster": "horeca",
+  "fetchedAt": "2026-12-12T06:37:44.298Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "касса для кофеен",
+      "count": 315
+    },
+    {
+      "phrase": "касса для кофейни",
+      "count": 249
+    },
+    {
+      "phrase": "онлайн касса для кофейни",
+      "count": 79
+    },
+    {
+      "phrase": "касса самообслуживания для кофейни",
+      "count": 41
+    },
+    {
+      "phrase": "какая касса для кофейни",
+      "count": 14
+    },
+    {
+      "phrase": "стоимость кассы самообслуживания для кофейни",
+      "count": 8
+    },
+    {
+      "phrase": "касса самообслуживания для кофейни с iiko",
+      "count": 6
+    },
+    {
+      "phrase": "касса для кофейни на планшете",
+      "count": 6
+    },
+    {
+      "phrase": "касса самообслуживания для сети кофеен",
+      "count": 5
+    }
+  ]
+}

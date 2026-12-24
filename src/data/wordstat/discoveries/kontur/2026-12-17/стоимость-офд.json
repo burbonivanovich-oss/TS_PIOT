@@ -1,0 +1,99 @@
+{
+  "seed": "стоимость ОФД",
+  "slug": "стоимость-офд",
+  "category": "intent",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-17T17:54:55.118Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 19,
+  "phrases": [
+    {
+      "phrase": "стоимость офд",
+      "count": 620
+    },
+    {
+      "phrase": "стоимость услуг офд",
+      "count": 56
+    },
+    {
+      "phrase": "офд на год стоимость",
+      "count": 53
+    },
+    {
+      "phrase": "касса офд стоимость",
+      "count": 50
+    },
+    {
+      "phrase": "платформа офд стоимость",
+      "count": 48
+    },
+    {
+      "phrase": "стоимость офд на 12 месяцев",
+      "count": 35
+    },
+    {
+      "phrase": "первый офд стоимость",
+      "count": 35
+    },
+    {
+      "phrase": "астрал офд стоимость",
+      "count": 33
+    },
+    {
+      "phrase": "офд такском стоимость",
+      "count": 33
+    },
+    {
+      "phrase": "стоимость офд на 36 месяцев",
+      "count": 31
+    },
+    {
+      "phrase": "стоимость офд на 15 месяцев",
+      "count": 31
+    },
+    {
+      "phrase": "контур офд стоимость",
+      "count": 31
+    },
+    {
+      "phrase": "офд стоимость на 1 год",
+      "count": 19
+    },
+    {
+      "phrase": "1с чеки офд стоимость",
+      "count": 17
+    },
+    {
+      "phrase": "подписка офд стоимость",
+      "count": 17
+    },
+    {
+      "phrase": "яндекс офд стоимость",
+      "count": 15
+    },
+    {
+      "phrase": "1с чеки офд сервис стоимость",
+      "count": 12
+    },
+    {
+      "phrase": "сбис офд стоимость",
+      "count": 10
+    },
+    {
+      "phrase": "стоимость услуг офд в нижнем новгороде",
+      "count": 6
+    }
+  ]
+}

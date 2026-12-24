@@ -1,0 +1,71 @@
+{
+  "seed": "Меркурий для общепита",
+  "slug": "меркурий-для-общепита",
+  "category": "audience",
+  "cluster": "merkuriy",
+  "fetchedAt": "2026-12-04T21:31:42.846Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 12,
+  "phrases": [
+    {
+      "phrase": "меркурий для общепита",
+      "count": 502
+    },
+    {
+      "phrase": "меркурий программа для общепита",
+      "count": 98
+    },
+    {
+      "phrase": "меркурий для общепита регистрация",
+      "count": 97
+    },
+    {
+      "phrase": "меркурий для ип общепит",
+      "count": 93
+    },
+    {
+      "phrase": "система меркурий для общепита",
+      "count": 87
+    },
+    {
+      "phrase": "регистрация в меркурий для ип общепит",
+      "count": 47
+    },
+    {
+      "phrase": "регистрация в системе меркурий для общепита",
+      "count": 28
+    },
+    {
+      "phrase": "как зарегистрироваться в меркурий для ип общепита",
+      "count": 26
+    },
+    {
+      "phrase": "консультация по работе с меркурием для общепита",
+      "count": 25
+    },
+    {
+      "phrase": "программа меркурий для общепита как работать",
+      "count": 15
+    },
+    {
+      "phrase": "вид деятельности объекта для общепита в меркурии",
+      "count": 14
+    },
+    {
+      "phrase": "купить систему меркурий для общепита",
+      "count": 11
+    }
+  ]
+}

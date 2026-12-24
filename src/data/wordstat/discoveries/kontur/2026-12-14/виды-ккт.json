@@ -1,0 +1,67 @@
+{
+  "seed": "виды ККТ",
+  "slug": "виды-ккт",
+  "category": "intent",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-14T03:45:09.709Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 11,
+  "phrases": [
+    {
+      "phrase": "виды ккт",
+      "count": 850
+    },
+    {
+      "phrase": "виды чеков ккт",
+      "count": 132
+    },
+    {
+      "phrase": "виды применения ккт",
+      "count": 105
+    },
+    {
+      "phrase": "виды деятельности без ккт",
+      "count": 85
+    },
+    {
+      "phrase": "виды деятельности освобожденные от ккт",
+      "count": 75
+    },
+    {
+      "phrase": "виды деятельности не применяющие ккт",
+      "count": 65
+    },
+    {
+      "phrase": "вид оплаты ккт",
+      "count": 56
+    },
+    {
+      "phrase": "какие виды деятельности освобождены от ккт",
+      "count": 29
+    },
+    {
+      "phrase": "виды деятельности освобожденные от применения ккт",
+      "count": 26
+    },
+    {
+      "phrase": "основные виды ккт",
+      "count": 22
+    },
+    {
+      "phrase": "какие виды деятельности не требуют ккт",
+      "count": 7
+    }
+  ]
+}

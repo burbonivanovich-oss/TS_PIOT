@@ -1,0 +1,83 @@
+{
+  "seed": "маркировка табака",
+  "slug": "маркировка-табака",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-14T03:45:42.099Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 15,
+  "phrases": [
+    {
+      "phrase": "маркировка табака",
+      "count": 684
+    },
+    {
+      "phrase": "маркировка табаков",
+      "count": 684
+    },
+    {
+      "phrase": "табак без маркировки",
+      "count": 92
+    },
+    {
+      "phrase": "маркировка табака честный",
+      "count": 68
+    },
+    {
+      "phrase": "маркировка табака честный знак",
+      "count": 67
+    },
+    {
+      "phrase": "маркировка табаков для кальяна",
+      "count": 64
+    },
+    {
+      "phrase": "табак для кальяна маркировка",
+      "count": 64
+    },
+    {
+      "phrase": "продажа табака маркировка",
+      "count": 54
+    },
+    {
+      "phrase": "код маркировки табака",
+      "count": 48
+    },
+    {
+      "phrase": "маркировка жевательного табака",
+      "count": 47
+    },
+    {
+      "phrase": "продажа табака без маркировки",
+      "count": 35
+    },
+    {
+      "phrase": "маркировка сигарет табак",
+      "count": 26
+    },
+    {
+      "phrase": "маркировка табака постановление",
+      "count": 18
+    },
+    {
+      "phrase": "постановление правительства 224 маркировка табака",
+      "count": 8
+    },
+    {
+      "phrase": "оборудование для маркировки табака",
+      "count": 6
+    }
+  ]
+}

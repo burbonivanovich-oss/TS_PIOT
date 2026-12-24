@@ -1,0 +1,75 @@
+{
+  "seed": "маркировка антисептиков",
+  "slug": "маркировка-антисептиков",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-03T15:02:23.363Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 13,
+  "phrases": [
+    {
+      "phrase": "маркировка антисептиков",
+      "count": 543
+    },
+    {
+      "phrase": "маркировка антисептиков честный знак",
+      "count": 126
+    },
+    {
+      "phrase": "кожный антисептик маркировка",
+      "count": 75
+    },
+    {
+      "phrase": "маркировка антисептиков и дезинфицирующих",
+      "count": 74
+    },
+    {
+      "phrase": "маркировка антисептиков и дезинфицирующих средств",
+      "count": 69
+    },
+    {
+      "phrase": "антисептики для рук маркировка",
+      "count": 46
+    },
+    {
+      "phrase": "код маркировки антисептик",
+      "count": 43
+    },
+    {
+      "phrase": "обязательная маркировка антисептиков",
+      "count": 43
+    },
+    {
+      "phrase": "антисептики подлежащие маркировке",
+      "count": 31
+    },
+    {
+      "phrase": "правила маркировки антисептиков",
+      "count": 29
+    },
+    {
+      "phrase": "маркировка антисептиков и дезинфицирующих средств честный знак",
+      "count": 27
+    },
+    {
+      "phrase": "постановление маркировка антисептики",
+      "count": 14
+    },
+    {
+      "phrase": "антисептики маркировка сроки",
+      "count": 10
+    }
+  ]
+}

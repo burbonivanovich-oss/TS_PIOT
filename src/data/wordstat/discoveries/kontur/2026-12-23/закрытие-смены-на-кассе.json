@@ -1,0 +1,67 @@
+{
+  "seed": "закрытие смены на кассе",
+  "slug": "закрытие-смены-на-кассе",
+  "category": "problem",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-23T18:58:26.397Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 11,
+  "phrases": [
+    {
+      "phrase": "закрытие смены на кассе",
+      "count": 999
+    },
+    {
+      "phrase": "закрытие смены на кассе эвотор",
+      "count": 155
+    },
+    {
+      "phrase": "закрытие смены на кассе меркурий",
+      "count": 84
+    },
+    {
+      "phrase": "закрытие смены на кассе атол",
+      "count": 75
+    },
+    {
+      "phrase": "закрытие смены на кассе 1с",
+      "count": 50
+    },
+    {
+      "phrase": "закрытие смены на онлайн кассе",
+      "count": 49
+    },
+    {
+      "phrase": "закрытие смены на кассе меркурий 185ф",
+      "count": 45
+    },
+    {
+      "phrase": "смена на кассе открытие и закрытие",
+      "count": 43
+    },
+    {
+      "phrase": "как сделать закрытие смены на кассе",
+      "count": 41
+    },
+    {
+      "phrase": "закрытие смены на кассе эвотор 6",
+      "count": 10
+    },
+    {
+      "phrase": "закрытие смены на онлайн кассе эвотор",
+      "count": 6
+    }
+  ]
+}

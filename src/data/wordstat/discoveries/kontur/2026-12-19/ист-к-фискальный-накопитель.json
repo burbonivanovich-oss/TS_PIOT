@@ -1,0 +1,47 @@
+{
+  "seed": "истёк фискальный накопитель",
+  "slug": "ист-к-фискальный-накопитель",
+  "category": "problem",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-19T16:59:53.283Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 6,
+  "phrases": [
+    {
+      "phrase": "истек срок фискального накопителя",
+      "count": 271
+    },
+    {
+      "phrase": "фискальный накопитель истек срок действия",
+      "count": 118
+    },
+    {
+      "phrase": "истек фискальный накопитель что делать",
+      "count": 78
+    },
+    {
+      "phrase": "истек срок фискального накопителя что делать",
+      "count": 72
+    },
+    {
+      "phrase": "истек срок действия фискального накопителя что делать",
+      "count": 35
+    },
+    {
+      "phrase": "что значит истек срок службы фискального накопителя",
+      "count": 5
+    }
+  ]
+}

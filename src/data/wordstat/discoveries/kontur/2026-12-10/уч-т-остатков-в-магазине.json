@@ -1,0 +1,35 @@
+{
+  "seed": "учёт остатков в магазине",
+  "slug": "уч-т-остатков-в-магазине",
+  "category": "intent",
+  "cluster": "roznica",
+  "fetchedAt": "2026-12-10T04:19:05.058Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 3,
+  "phrases": [
+    {
+      "phrase": "учет остатков в магазине",
+      "count": 218
+    },
+    {
+      "phrase": "программа для учета остатков в магазине",
+      "count": 47
+    },
+    {
+      "phrase": "программа для учета остатков товаров в магазине",
+      "count": 25
+    }
+  ]
+}

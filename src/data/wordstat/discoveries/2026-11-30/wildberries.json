@@ -1,0 +1,8023 @@
+{
+  "seed": "Wildberries",
+  "slug": "wildberries",
+  "category": "entity",
+  "cluster": "marketplace",
+  "fetchedAt": "2026-11-30T14:45:50.085Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 2000,
+  "phrases": [
+    {
+      "phrase": "wildberries",
+      "count": 1429564
+    },
+    {
+      "phrase": "wildberries ru",
+      "count": 187918
+    },
+    {
+      "phrase": "wildberries интернет",
+      "count": 175205
+    },
+    {
+      "phrase": "магазин wildberries",
+      "count": 174834
+    },
+    {
+      "phrase": "wildberries интернет магазин",
+      "count": 167843
+    },
+    {
+      "phrase": "www wildberries",
+      "count": 65452
+    },
+    {
+      "phrase": "wb wildberries",
+      "count": 64406
+    },
+    {
+      "phrase": "www wildberries ru",
+      "count": 63720
+    },
+    {
+      "phrase": "https wildberries",
+      "count": 63118
+    },
+    {
+      "phrase": "https wildberries ru",
+      "count": 61372
+    },
+    {
+      "phrase": "магазин wildberries ru",
+      "count": 60494
+    },
+    {
+      "phrase": "wildberries ru интернет",
+      "count": 60309
+    },
+    {
+      "phrase": "wildberries ru интернет магазин",
+      "count": 60147
+    },
+    {
+      "phrase": "wb ru wildberries ru",
+      "count": 59562
+    },
+    {
+      "phrase": "wb ru магазин wildberries",
+      "count": 56959
+    },
+    {
+      "phrase": "wb ru wildberries интернет",
+      "count": 56935
+    },
+    {
+      "phrase": "wb ru интернет магазин wildberries",
+      "count": 56932
+    },
+    {
+      "phrase": "https www wildberries ru",
+      "count": 55295
+    },
+    {
+      "phrase": "wildberries catalog",
+      "count": 51645
+    },
+    {
+      "phrase": "wildberries ru catalog",
+      "count": 50894
+    },
+    {
+      "phrase": "wildberries aspx",
+      "count": 50452
+    },
+    {
+      "phrase": "www wildberries catalog",
+      "count": 49861
+    },
+    {
+      "phrase": "wildberries ru aspx",
+      "count": 49358
+    },
+    {
+      "phrase": "www wildberries ru catalog",
+      "count": 49169
+    },
+    {
+      "phrase": "https wildberries ru catalog",
+      "count": 48810
+    },
+    {
+      "phrase": "https www wildberries catalog",
+      "count": 48676
+    },
+    {
+      "phrase": "detail aspx wildberries",
+      "count": 48371
+    },
+    {
+      "phrase": "https www wildberries ru catalog",
+      "count": 48005
+    },
+    {
+      "phrase": "wildberries ru catalog detail",
+      "count": 47790
+    },
+    {
+      "phrase": "товары на wildberries",
+      "count": 47587
+    },
+    {
+      "phrase": "wildberries ru catalog detail aspx",
+      "count": 47497
+    },
+    {
+      "phrase": "https wildberries detail aspx",
+      "count": 46952
+    },
+    {
+      "phrase": "www wildberries ru catalog detail",
+      "count": 46839
+    },
+    {
+      "phrase": "www wildberries ru catalog detail aspx",
+      "count": 46560
+    },
+    {
+      "phrase": "https wildberries ru catalog detail aspx",
+      "count": 46131
+    },
+    {
+      "phrase": "купить на wildberries",
+      "count": 43870
+    },
+    {
+      "phrase": "wildberries сайт",
+      "count": 33697
+    },
+    {
+      "phrase": "wildberries официальный",
+      "count": 30539
+    },
+    {
+      "phrase": "wildberries size",
+      "count": 28600
+    },
+    {
+      "phrase": "wildberries ozon",
+      "count": 28423
+    },
+    {
+      "phrase": "wildberries официальный сайт",
+      "count": 23507
+    },
+    {
+      "phrase": "wildberries работа",
+      "count": 22878
+    },
+    {
+      "phrase": "промокоды wildberries",
+      "count": 20726
+    },
+    {
+      "phrase": "можно wildberries",
+      "count": 20388
+    },
+    {
+      "phrase": "wildberries ул",
+      "count": 20296
+    },
+    {
+      "phrase": "seller wildberries",
+      "count": 20192
+    },
+    {
+      "phrase": "пункт wildberries",
+      "count": 19991
+    },
+    {
+      "phrase": "wildberries отзывы",
+      "count": 19425
+    },
+    {
+      "phrase": "выдача wildberries",
+      "count": 17742
+    },
+    {
+      "phrase": "пункт выдачи wildberries",
+      "count": 17129
+    },
+    {
+      "phrase": "wildberries магазин официальное",
+      "count": 15816
+    },
+    {
+      "phrase": "wildberries официальный интернет",
+      "count": 15397
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный",
+      "count": 15384
+    },
+    {
+      "phrase": "wildberries услуги",
+      "count": 14772
+    },
+    {
+      "phrase": "приложение wildberries",
+      "count": 14610
+    },
+    {
+      "phrase": "фото wildberries",
+      "count": 14021
+    },
+    {
+      "phrase": "wildberries доставка",
+      "count": 13985
+    },
+    {
+      "phrase": "wildberries кабинет",
+      "count": 13771
+    },
+    {
+      "phrase": "wildberries отключить подписку",
+      "count": 13440
+    },
+    {
+      "phrase": "wildberries личный кабинет",
+      "count": 13212
+    },
+    {
+      "phrase": "карта wildberries",
+      "count": 12900
+    },
+    {
+      "phrase": "wildberries wildberries какая",
+      "count": 12613
+    },
+    {
+      "phrase": "1 wildberries",
+      "count": 12484
+    },
+    {
+      "phrase": "озон wildberries",
+      "count": 12240
+    },
+    {
+      "phrase": "где wildberries",
+      "count": 12068
+    },
+    {
+      "phrase": "телефон wildberries",
+      "count": 11946
+    },
+    {
+      "phrase": "найти wildberries",
+      "count": 11702
+    },
+    {
+      "phrase": "склад wildberries",
+      "count": 11577
+    },
+    {
+      "phrase": "скачать wildberries",
+      "count": 11526
+    },
+    {
+      "phrase": "сайт магазина wildberries",
+      "count": 11332
+    },
+    {
+      "phrase": "wildberries интернет сайт",
+      "count": 11230
+    },
+    {
+      "phrase": "wildberries интернет магазин сайт",
+      "count": 11175
+    },
+    {
+      "phrase": "wildberries цена",
+      "count": 11171
+    },
+    {
+      "phrase": "официальный сайт магазина wildberries",
+      "count": 10946
+    },
+    {
+      "phrase": "wildberries официальный сайт интернет",
+      "count": 10857
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт",
+      "count": 10844
+    },
+    {
+      "phrase": "wildberries деньги",
+      "count": 10700
+    },
+    {
+      "phrase": "возврат wildberries",
+      "count": 10495
+    },
+    {
+      "phrase": "пвз wildberries",
+      "count": 10419
+    },
+    {
+      "phrase": "покупки на wildberries",
+      "count": 10391
+    },
+    {
+      "phrase": "wildberries сколько",
+      "count": 10233
+    },
+    {
+      "phrase": "wildberries проверить",
+      "count": 10169
+    },
+    {
+      "phrase": "wildberries 2",
+      "count": 9816
+    },
+    {
+      "phrase": "консультация wildberries",
+      "count": 9642
+    },
+    {
+      "phrase": "wildberries ru сайт",
+      "count": 9594
+    },
+    {
+      "phrase": "заказать на wildberries",
+      "count": 9115
+    },
+    {
+      "phrase": "через wildberries",
+      "count": 8926
+    },
+    {
+      "phrase": "открытый wildberries",
+      "count": 8918
+    },
+    {
+      "phrase": "открой wildberries",
+      "count": 8881
+    },
+    {
+      "phrase": "wildberries ru официальный",
+      "count": 8399
+    },
+    {
+      "phrase": "wildberries женские",
+      "count": 8395
+    },
+    {
+      "phrase": "лет wildberries",
+      "count": 8309
+    },
+    {
+      "phrase": "верни wildberries",
+      "count": 8279
+    },
+    {
+      "phrase": "wildberries кошелек",
+      "count": 8243
+    },
+    {
+      "phrase": "номер wildberries",
+      "count": 8098
+    },
+    {
+      "phrase": "почему wildberries",
+      "count": 7944
+    },
+    {
+      "phrase": "вб wildberries",
+      "count": 7865
+    },
+    {
+      "phrase": "seller wildberries ru",
+      "count": 7717
+    },
+    {
+      "phrase": "продвижение на wildberries",
+      "count": 7642
+    },
+    {
+      "phrase": "wildberries ru подписка",
+      "count": 7528
+    },
+    {
+      "phrase": "wildberries клуб",
+      "count": 7451
+    },
+    {
+      "phrase": "wildberries ru отключить",
+      "count": 7385
+    },
+    {
+      "phrase": "wildberries ru отключить подписку",
+      "count": 7239
+    },
+    {
+      "phrase": "банки wildberries",
+      "count": 7098
+    },
+    {
+      "phrase": "wildberries оформлен",
+      "count": 7092
+    },
+    {
+      "phrase": "wildberries банк",
+      "count": 7067
+    },
+    {
+      "phrase": "скидки на wildberries",
+      "count": 7050
+    },
+    {
+      "phrase": "покупка товаров на wildberries",
+      "count": 6946
+    },
+    {
+      "phrase": "карточки товаров wildberries",
+      "count": 6667
+    },
+    {
+      "phrase": "3 wildberries",
+      "count": 6573
+    },
+    {
+      "phrase": "wildberries ru официальный сайт",
+      "count": 6551
+    },
+    {
+      "phrase": "wildberries зимний",
+      "count": 6430
+    },
+    {
+      "phrase": "сертификат wildberries",
+      "count": 6352
+    },
+    {
+      "phrase": "wildberries подписка клуб",
+      "count": 6134
+    },
+    {
+      "phrase": "как использовать wildberries",
+      "count": 6048
+    },
+    {
+      "phrase": "маркетплейс wildberries",
+      "count": 5960
+    },
+    {
+      "phrase": "wildberries оплата",
+      "count": 5931
+    },
+    {
+      "phrase": "wildberries что делает",
+      "count": 5917
+    },
+    {
+      "phrase": "можно ли на wildberries",
+      "count": 5840
+    },
+    {
+      "phrase": "targeturl wildberries",
+      "count": 5731
+    },
+    {
+      "phrase": "консультация по работе с wildberries",
+      "count": 5646
+    },
+    {
+      "phrase": "wildberries со",
+      "count": 5640
+    },
+    {
+      "phrase": "wildberries большие",
+      "count": 5579
+    },
+    {
+      "phrase": "wildberries 5",
+      "count": 5494
+    },
+    {
+      "phrase": "карточки для wildberries",
+      "count": 5482
+    },
+    {
+      "phrase": "wildberries 2026",
+      "count": 5466
+    },
+    {
+      "phrase": "как отключить wildberries",
+      "count": 5450
+    },
+    {
+      "phrase": "wildberries статус",
+      "count": 5377
+    },
+    {
+      "phrase": "поддержка wildberries",
+      "count": 5365
+    },
+    {
+      "phrase": "wildberries войти",
+      "count": 5327
+    },
+    {
+      "phrase": "wildberries размеры",
+      "count": 5228
+    },
+    {
+      "phrase": "wildberries 4",
+      "count": 5215
+    },
+    {
+      "phrase": "wildberries отследить",
+      "count": 5102
+    },
+    {
+      "phrase": "wildberries ru личный",
+      "count": 5072
+    },
+    {
+      "phrase": "продажа на wildberries",
+      "count": 5058
+    },
+    {
+      "phrase": "услуги по продвижению на wildberries",
+      "count": 5036
+    },
+    {
+      "phrase": "каталог wildberries",
+      "count": 4964
+    },
+    {
+      "phrase": "сделай wildberries",
+      "count": 4960
+    },
+    {
+      "phrase": "wildberries мужская",
+      "count": 4929
+    },
+    {
+      "phrase": "wildberries вакансии",
+      "count": 4928
+    },
+    {
+      "phrase": "wildberries курьер",
+      "count": 4897
+    },
+    {
+      "phrase": "wildberries данные",
+      "count": 4809
+    },
+    {
+      "phrase": "подписка на wildberries",
+      "count": 4804
+    },
+    {
+      "phrase": "покажи wildberries",
+      "count": 4793
+    },
+    {
+      "phrase": "wildberries улица",
+      "count": 4675
+    },
+    {
+      "phrase": "wildberries ru кабинет",
+      "count": 4663
+    },
+    {
+      "phrase": "wildberries ru личный кабинет",
+      "count": 4644
+    },
+    {
+      "phrase": "wildberries посылки",
+      "count": 4624
+    },
+    {
+      "phrase": "wildberries вход",
+      "count": 4607
+    },
+    {
+      "phrase": "бесплатные wildberries",
+      "count": 4553
+    },
+    {
+      "phrase": "wildberries код",
+      "count": 4553
+    },
+    {
+      "phrase": "номер телефона wildberries",
+      "count": 4354
+    },
+    {
+      "phrase": "реклама wildberries",
+      "count": 4315
+    },
+    {
+      "phrase": "новый wildberries",
+      "count": 4313
+    },
+    {
+      "phrase": "адреса wildberries",
+      "count": 4311
+    },
+    {
+      "phrase": "скачать приложение wildberries",
+      "count": 4230
+    },
+    {
+      "phrase": "версию wildberries",
+      "count": 4168
+    },
+    {
+      "phrase": "wildberries сервисы",
+      "count": 4153
+    },
+    {
+      "phrase": "wildberries хорошо",
+      "count": 4114
+    },
+    {
+      "phrase": "wildberries набор",
+      "count": 4084
+    },
+    {
+      "phrase": "получить wildberries",
+      "count": 4064
+    },
+    {
+      "phrase": "wildberries москва",
+      "count": 4046
+    },
+    {
+      "phrase": "возврат товара на wildberries",
+      "count": 4035
+    },
+    {
+      "phrase": "wildberries видео",
+      "count": 4035
+    },
+    {
+      "phrase": "нужен wildberries",
+      "count": 3988
+    },
+    {
+      "phrase": "куртка wildberries",
+      "count": 3970
+    },
+    {
+      "phrase": "wildberries черный",
+      "count": 3926
+    },
+    {
+      "phrase": "другое wildberries",
+      "count": 3790
+    },
+    {
+      "phrase": "акции wildberries",
+      "count": 3783
+    },
+    {
+      "phrase": "яндекс wildberries",
+      "count": 3775
+    },
+    {
+      "phrase": "купить товары на wildberries",
+      "count": 3763
+    },
+    {
+      "phrase": "wildberries купил озон",
+      "count": 3736
+    },
+    {
+      "phrase": "wildberries 10",
+      "count": 3736
+    },
+    {
+      "phrase": "магазин wildberries каталог",
+      "count": 3605
+    },
+    {
+      "phrase": "как вернуть товар на wildberries",
+      "count": 3596
+    },
+    {
+      "phrase": "wildberries условия",
+      "count": 3595
+    },
+    {
+      "phrase": "магазин wildberries товары",
+      "count": 3546
+    },
+    {
+      "phrase": "день wildberries",
+      "count": 3540
+    },
+    {
+      "phrase": "wildberries 6",
+      "count": 3538
+    },
+    {
+      "phrase": "wildberry интернет каталог",
+      "count": 3534
+    },
+    {
+      "phrase": "wildberries интернет магазин каталог",
+      "count": 3533
+    },
+    {
+      "phrase": "wildberries 8",
+      "count": 3504
+    },
+    {
+      "phrase": "статусы заказов wildberries",
+      "count": 3501
+    },
+    {
+      "phrase": "линия wildberries",
+      "count": 3498
+    },
+    {
+      "phrase": "wildberries горячая",
+      "count": 3451
+    },
+    {
+      "phrase": "wildberries отправить",
+      "count": 3406
+    },
+    {
+      "phrase": "как использовать промокод на wildberries",
+      "count": 3356
+    },
+    {
+      "phrase": "1 wildberries ru",
+      "count": 3321
+    },
+    {
+      "phrase": "wildberries перевод",
+      "count": 3301
+    },
+    {
+      "phrase": "https seller wildberries",
+      "count": 3296
+    },
+    {
+      "phrase": "горячая линия wildberries",
+      "count": 3290
+    },
+    {
+      "phrase": "wildberries город",
+      "count": 3277
+    },
+    {
+      "phrase": "забери wildberries",
+      "count": 3271
+    },
+    {
+      "phrase": "wildberries 7",
+      "count": 3263
+    },
+    {
+      "phrase": "выбирайте wildberries",
+      "count": 3261
+    },
+    {
+      "phrase": "юрист wildberries",
+      "count": 3255
+    },
+    {
+      "phrase": "https seller wildberries ru",
+      "count": 3250
+    },
+    {
+      "phrase": "костюм wildberries",
+      "count": 3238
+    },
+    {
+      "phrase": "wildberries поиск",
+      "count": 3191
+    },
+    {
+      "phrase": "1с wildberries",
+      "count": 3179
+    },
+    {
+      "phrase": "wildberries интеграция",
+      "count": 3175
+    },
+    {
+      "phrase": "сколько стоит wildberries",
+      "count": 3171
+    },
+    {
+      "phrase": "где найти wildberries",
+      "count": 3118
+    },
+    {
+      "phrase": "wildberries платье",
+      "count": 3086
+    },
+    {
+      "phrase": "отменить wildberries",
+      "count": 3083
+    },
+    {
+      "phrase": "wildberries частями",
+      "count": 3077
+    },
+    {
+      "phrase": "посмотреть на wildberries",
+      "count": 3039
+    },
+    {
+      "phrase": "wildberries подарочный",
+      "count": 3035
+    },
+    {
+      "phrase": "wildberries дома",
+      "count": 3035
+    },
+    {
+      "phrase": "wildberries ru клуб",
+      "count": 3027
+    },
+    {
+      "phrase": "wildberries нея",
+      "count": 3023
+    },
+    {
+      "phrase": "wildberries списали",
+      "count": 3014
+    },
+    {
+      "phrase": "вещи wildberries",
+      "count": 3013
+    },
+    {
+      "phrase": "wildberries час",
+      "count": 3009
+    },
+    {
+      "phrase": "wildberries часы",
+      "count": 3009
+    },
+    {
+      "phrase": "wildberries 12",
+      "count": 2970
+    },
+    {
+      "phrase": "wildberries дешевле",
+      "count": 2969
+    },
+    {
+      "phrase": "баллы wildberries",
+      "count": 2934
+    },
+    {
+      "phrase": "детский wildberries",
+      "count": 2932
+    },
+    {
+      "phrase": "wildberries ru отключить подписку клуб",
+      "count": 2914
+    },
+    {
+      "phrase": "wildberries интернет магазин товаров",
+      "count": 2879
+    },
+    {
+      "phrase": "претензия wildberries",
+      "count": 2876
+    },
+    {
+      "phrase": "wildberries для продавцов",
+      "count": 2859
+    },
+    {
+      "phrase": "wildberries спб",
+      "count": 2851
+    },
+    {
+      "phrase": "wildberries каталог товаров",
+      "count": 2833
+    },
+    {
+      "phrase": "wildberries 0",
+      "count": 2832
+    },
+    {
+      "phrase": "проверки wildberries",
+      "count": 2830
+    },
+    {
+      "phrase": "wildberries время",
+      "count": 2789
+    },
+    {
+      "phrase": "wildberries рассрочка",
+      "count": 2782
+    },
+    {
+      "phrase": "кабинет wildberries войти",
+      "count": 2762
+    },
+    {
+      "phrase": "wildberries личный кабинет войти",
+      "count": 2749
+    },
+    {
+      "phrase": "wildberry маркет",
+      "count": 2729
+    },
+    {
+      "phrase": "ким wildberries",
+      "count": 2712
+    },
+    {
+      "phrase": "wildberries обучение",
+      "count": 2660
+    },
+    {
+      "phrase": "wildberries отказаться",
+      "count": 2639
+    },
+    {
+      "phrase": "wildberries бел",
+      "count": 2636
+    },
+    {
+      "phrase": "wildberries компании",
+      "count": 2611
+    },
+    {
+      "phrase": "маркетплейсы ozon wildberries",
+      "count": 2608
+    },
+    {
+      "phrase": "одежда на wildberries",
+      "count": 2605
+    },
+    {
+      "phrase": "wildberries корп",
+      "count": 2600
+    },
+    {
+      "phrase": "программа wildberries",
+      "count": 2597
+    },
+    {
+      "phrase": "получение wildberries",
+      "count": 2592
+    },
+    {
+      "phrase": "wildberries там",
+      "count": 2585
+    },
+    {
+      "phrase": "wildberries на русском",
+      "count": 2581
+    },
+    {
+      "phrase": "pro wildberries",
+      "count": 2577
+    },
+    {
+      "phrase": "артикул на wildberries",
+      "count": 2571
+    },
+    {
+      "phrase": "центры wildberries",
+      "count": 2565
+    },
+    {
+      "phrase": "удали wildberries",
+      "count": 2558
+    },
+    {
+      "phrase": "настройку wildberries",
+      "count": 2496
+    },
+    {
+      "phrase": "wildberries проверить статус",
+      "count": 2492
+    },
+    {
+      "phrase": "wildberries ru 2",
+      "count": 2489
+    },
+    {
+      "phrase": "wildberries 18",
+      "count": 2442
+    },
+    {
+      "phrase": "настрой wildberries",
+      "count": 2442
+    },
+    {
+      "phrase": "консультация юриста по wildberries",
+      "count": 2439
+    },
+    {
+      "phrase": "настроить wildberries",
+      "count": 2429
+    },
+    {
+      "phrase": "wildberries россия",
+      "count": 2423
+    },
+    {
+      "phrase": "wildberries магазин спб",
+      "count": 2405
+    },
+    {
+      "phrase": "wildberries ru войти",
+      "count": 2404
+    },
+    {
+      "phrase": "каталог товаров магазина wildberries",
+      "count": 2397
+    },
+    {
+      "phrase": "wildberries интернет спб",
+      "count": 2392
+    },
+    {
+      "phrase": "wildberries aliexpress",
+      "count": 2391
+    },
+    {
+      "phrase": "wildberries интернет магазин спб",
+      "count": 2390
+    },
+    {
+      "phrase": "wildberries стать",
+      "count": 2386
+    },
+    {
+      "phrase": "wildberries интернет каталог товаров",
+      "count": 2380
+    },
+    {
+      "phrase": "wildberries интернет магазин каталог товаров",
+      "count": 2380
+    },
+    {
+      "phrase": "wildberries китай",
+      "count": 2379
+    },
+    {
+      "phrase": "wildberries 15",
+      "count": 2347
+    },
+    {
+      "phrase": "wildberries стал",
+      "count": 2337
+    },
+    {
+      "phrase": "регистрация на wildberries",
+      "count": 2331
+    },
+    {
+      "phrase": "отслеживание wildberries",
+      "count": 2312
+    },
+    {
+      "phrase": "wildberries яндекс маркет",
+      "count": 2303
+    },
+    {
+      "phrase": "оптимизация wildberries",
+      "count": 2303
+    },
+    {
+      "phrase": "как проверить заказ на wildberries",
+      "count": 2302
+    },
+    {
+      "phrase": "на без на wildberries",
+      "count": 2293
+    },
+    {
+      "phrase": "сайт wildberries подписка",
+      "count": 2293
+    },
+    {
+      "phrase": "ближайший wildberries",
+      "count": 2265
+    },
+    {
+      "phrase": "татьяна wildberries",
+      "count": 2261
+    },
+    {
+      "phrase": "wildberries чеки",
+      "count": 2260
+    },
+    {
+      "phrase": "wildberries 9",
+      "count": 2259
+    },
+    {
+      "phrase": "сайт wildberries отключить",
+      "count": 2247
+    },
+    {
+      "phrase": "скачать вб wildberries",
+      "count": 2246
+    },
+    {
+      "phrase": "wildberries 20",
+      "count": 2237
+    },
+    {
+      "phrase": "wildberries вход в личный",
+      "count": 2230
+    },
+    {
+      "phrase": "wildberries под",
+      "count": 2221
+    },
+    {
+      "phrase": "цвета wildberries",
+      "count": 2218
+    },
+    {
+      "phrase": "подарочный сертификат wildberries",
+      "count": 2216
+    },
+    {
+      "phrase": "сайт товаров wildberries",
+      "count": 2215
+    },
+    {
+      "phrase": "сайт wildberries отключить подписку",
+      "count": 2210
+    },
+    {
+      "phrase": "wildberries ru вход",
+      "count": 2196
+    },
+    {
+      "phrase": "как отследить заказ на wildberries",
+      "count": 2186
+    },
+    {
+      "phrase": "магазин wildberries купить",
+      "count": 2186
+    },
+    {
+      "phrase": "wildberries книги",
+      "count": 2148
+    },
+    {
+      "phrase": "wildberries нижний",
+      "count": 2138
+    },
+    {
+      "phrase": "скачать wildberries бесплатно",
+      "count": 2137
+    },
+    {
+      "phrase": "сроки wildberries",
+      "count": 2136
+    },
+    {
+      "phrase": "правильно wildberries",
+      "count": 2112
+    },
+    {
+      "phrase": "wildberries ближний",
+      "count": 2111
+    },
+    {
+      "phrase": "татьяна ким wildberries",
+      "count": 2111
+    },
+    {
+      "phrase": "смартфон wildberries",
+      "count": 2087
+    },
+    {
+      "phrase": "wildberries 14",
+      "count": 2085
+    },
+    {
+      "phrase": "выдача заказов wildberries",
+      "count": 2082
+    },
+    {
+      "phrase": "см wildberries",
+      "count": 2075
+    },
+    {
+      "phrase": "2 1 wildberries",
+      "count": 2075
+    },
+    {
+      "phrase": "косметика wildberries",
+      "count": 2074
+    },
+    {
+      "phrase": "как продавать на wildberries",
+      "count": 2058
+    },
+    {
+      "phrase": "wildberries вход в личный кабинет",
+      "count": 2057
+    },
+    {
+      "phrase": "как отключить wildberries клуб",
+      "count": 2051
+    },
+    {
+      "phrase": "товары wildberries ozon",
+      "count": 2031
+    },
+    {
+      "phrase": "игрушки на wildberries",
+      "count": 2022
+    },
+    {
+      "phrase": "wildberries дали",
+      "count": 2008
+    },
+    {
+      "phrase": "wildberries профиль",
+      "count": 2005
+    },
+    {
+      "phrase": "wildberries subscription",
+      "count": 2000
+    },
+    {
+      "phrase": "дай wildberries",
+      "count": 2000
+    },
+    {
+      "phrase": "сейчас wildberries",
+      "count": 1990
+    },
+    {
+      "phrase": "wildberries ru интернет магазин официальный",
+      "count": 1985
+    },
+    {
+      "phrase": "wildberries помощь",
+      "count": 1976
+    },
+    {
+      "phrase": "wildberries логистика",
+      "count": 1973
+    },
+    {
+      "phrase": "wildberries ru subscription",
+      "count": 1962
+    },
+    {
+      "phrase": "wildberries бренд",
+      "count": 1956
+    },
+    {
+      "phrase": "wildberries девочки",
+      "count": 1953
+    },
+    {
+      "phrase": "выдача товаров wildberries",
+      "count": 1952
+    },
+    {
+      "phrase": "сайт wildberries войти",
+      "count": 1949
+    },
+    {
+      "phrase": "куликов wildberries",
+      "count": 1945
+    },
+    {
+      "phrase": "wildberries чехлы",
+      "count": 1934
+    },
+    {
+      "phrase": "шаблоны для wildberries",
+      "count": 1934
+    },
+    {
+      "phrase": "ип wildberries",
+      "count": 1932
+    },
+    {
+      "phrase": "wildberries заходи",
+      "count": 1932
+    },
+    {
+      "phrase": "менеджер wildberries",
+      "count": 1931
+    },
+    {
+      "phrase": "на wildberries самые",
+      "count": 1926
+    },
+    {
+      "phrase": "пункт выдачи заказов wildberries",
+      "count": 1918
+    },
+    {
+      "phrase": "wildberries спортивная",
+      "count": 1905
+    },
+    {
+      "phrase": "wildberries увеличил",
+      "count": 1899
+    },
+    {
+      "phrase": "стоимость wildberries",
+      "count": 1899
+    },
+    {
+      "phrase": "wildberries 50",
+      "count": 1890
+    },
+    {
+      "phrase": "переведи wildberries",
+      "count": 1883
+    },
+    {
+      "phrase": "яндекс ozon wildberries",
+      "count": 1882
+    },
+    {
+      "phrase": "машина wildberries",
+      "count": 1879
+    },
+    {
+      "phrase": "аккаунты wildberries",
+      "count": 1865
+    },
+    {
+      "phrase": "wildberries г",
+      "count": 1865
+    },
+    {
+      "phrase": "wildberries интернет купить",
+      "count": 1852
+    },
+    {
+      "phrase": "wildberries как отключить подписку клуб",
+      "count": 1844
+    },
+    {
+      "phrase": "оформление wildberries",
+      "count": 1837
+    },
+    {
+      "phrase": "как связаться с wildberries",
+      "count": 1827
+    },
+    {
+      "phrase": "алиса wildberries",
+      "count": 1826
+    },
+    {
+      "phrase": "wildberries счета",
+      "count": 1826
+    },
+    {
+      "phrase": "wildberries начало",
+      "count": 1818
+    },
+    {
+      "phrase": "аналитика wildberries",
+      "count": 1817
+    },
+    {
+      "phrase": "аналитики wildberries",
+      "count": 1817
+    },
+    {
+      "phrase": "wildberries район",
+      "count": 1814
+    },
+    {
+      "phrase": "wildberries алексей куликов",
+      "count": 1814
+    },
+    {
+      "phrase": "подключить wildberries",
+      "count": 1812
+    },
+    {
+      "phrase": "служба wildberries",
+      "count": 1811
+    },
+    {
+      "phrase": "wildberries недорогие",
+      "count": 1811
+    },
+    {
+      "phrase": "wb ru wildberries официальный",
+      "count": 1811
+    },
+    {
+      "phrase": "как узнать на wildberries",
+      "count": 1795
+    },
+    {
+      "phrase": "продвижение товаров на wildberries",
+      "count": 1789
+    },
+    {
+      "phrase": "wildberries повышает",
+      "count": 1786
+    },
+    {
+      "phrase": "пункт выдачи товаров wildberries",
+      "count": 1780
+    },
+    {
+      "phrase": "купить интернет магазине wildberries",
+      "count": 1775
+    },
+    {
+      "phrase": "хочу wildberries",
+      "count": 1773
+    },
+    {
+      "phrase": "wildberries ru товары",
+      "count": 1768
+    },
+    {
+      "phrase": "wildberries селлер",
+      "count": 1766
+    },
+    {
+      "phrase": "есть ли на wildberries",
+      "count": 1765
+    },
+    {
+      "phrase": "wildberries 100",
+      "count": 1759
+    },
+    {
+      "phrase": "wildberries покупает",
+      "count": 1757
+    },
+    {
+      "phrase": "ссылка на wildberries",
+      "count": 1755
+    },
+    {
+      "phrase": "товары продавца wildberries",
+      "count": 1745
+    },
+    {
+      "phrase": "как оплатить wildberries",
+      "count": 1736
+    },
+    {
+      "phrase": "смотреть wildberries",
+      "count": 1730
+    },
+    {
+      "phrase": "wildberries 17",
+      "count": 1717
+    },
+    {
+      "phrase": "открыть пункт wildberries",
+      "count": 1706
+    },
+    {
+      "phrase": "интернет сайт wildberries ru",
+      "count": 1703
+    },
+    {
+      "phrase": "теплый wildberries",
+      "count": 1702
+    },
+    {
+      "phrase": "wildberries официальный каталог",
+      "count": 1698
+    },
+    {
+      "phrase": "wildberries ru 0",
+      "count": 1695
+    },
+    {
+      "phrase": "сайт wildberries ru интернет магазин",
+      "count": 1695
+    },
+    {
+      "phrase": "wildberries 40",
+      "count": 1686
+    },
+    {
+      "phrase": "комиссия wildberries",
+      "count": 1683
+    },
+    {
+      "phrase": "сайт wildberries каталог",
+      "count": 1682
+    },
+    {
+      "phrase": "заказать товары на wildberries",
+      "count": 1682
+    },
+    {
+      "phrase": "wildberries маленький",
+      "count": 1673
+    },
+    {
+      "phrase": "хранение wildberries",
+      "count": 1673
+    },
+    {
+      "phrase": "игра wildberries",
+      "count": 1672
+    },
+    {
+      "phrase": "доставка товаров на wildberries",
+      "count": 1670
+    },
+    {
+      "phrase": "товара через wildberries",
+      "count": 1670
+    },
+    {
+      "phrase": "как оформить заказ на wildberries",
+      "count": 1663
+    },
+    {
+      "phrase": "wildberries официальный сайт каталог",
+      "count": 1661
+    },
+    {
+      "phrase": "1 www wildberries ru",
+      "count": 1659
+    },
+    {
+      "phrase": "создание wildberries",
+      "count": 1652
+    },
+    {
+      "phrase": "что значит wildberries",
+      "count": 1644
+    },
+    {
+      "phrase": "села wildberries",
+      "count": 1634
+    },
+    {
+      "phrase": "брюки wildberries",
+      "count": 1632
+    },
+    {
+      "phrase": "картинка wildberries",
+      "count": 1631
+    },
+    {
+      "phrase": "закрой wildberries",
+      "count": 1628
+    },
+    {
+      "phrase": "wildberries закрыли",
+      "count": 1624
+    },
+    {
+      "phrase": "wildberries закрыт",
+      "count": 1624
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный каталог",
+      "count": 1623
+    },
+    {
+      "phrase": "активируй wildberries",
+      "count": 1622
+    },
+    {
+      "phrase": "wb wildberries сайт",
+      "count": 1620
+    },
+    {
+      "phrase": "wildberries ru телефоны",
+      "count": 1617
+    },
+    {
+      "phrase": "wildberries магазины официальный сайт каталог",
+      "count": 1616
+    },
+    {
+      "phrase": "wb интернет магазин wildberries официальный",
+      "count": 1611
+    },
+    {
+      "phrase": "где купить wildberries",
+      "count": 1607
+    },
+    {
+      "phrase": "обучение работе с wildberries",
+      "count": 1606
+    },
+    {
+      "phrase": "www wildberries ru официальный",
+      "count": 1606
+    },
+    {
+      "phrase": "как удалить wildberries",
+      "count": 1604
+    },
+    {
+      "phrase": "https www wildberries ru 1",
+      "count": 1596
+    },
+    {
+      "phrase": "wildberries интернет каталог сайт",
+      "count": 1594
+    },
+    {
+      "phrase": "сайт интернет магазина wildberries каталог",
+      "count": 1594
+    },
+    {
+      "phrase": "wb ru wildberries официальный интернет",
+      "count": 1590
+    },
+    {
+      "phrase": "wb ru интернет магазин wildberries официальный",
+      "count": 1590
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт каталог",
+      "count": 1589
+    },
+    {
+      "phrase": "wildberries 13",
+      "count": 1589
+    },
+    {
+      "phrase": "wildberries ru сайт войти",
+      "count": 1588
+    },
+    {
+      "phrase": "вернет ли wildberries",
+      "count": 1586
+    },
+    {
+      "phrase": "ozon цена wildberries",
+      "count": 1579
+    },
+    {
+      "phrase": "как проверить статус заказа на wildberries",
+      "count": 1574
+    },
+    {
+      "phrase": "сбербанк wildberries",
+      "count": 1568
+    },
+    {
+      "phrase": "wildberries корзина",
+      "count": 1566
+    },
+    {
+      "phrase": "ozon wildberries яндекс маркет",
+      "count": 1565
+    },
+    {
+      "phrase": "кабинет wildberries сайт",
+      "count": 1564
+    },
+    {
+      "phrase": "wildberries браузер",
+      "count": 1563
+    },
+    {
+      "phrase": "wildberries сайт личный кабинет",
+      "count": 1555
+    },
+    {
+      "phrase": "wildberries не приходит",
+      "count": 1554
+    },
+    {
+      "phrase": "промокоды wildberries 2026",
+      "count": 1550
+    },
+    {
+      "phrase": "wildberries официальный личный кабинет",
+      "count": 1548
+    },
+    {
+      "phrase": "wildberries комплект",
+      "count": 1548
+    },
+    {
+      "phrase": "чат wildberries",
+      "count": 1540
+    },
+    {
+      "phrase": "wildberries красная",
+      "count": 1537
+    },
+    {
+      "phrase": "сайт wb ru wildberries",
+      "count": 1536
+    },
+    {
+      "phrase": "купить мужские wildberries",
+      "count": 1535
+    },
+    {
+      "phrase": "wildberries полная",
+      "count": 1532
+    },
+    {
+      "phrase": "wildberries новогодняя",
+      "count": 1525
+    },
+    {
+      "phrase": "график wildberries",
+      "count": 1519
+    },
+    {
+      "phrase": "wildberries ресейл",
+      "count": 1514
+    },
+    {
+      "phrase": "wildberries ru официальный сайт магазина",
+      "count": 1512
+    },
+    {
+      "phrase": "ботинки wildberries",
+      "count": 1512
+    },
+    {
+      "phrase": "открыт пункт выдачи wildberries",
+      "count": 1510
+    },
+    {
+      "phrase": "сортировочный центр wildberries",
+      "count": 1509
+    },
+    {
+      "phrase": "открыть пункт выдачи wildberries",
+      "count": 1507
+    },
+    {
+      "phrase": "история wildberries",
+      "count": 1506
+    },
+    {
+      "phrase": "до скольки wildberries",
+      "count": 1502
+    },
+    {
+      "phrase": "как составить претензию на wildberries",
+      "count": 1496
+    },
+    {
+      "phrase": "wildberries search",
+      "count": 1487
+    },
+    {
+      "phrase": "wildberries ru catalog 0",
+      "count": 1481
+    },
+    {
+      "phrase": "авито wildberries",
+      "count": 1479
+    },
+    {
+      "phrase": "wildberries ленина",
+      "count": 1478
+    },
+    {
+      "phrase": "wildberries id",
+      "count": 1475
+    },
+    {
+      "phrase": "куда wildberries",
+      "count": 1475
+    },
+    {
+      "phrase": "wildberries поставки",
+      "count": 1463
+    },
+    {
+      "phrase": "wildberries войти в личный",
+      "count": 1463
+    },
+    {
+      "phrase": "wildberries вводить",
+      "count": 1463
+    },
+    {
+      "phrase": "служба поддержки wildberries",
+      "count": 1460
+    },
+    {
+      "phrase": "купить женский wildberries",
+      "count": 1454
+    },
+    {
+      "phrase": "wildberries вывести",
+      "count": 1454
+    },
+    {
+      "phrase": "wildberries большие размеры",
+      "count": 1454
+    },
+    {
+      "phrase": "гендиректор wildberries",
+      "count": 1454
+    },
+    {
+      "phrase": "wildberries 60",
+      "count": 1449
+    },
+    {
+      "phrase": "wildberries онлайн",
+      "count": 1448
+    },
+    {
+      "phrase": "wildberries алмазная",
+      "count": 1444
+    },
+    {
+      "phrase": "wildberries описание",
+      "count": 1441
+    },
+    {
+      "phrase": "qr wildberries",
+      "count": 1438
+    },
+    {
+      "phrase": "wildberries где можно",
+      "count": 1437
+    },
+    {
+      "phrase": "https www wildberries ru catalog 1",
+      "count": 1436
+    },
+    {
+      "phrase": "wildberries мозаика",
+      "count": 1433
+    },
+    {
+      "phrase": "wildberries ru официальный сайт интернет",
+      "count": 1430
+    },
+    {
+      "phrase": "wildberries ru интернет магазин официальный сайт",
+      "count": 1429
+    },
+    {
+      "phrase": "как пользоваться wildberries",
+      "count": 1427
+    },
+    {
+      "phrase": "заявку на wildberries",
+      "count": 1427
+    },
+    {
+      "phrase": "м wildberries",
+      "count": 1426
+    },
+    {
+      "phrase": "https www wildberries ru 2",
+      "count": 1424
+    },
+    {
+      "phrase": "wildberries официальный сайт личный",
+      "count": 1424
+    },
+    {
+      "phrase": "включи wildberries",
+      "count": 1419
+    },
+    {
+      "phrase": "скидки на товары wildberries",
+      "count": 1418
+    },
+    {
+      "phrase": "wildberries автомобили",
+      "count": 1416
+    },
+    {
+      "phrase": "wildberries покупатель",
+      "count": 1415
+    },
+    {
+      "phrase": "сайт www wildberries",
+      "count": 1407
+    },
+    {
+      "phrase": "wildberries russ",
+      "count": 1406
+    },
+    {
+      "phrase": "wildberries ru catalog 2",
+      "count": 1400
+    },
+    {
+      "phrase": "wildberries ru номер",
+      "count": 1400
+    },
+    {
+      "phrase": "wildberries тарифы",
+      "count": 1398
+    },
+    {
+      "phrase": "wildberries клиент",
+      "count": 1397
+    },
+    {
+      "phrase": "wildberries ru search",
+      "count": 1396
+    },
+    {
+      "phrase": "wildberries белье",
+      "count": 1396
+    },
+    {
+      "phrase": "wildberries д",
+      "count": 1396
+    },
+    {
+      "phrase": "коробки wildberries",
+      "count": 1394
+    },
+    {
+      "phrase": "www wildberries ru сайт",
+      "count": 1394
+    },
+    {
+      "phrase": "wildberries телефон горячей",
+      "count": 1392
+    },
+    {
+      "phrase": "3 wildberries ru",
+      "count": 1388
+    },
+    {
+      "phrase": "wildberries ru купить",
+      "count": 1387
+    },
+    {
+      "phrase": "www wildberries ru личный",
+      "count": 1387
+    },
+    {
+      "phrase": "wildberries оплата частями",
+      "count": 1383
+    },
+    {
+      "phrase": "до скольки работает wildberries",
+      "count": 1380
+    },
+    {
+      "phrase": "какие товары на wildberries",
+      "count": 1377
+    },
+    {
+      "phrase": "wildberries seller личный",
+      "count": 1372
+    },
+    {
+      "phrase": "global wildberries",
+      "count": 1370
+    },
+    {
+      "phrase": "wildberries документы",
+      "count": 1370
+    },
+    {
+      "phrase": "wildberries женские зимние",
+      "count": 1367
+    },
+    {
+      "phrase": "www wildberries seller",
+      "count": 1366
+    },
+    {
+      "phrase": "обувь на wildberries",
+      "count": 1364
+    },
+    {
+      "phrase": "анализ wildberries",
+      "count": 1361
+    },
+    {
+      "phrase": "баланса wildberries",
+      "count": 1361
+    },
+    {
+      "phrase": "wildberries екатеринбург",
+      "count": 1358
+    },
+    {
+      "phrase": "добавь wildberries",
+      "count": 1356
+    },
+    {
+      "phrase": "https www wildberries ru catalog 2",
+      "count": 1355
+    },
+    {
+      "phrase": "установить wildberries",
+      "count": 1349
+    },
+    {
+      "phrase": "телефон горячей линии wildberries",
+      "count": 1348
+    },
+    {
+      "phrase": "wb ru wildberries официальный сайт",
+      "count": 1344
+    },
+    {
+      "phrase": "wildberries ваша",
+      "count": 1341
+    },
+    {
+      "phrase": "просто wildberries",
+      "count": 1340
+    },
+    {
+      "phrase": "ближайший пункт wildberries",
+      "count": 1339
+    },
+    {
+      "phrase": "www seller wildberries ru",
+      "count": 1338
+    },
+    {
+      "phrase": "wildberries отправить посылку",
+      "count": 1335
+    },
+    {
+      "phrase": "qr код wildberries",
+      "count": 1334
+    },
+    {
+      "phrase": "wildberries ответ",
+      "count": 1330
+    },
+    {
+      "phrase": "wildberries штраф",
+      "count": 1320
+    },
+    {
+      "phrase": "api wildberries",
+      "count": 1319
+    },
+    {
+      "phrase": "24 wildberries",
+      "count": 1318
+    },
+    {
+      "phrase": "wildberries ru catalog search",
+      "count": 1317
+    },
+    {
+      "phrase": "wildberries официальный сайт личный кабинет",
+      "count": 1308
+    },
+    {
+      "phrase": "работа пунктов wildberries",
+      "count": 1308
+    },
+    {
+      "phrase": "где находится wildberries",
+      "count": 1307
+    },
+    {
+      "phrase": "wildberries берет",
+      "count": 1307
+    },
+    {
+      "phrase": "собран wildberries",
+      "count": 1305
+    },
+    {
+      "phrase": "где товар wildberries",
+      "count": 1302
+    },
+    {
+      "phrase": "wildberries магазин москва",
+      "count": 1301
+    },
+    {
+      "phrase": "заказ товаров wildberries",
+      "count": 1300
+    },
+    {
+      "phrase": "на wildberries алмазные мозаики",
+      "count": 1300
+    },
+    {
+      "phrase": "директор wildberries",
+      "count": 1298
+    },
+    {
+      "phrase": "втб wildberries",
+      "count": 1294
+    },
+    {
+      "phrase": "модель wildberries",
+      "count": 1290
+    },
+    {
+      "phrase": "wildberries 21",
+      "count": 1289
+    },
+    {
+      "phrase": "wildberries перешел",
+      "count": 1288
+    },
+    {
+      "phrase": "wildberries курс",
+      "count": 1285
+    },
+    {
+      "phrase": "wildberries catalog search aspx search",
+      "count": 1284
+    },
+    {
+      "phrase": "продажа товаров на wildberries",
+      "count": 1284
+    },
+    {
+      "phrase": "интеграция с маркетплейсом wildberries",
+      "count": 1283
+    },
+    {
+      "phrase": "начать на wildberries",
+      "count": 1282
+    },
+    {
+      "phrase": "раздел wildberries",
+      "count": 1280
+    },
+    {
+      "phrase": "wildberries побыстрее",
+      "count": 1279
+    },
+    {
+      "phrase": "wildberries ru женская",
+      "count": 1279
+    },
+    {
+      "phrase": "футболка wildberries",
+      "count": 1278
+    },
+    {
+      "phrase": "масло wildberries",
+      "count": 1273
+    },
+    {
+      "phrase": "wildberries s",
+      "count": 1272
+    },
+    {
+      "phrase": "wildberries ru вход в личный",
+      "count": 1271
+    },
+    {
+      "phrase": "wildberries личный кабинет по номеру",
+      "count": 1268
+    },
+    {
+      "phrase": "wildberries работа на складе",
+      "count": 1268
+    },
+    {
+      "phrase": "wildberries каталог товаров официальный",
+      "count": 1265
+    },
+    {
+      "phrase": "интеграция 1с с маркетплейсами wildberries",
+      "count": 1259
+    },
+    {
+      "phrase": "система wildberries",
+      "count": 1259
+    },
+    {
+      "phrase": "купить на ozon или wildberries",
+      "count": 1259
+    },
+    {
+      "phrase": "бонусы wildberries",
+      "count": 1257
+    },
+    {
+      "phrase": "отчеты wildberries",
+      "count": 1257
+    },
+    {
+      "phrase": "электронный wildberries",
+      "count": 1250
+    },
+    {
+      "phrase": "wildberries куклы",
+      "count": 1249
+    },
+    {
+      "phrase": "wildberries wb клуб",
+      "count": 1249
+    },
+    {
+      "phrase": "каталог товаров сайта wildberries",
+      "count": 1249
+    },
+    {
+      "phrase": "wildberries интернет магазин каталог товаров официальный",
+      "count": 1248
+    },
+    {
+      "phrase": "wildberries https wb ru",
+      "count": 1248
+    },
+    {
+      "phrase": "подарки на wildberries",
+      "count": 1246
+    },
+    {
+      "phrase": "wildberries 1 1 3",
+      "count": 1245
+    },
+    {
+      "phrase": "wildberries ru вход в личный кабинет",
+      "count": 1240
+    },
+    {
+      "phrase": "сайт wb интернет магазин wildberries",
+      "count": 1237
+    },
+    {
+      "phrase": "кабинет seller wildberries",
+      "count": 1232
+    },
+    {
+      "phrase": "wildberries последние",
+      "count": 1231
+    },
+    {
+      "phrase": "wildberries официальный сайт каталог товаров",
+      "count": 1231
+    },
+    {
+      "phrase": "фирмы wildberries",
+      "count": 1230
+    },
+    {
+      "phrase": "ближайший выдача wildberries",
+      "count": 1230
+    },
+    {
+      "phrase": "wildberries надо",
+      "count": 1228
+    },
+    {
+      "phrase": "ближайший пункт выдачи wildberries",
+      "count": 1225
+    },
+    {
+      "phrase": "деньги на wildberries кошелек",
+      "count": 1225
+    },
+    {
+      "phrase": "wildberries ru catalog 0 search aspx",
+      "count": 1222
+    },
+    {
+      "phrase": "wildberries интернет личный",
+      "count": 1221
+    },
+    {
+      "phrase": "wb ru интернет магазин wildberries сайт",
+      "count": 1220
+    },
+    {
+      "phrase": "сайт wildberries интернет магазин каталог товаров",
+      "count": 1219
+    },
+    {
+      "phrase": "https www wildberries seller",
+      "count": 1217
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт товары",
+      "count": 1217
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт каталог товаров",
+      "count": 1216
+    },
+    {
+      "phrase": "интернет магазин wb wildberries официальный сайт",
+      "count": 1215
+    },
+    {
+      "phrase": "wildberries купить мозаику",
+      "count": 1213
+    },
+    {
+      "phrase": "wildberries seller личный кабинет",
+      "count": 1211
+    },
+    {
+      "phrase": "wildberries отказ",
+      "count": 1208
+    },
+    {
+      "phrase": "как написать в wildberries",
+      "count": 1207
+    },
+    {
+      "phrase": "магазин wildberries кабинет",
+      "count": 1207
+    },
+    {
+      "phrase": "алмазная мозаика купить на wildberries",
+      "count": 1207
+    },
+    {
+      "phrase": "кэшбэк wildberries",
+      "count": 1206
+    },
+    {
+      "phrase": "wildberries режим",
+      "count": 1206
+    },
+    {
+      "phrase": "личный кабинет магазина wildberries",
+      "count": 1206
+    },
+    {
+      "phrase": "wildberries вопрос",
+      "count": 1205
+    },
+    {
+      "phrase": "можно ли вернуть wildberries",
+      "count": 1203
+    },
+    {
+      "phrase": "https www wildberries ru seller",
+      "count": 1203
+    },
+    {
+      "phrase": "wildberries интернет магазин личный",
+      "count": 1200
+    },
+    {
+      "phrase": "wb ru wildberries официальный сайт интернет",
+      "count": 1197
+    },
+    {
+      "phrase": "wb магазин интернет wildberries ru официальный сайт",
+      "count": 1197
+    },
+    {
+      "phrase": "wildberries волосы",
+      "count": 1195
+    },
+    {
+      "phrase": "wildberries интернет кабинет",
+      "count": 1194
+    },
+    {
+      "phrase": "wildberries интернет личный кабинет",
+      "count": 1194
+    },
+    {
+      "phrase": "в чем суть wildberries",
+      "count": 1193
+    },
+    {
+      "phrase": "wildberries пк версия",
+      "count": 1193
+    },
+    {
+      "phrase": "взять wildberries",
+      "count": 1192
+    },
+    {
+      "phrase": "найти пункт wildberries",
+      "count": 1188
+    },
+    {
+      "phrase": "wildberries андроид",
+      "count": 1183
+    },
+    {
+      "phrase": "красивый wildberries",
+      "count": 1182
+    },
+    {
+      "phrase": "wildberries ru личный кабинет войти",
+      "count": 1182
+    },
+    {
+      "phrase": "правила wildberries",
+      "count": 1179
+    },
+    {
+      "phrase": "wildberries проверенные товары",
+      "count": 1179
+    },
+    {
+      "phrase": "www wildberries ru личный кабинет",
+      "count": 1178
+    },
+    {
+      "phrase": "карта wildberries банк",
+      "count": 1178
+    },
+    {
+      "phrase": "wildberries управление",
+      "count": 1176
+    },
+    {
+      "phrase": "wildberries интернет магазин кабинет",
+      "count": 1176
+    },
+    {
+      "phrase": "wildberries интернет магазин личный кабинет",
+      "count": 1176
+    },
+    {
+      "phrase": "wildberries платеж",
+      "count": 1175
+    },
+    {
+      "phrase": "wildberries для детей",
+      "count": 1171
+    },
+    {
+      "phrase": "открыть сайт wildberries",
+      "count": 1169
+    },
+    {
+      "phrase": "www wildberries ru официальный сайт",
+      "count": 1168
+    },
+    {
+      "phrase": "два wildberries",
+      "count": 1167
+    },
+    {
+      "phrase": "wildberries электрический",
+      "count": 1167
+    },
+    {
+      "phrase": "шапка wildberries",
+      "count": 1163
+    },
+    {
+      "phrase": "wildberries мягкие",
+      "count": 1161
+    },
+    {
+      "phrase": "wildberries мира",
+      "count": 1161
+    },
+    {
+      "phrase": "wildberries c",
+      "count": 1158
+    },
+    {
+      "phrase": "wildberries мм",
+      "count": 1157
+    },
+    {
+      "phrase": "wildberries лимит",
+      "count": 1151
+    },
+    {
+      "phrase": "проценты wildberries",
+      "count": 1149
+    },
+    {
+      "phrase": "https www wildberries ru catalog 0",
+      "count": 1148
+    },
+    {
+      "phrase": "шаблоны карточек для wildberries",
+      "count": 1147
+    },
+    {
+      "phrase": "джинсы wildberries",
+      "count": 1144
+    },
+    {
+      "phrase": "wildberries на телефон приложение",
+      "count": 1142
+    },
+    {
+      "phrase": "wildberries ru номер телефона",
+      "count": 1142
+    },
+    {
+      "phrase": "открытие wildberries",
+      "count": 1141
+    },
+    {
+      "phrase": "wildberries интернет москва",
+      "count": 1139
+    },
+    {
+      "phrase": "карточка wildberries ozon",
+      "count": 1138
+    },
+    {
+      "phrase": "wildberries интернет магазин москва",
+      "count": 1137
+    },
+    {
+      "phrase": "wildberries старый",
+      "count": 1131
+    },
+    {
+      "phrase": "wildberries принято",
+      "count": 1130
+    },
+    {
+      "phrase": "wildberries нажимаем",
+      "count": 1128
+    },
+    {
+      "phrase": "wildberries петербург",
+      "count": 1127
+    },
+    {
+      "phrase": "wildberries компьютеры",
+      "count": 1125
+    },
+    {
+      "phrase": "wildberries черная пятница",
+      "count": 1125
+    },
+    {
+      "phrase": "wildberries basket",
+      "count": 1124
+    },
+    {
+      "phrase": "посылки через wildberries",
+      "count": 1124
+    },
+    {
+      "phrase": "wildberries аккумуляторы",
+      "count": 1123
+    },
+    {
+      "phrase": "найти пункт выдачи wildberries",
+      "count": 1123
+    },
+    {
+      "phrase": "обратно wildberries",
+      "count": 1121
+    },
+    {
+      "phrase": "wildberries 25",
+      "count": 1120
+    },
+    {
+      "phrase": "открыть пвз wildberries",
+      "count": 1120
+    },
+    {
+      "phrase": "wildberries инн",
+      "count": 1120
+    },
+    {
+      "phrase": "инна wildberries",
+      "count": 1120
+    },
+    {
+      "phrase": "wildberries выводит деньги",
+      "count": 1118
+    },
+    {
+      "phrase": "https wildberries ru catalog 0 search",
+      "count": 1117
+    },
+    {
+      "phrase": "wildberries московский",
+      "count": 1115
+    },
+    {
+      "phrase": "wildberries новгород",
+      "count": 1115
+    },
+    {
+      "phrase": "wildberries машинок",
+      "count": 1115
+    },
+    {
+      "phrase": "wildberries ru basket",
+      "count": 1114
+    },
+    {
+      "phrase": "sales wildberries",
+      "count": 1114
+    },
+    {
+      "phrase": "wildberries партнеры",
+      "count": 1114
+    },
+    {
+      "phrase": "www wildberries ru subscription",
+      "count": 1112
+    },
+    {
+      "phrase": "wildberries продается",
+      "count": 1109
+    },
+    {
+      "phrase": "wildberries со скидками",
+      "count": 1108
+    },
+    {
+      "phrase": "сколько пунктов wildberries",
+      "count": 1107
+    },
+    {
+      "phrase": "5 wildberries ru",
+      "count": 1104
+    },
+    {
+      "phrase": "wildberries мини",
+      "count": 1104
+    },
+    {
+      "phrase": "wildberries виды",
+      "count": 1103
+    },
+    {
+      "phrase": "wildberries высокое",
+      "count": 1103
+    },
+    {
+      "phrase": "раздели wildberries",
+      "count": 1103
+    },
+    {
+      "phrase": "пакет wildberries",
+      "count": 1101
+    },
+    {
+      "phrase": "wildberries 199",
+      "count": 1100
+    },
+    {
+      "phrase": "11.11 wildberries",
+      "count": 1099
+    },
+    {
+      "phrase": "обновить wildberries",
+      "count": 1098
+    },
+    {
+      "phrase": "wildberries крема",
+      "count": 1094
+    },
+    {
+      "phrase": "wildberries госуслуги",
+      "count": 1094
+    },
+    {
+      "phrase": "wildberries санкт",
+      "count": 1093
+    },
+    {
+      "phrase": "логистическая wildberries",
+      "count": 1090
+    },
+    {
+      "phrase": "распродажа на wildberries",
+      "count": 1090
+    },
+    {
+      "phrase": "wildberries рейтинг",
+      "count": 1086
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный москва",
+      "count": 1083
+    },
+    {
+      "phrase": "https www wildberries ru женские",
+      "count": 1082
+    },
+    {
+      "phrase": "wildberries рабочий",
+      "count": 1082
+    },
+    {
+      "phrase": "wildberries 2025",
+      "count": 1076
+    },
+    {
+      "phrase": "wildberries идти",
+      "count": 1072
+    },
+    {
+      "phrase": "юрист по возврату товара на wildberries",
+      "count": 1072
+    },
+    {
+      "phrase": "wildberries ru сайт отключить подписку",
+      "count": 1068
+    },
+    {
+      "phrase": "как переводится wildberries",
+      "count": 1067
+    },
+    {
+      "phrase": "описание товаров wildberries",
+      "count": 1065
+    },
+    {
+      "phrase": "https wildberries ru basket",
+      "count": 1065
+    },
+    {
+      "phrase": "ооо wildberries",
+      "count": 1065
+    },
+    {
+      "phrase": "площадка wildberries",
+      "count": 1063
+    },
+    {
+      "phrase": "как переводить wildberries",
+      "count": 1061
+    },
+    {
+      "phrase": "wildberries английский",
+      "count": 1059
+    },
+    {
+      "phrase": "wildberries изменил",
+      "count": 1058
+    },
+    {
+      "phrase": "актуальные промокоды wildberries",
+      "count": 1054
+    },
+    {
+      "phrase": "wildberries bank",
+      "count": 1053
+    },
+    {
+      "phrase": "короче wildberries",
+      "count": 1051
+    },
+    {
+      "phrase": "wildberries не работает",
+      "count": 1050
+    },
+    {
+      "phrase": "телефон сайта wildberries",
+      "count": 1042
+    },
+    {
+      "phrase": "найти wildberries ru",
+      "count": 1042
+    },
+    {
+      "phrase": "услуги по продвижению товаров на wildberries",
+      "count": 1041
+    },
+    {
+      "phrase": "wildberries вышел",
+      "count": 1039
+    },
+    {
+      "phrase": "кожа wildberries",
+      "count": 1039
+    },
+    {
+      "phrase": "купить сертификат wildberries",
+      "count": 1034
+    },
+    {
+      "phrase": "wildberries рядом",
+      "count": 1034
+    },
+    {
+      "phrase": "wildberries личный кабинет по номеру телефона",
+      "count": 1033
+    },
+    {
+      "phrase": "камеры wildberries",
+      "count": 1028
+    },
+    {
+      "phrase": "wildberries женские куртки",
+      "count": 1028
+    },
+    {
+      "phrase": "https wildberries ru subscription",
+      "count": 1026
+    },
+    {
+      "phrase": "первый wildberries",
+      "count": 1024
+    },
+    {
+      "phrase": "wildberries мобильное",
+      "count": 1023
+    },
+    {
+      "phrase": "wildberries советский",
+      "count": 1022
+    },
+    {
+      "phrase": "игровой wildberries",
+      "count": 1021
+    },
+    {
+      "phrase": "инструкции wildberries",
+      "count": 1019
+    },
+    {
+      "phrase": "потом wildberries",
+      "count": 1015
+    },
+    {
+      "phrase": "версия сайта wildberries",
+      "count": 1014
+    },
+    {
+      "phrase": "wildberries samsung",
+      "count": 1013
+    },
+    {
+      "phrase": "управляющий wildberries",
+      "count": 1011
+    },
+    {
+      "phrase": "сайт wildberries москва",
+      "count": 1008
+    },
+    {
+      "phrase": "https www wildberries ru subscription",
+      "count": 1007
+    },
+    {
+      "phrase": "магазин wildberries и ozon",
+      "count": 1006
+    },
+    {
+      "phrase": "wildberries новый год",
+      "count": 1003
+    },
+    {
+      "phrase": "wildberries 22",
+      "count": 1003
+    },
+    {
+      "phrase": "wildberries товары и цены",
+      "count": 1003
+    },
+    {
+      "phrase": "убрать wildberries",
+      "count": 1003
+    },
+    {
+      "phrase": "пуховик wildberries",
+      "count": 1001
+    },
+    {
+      "phrase": "wildberries войти по номеру",
+      "count": 999
+    },
+    {
+      "phrase": "wildberries ростов",
+      "count": 997
+    },
+    {
+      "phrase": "wildberries раздевают",
+      "count": 997
+    },
+    {
+      "phrase": "wildberries официальный сайт москва",
+      "count": 996
+    },
+    {
+      "phrase": "seller wildberries certification",
+      "count": 995
+    },
+    {
+      "phrase": "открой wildberries ru",
+      "count": 993
+    },
+    {
+      "phrase": "мл wildberries",
+      "count": 993
+    },
+    {
+      "phrase": "wildberrie",
+      "count": 992
+    },
+    {
+      "phrase": "wildberries wildberrie",
+      "count": 992
+    },
+    {
+      "phrase": "оператор wildberries",
+      "count": 991
+    },
+    {
+      "phrase": "seller wildberries ru certification",
+      "count": 990
+    },
+    {
+      "phrase": "диски wildberries",
+      "count": 990
+    },
+    {
+      "phrase": "сколько товаров на wildberries",
+      "count": 986
+    },
+    {
+      "phrase": "ручка wildberries",
+      "count": 986
+    },
+    {
+      "phrase": "wildberries т",
+      "count": 985
+    },
+    {
+      "phrase": "wildberries выкупа",
+      "count": 982
+    },
+    {
+      "phrase": "язык wildberries",
+      "count": 980
+    },
+    {
+      "phrase": "wildberries нижний новгород",
+      "count": 978
+    },
+    {
+      "phrase": "wildberries запросы",
+      "count": 973
+    },
+    {
+      "phrase": "сайт магазина wildberries москва",
+      "count": 973
+    },
+    {
+      "phrase": "wildberries мальчик",
+      "count": 972
+    },
+    {
+      "phrase": "wildberries зимняя мужская",
+      "count": 971
+    },
+    {
+      "phrase": "бесплатные приложения wildberries",
+      "count": 968
+    },
+    {
+      "phrase": "промокод wildberries на сегодня",
+      "count": 964
+    },
+    {
+      "phrase": "режим работы wildberries",
+      "count": 962
+    },
+    {
+      "phrase": "wildberries сколько пунктов выдачи",
+      "count": 961
+    },
+    {
+      "phrase": "wildberries перевод на русский",
+      "count": 958
+    },
+    {
+      "phrase": "срок хранения wildberries",
+      "count": 958
+    },
+    {
+      "phrase": "что означает wildberries",
+      "count": 957
+    },
+    {
+      "phrase": "сапоги wildberries",
+      "count": 955
+    },
+    {
+      "phrase": "wildberries ru ссылка",
+      "count": 954
+    },
+    {
+      "phrase": "wildberries со скольки",
+      "count": 954
+    },
+    {
+      "phrase": "личный кабинет wildberries войти по номеру",
+      "count": 953
+    },
+    {
+      "phrase": "wildberries 500",
+      "count": 952
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт москва",
+      "count": 950
+    },
+    {
+      "phrase": "wildberries москва официальный сайт интернет",
+      "count": 950
+    },
+    {
+      "phrase": "19 wildberries",
+      "count": 949
+    },
+    {
+      "phrase": "оплата товаров wildberries",
+      "count": 946
+    },
+    {
+      "phrase": "wildberries кухни",
+      "count": 946
+    },
+    {
+      "phrase": "кроссовки на wildberries",
+      "count": 945
+    },
+    {
+      "phrase": "wildberries вариант",
+      "count": 945
+    },
+    {
+      "phrase": "слово wildberries",
+      "count": 943
+    },
+    {
+      "phrase": "значок wildberries",
+      "count": 940
+    },
+    {
+      "phrase": "wildberries новосибирск",
+      "count": 939
+    },
+    {
+      "phrase": "wildberries job",
+      "count": 936
+    },
+    {
+      "phrase": "адреса пунктов wildberries",
+      "count": 931
+    },
+    {
+      "phrase": "global wildberries ru",
+      "count": 929
+    },
+    {
+      "phrase": "предложение wildberries",
+      "count": 929
+    },
+    {
+      "phrase": "wildberries широкая",
+      "count": 928
+    },
+    {
+      "phrase": "wildberries название",
+      "count": 927
+    },
+    {
+      "phrase": "номер сайта wildberries",
+      "count": 927
+    },
+    {
+      "phrase": "https seller wildberries ru certification",
+      "count": 927
+    },
+    {
+      "phrase": "wildberries информация",
+      "count": 925
+    },
+    {
+      "phrase": "pro wildberries ru",
+      "count": 924
+    },
+    {
+      "phrase": "wildberries ru 2 1",
+      "count": 923
+    },
+    {
+      "phrase": "wildberries отслеживание заказа",
+      "count": 922
+    },
+    {
+      "phrase": "wildberries utm",
+      "count": 918
+    },
+    {
+      "phrase": "пост wildberries",
+      "count": 918
+    },
+    {
+      "phrase": "консультация по возврату товара на wildberries",
+      "count": 917
+    },
+    {
+      "phrase": "брак wildberries",
+      "count": 914
+    },
+    {
+      "phrase": "wildberries объявления",
+      "count": 913
+    },
+    {
+      "phrase": "wildberries lk",
+      "count": 912
+    },
+    {
+      "phrase": "wildberries отключили телефон",
+      "count": 911
+    },
+    {
+      "phrase": "проверка товара на wildberries",
+      "count": 910
+    },
+    {
+      "phrase": "отключить приложение wildberries",
+      "count": 909
+    },
+    {
+      "phrase": "wildberries качество",
+      "count": 908
+    },
+    {
+      "phrase": "найти ближайший пункт выдачи wildberries",
+      "count": 908
+    },
+    {
+      "phrase": "ищи wildberries",
+      "count": 908
+    },
+    {
+      "phrase": "wildberries женщина",
+      "count": 905
+    },
+    {
+      "phrase": "разные wildberries",
+      "count": 904
+    },
+    {
+      "phrase": "открыто магазин wildberries",
+      "count": 904
+    },
+    {
+      "phrase": "wildberries ru 8",
+      "count": 901
+    },
+    {
+      "phrase": "sales wildberries ru",
+      "count": 901
+    },
+    {
+      "phrase": "wildberries проблемы",
+      "count": 899
+    },
+    {
+      "phrase": "wildberries забрать заказ",
+      "count": 899
+    },
+    {
+      "phrase": "wildberries капюшон",
+      "count": 898
+    },
+    {
+      "phrase": "консультация юриста по возврату товара на wildberries",
+      "count": 898
+    },
+    {
+      "phrase": "wildberries com",
+      "count": 897
+    },
+    {
+      "phrase": "точку wildberries",
+      "count": 897
+    },
+    {
+      "phrase": "возврат денег wildberries",
+      "count": 893
+    },
+    {
+      "phrase": "можно приложение wildberries",
+      "count": 892
+    },
+    {
+      "phrase": "wildberries ну",
+      "count": 891
+    },
+    {
+      "phrase": "зайти на wildberries",
+      "count": 890
+    },
+    {
+      "phrase": "wildberries домашнее",
+      "count": 889
+    },
+    {
+      "phrase": "платформы wildberries",
+      "count": 885
+    },
+    {
+      "phrase": "wildberries плюс",
+      "count": 885
+    },
+    {
+      "phrase": "поиск товаров на wildberries",
+      "count": 884
+    },
+    {
+      "phrase": "wildberries ozon 1 1",
+      "count": 884
+    },
+    {
+      "phrase": "wildberries работают ли",
+      "count": 876
+    },
+    {
+      "phrase": "wildberries наклейки",
+      "count": 875
+    },
+    {
+      "phrase": "wildberries seller вход",
+      "count": 874
+    },
+    {
+      "phrase": "wildberries web",
+      "count": 874
+    },
+    {
+      "phrase": "wildberries про",
+      "count": 872
+    },
+    {
+      "phrase": "беру wildberries",
+      "count": 870
+    },
+    {
+      "phrase": "наушники wildberries",
+      "count": 869
+    },
+    {
+      "phrase": "планшет wildberries",
+      "count": 868
+    },
+    {
+      "phrase": "категорий wildberries",
+      "count": 867
+    },
+    {
+      "phrase": "wildberries цветы",
+      "count": 864
+    },
+    {
+      "phrase": "как связаться со службой wildberries",
+      "count": 860
+    },
+    {
+      "phrase": "wildberries ru lk",
+      "count": 860
+    },
+    {
+      "phrase": "скачать вб wildberries бесплатно",
+      "count": 858
+    },
+    {
+      "phrase": "wildberries фильтры",
+      "count": 857
+    },
+    {
+      "phrase": "шаблон товаров wildberries",
+      "count": 856
+    },
+    {
+      "phrase": "wildberries ru ozon ru",
+      "count": 855
+    },
+    {
+      "phrase": "wildberries ru официальный сайт войти",
+      "count": 853
+    },
+    {
+      "phrase": "wildberries доставка курьером",
+      "count": 852
+    },
+    {
+      "phrase": "wildberries media",
+      "count": 851
+    },
+    {
+      "phrase": "служба поддержки wildberries как связаться",
+      "count": 850
+    },
+    {
+      "phrase": "wildberries пылесосы",
+      "count": 850
+    },
+    {
+      "phrase": "адреса выдачи wildberries",
+      "count": 850
+    },
+    {
+      "phrase": "график работы wildberries",
+      "count": 849
+    },
+    {
+      "phrase": "wildberries договор",
+      "count": 848
+    },
+    {
+      "phrase": "как пополнить wildberries",
+      "count": 847
+    },
+    {
+      "phrase": "как связаться со службой поддержки wildberries",
+      "count": 844
+    },
+    {
+      "phrase": "wildberries max",
+      "count": 842
+    },
+    {
+      "phrase": "23 wildberries",
+      "count": 842
+    },
+    {
+      "phrase": "wildberries промокод на скидку",
+      "count": 841
+    },
+    {
+      "phrase": "wildberries каталог цен",
+      "count": 841
+    },
+    {
+      "phrase": "как найти товар на wildberries",
+      "count": 840
+    },
+    {
+      "phrase": "адрес пункта выдачи wildberries",
+      "count": 840
+    },
+    {
+      "phrase": "как оформить возврат на wildberries",
+      "count": 839
+    },
+    {
+      "phrase": "wildberries вода",
+      "count": 839
+    },
+    {
+      "phrase": "wildberries сайт браузер",
+      "count": 835
+    },
+    {
+      "phrase": "где приложение wildberries",
+      "count": 835
+    },
+    {
+      "phrase": "wildberries можно ли заказывать",
+      "count": 834
+    },
+    {
+      "phrase": "https pro wildberries ru",
+      "count": 834
+    },
+    {
+      "phrase": "оверсайз wildberries",
+      "count": 833
+    },
+    {
+      "phrase": "wildberries ошибка",
+      "count": 832
+    },
+    {
+      "phrase": "wildberries если не подошло",
+      "count": 832
+    },
+    {
+      "phrase": "называется wildberries",
+      "count": 829
+    },
+    {
+      "phrase": "wildberries пришел код",
+      "count": 829
+    },
+    {
+      "phrase": "wildberries кредит",
+      "count": 828
+    },
+    {
+      "phrase": "wildberries проспект",
+      "count": 827
+    },
+    {
+      "phrase": "wildberries рукав",
+      "count": 827
+    },
+    {
+      "phrase": "wildberries ru браузер",
+      "count": 825
+    },
+    {
+      "phrase": "как продвигать wildberries",
+      "count": 825
+    },
+    {
+      "phrase": "iphone на wildberries",
+      "count": 824
+    },
+    {
+      "phrase": "wildberries войти по номеру телефона",
+      "count": 823
+    },
+    {
+      "phrase": "л wildberries",
+      "count": 823
+    },
+    {
+      "phrase": "работа курьером в wildberries",
+      "count": 823
+    },
+    {
+      "phrase": "wildberries официальный сайт отключить подписку",
+      "count": 822
+    },
+    {
+      "phrase": "wildberries похожие",
+      "count": 822
+    },
+    {
+      "phrase": "услуги доставки wildberries",
+      "count": 821
+    },
+    {
+      "phrase": "wildberries цифровой",
+      "count": 821
+    },
+    {
+      "phrase": "получение товара wildberries",
+      "count": 819
+    },
+    {
+      "phrase": "wildberries не возвращают",
+      "count": 817
+    },
+    {
+      "phrase": "wildberries новости",
+      "count": 817
+    },
+    {
+      "phrase": "магазин wildberries цены товары",
+      "count": 817
+    },
+    {
+      "phrase": "wildberries интернет цена",
+      "count": 816
+    },
+    {
+      "phrase": "wildberries ru перейти",
+      "count": 816
+    },
+    {
+      "phrase": "типа wildberries",
+      "count": 814
+    },
+    {
+      "phrase": "устройство wildberries",
+      "count": 814
+    },
+    {
+      "phrase": "wildberries заблокирован",
+      "count": 814
+    },
+    {
+      "phrase": "wildberries поменял",
+      "count": 813
+    },
+    {
+      "phrase": "таможня wildberries",
+      "count": 813
+    },
+    {
+      "phrase": "wildberries заявка на возврат",
+      "count": 812
+    },
+    {
+      "phrase": "wildberries ru catalog 3",
+      "count": 811
+    },
+    {
+      "phrase": "wildberries летняя",
+      "count": 810
+    },
+    {
+      "phrase": "wildberries контакты",
+      "count": 810
+    },
+    {
+      "phrase": "wildberries полная версия",
+      "count": 810
+    },
+    {
+      "phrase": "списание wildberries",
+      "count": 808
+    },
+    {
+      "phrase": "загрузить wildberries",
+      "count": 808
+    },
+    {
+      "phrase": "wildberries открыть в браузере",
+      "count": 807
+    },
+    {
+      "phrase": "как проверить товар на wildberries",
+      "count": 807
+    },
+    {
+      "phrase": "wildberries интернет магазин цены",
+      "count": 807
+    },
+    {
+      "phrase": "сайт wildberries номер телефона",
+      "count": 806
+    },
+    {
+      "phrase": "как начать продавать на wildberries",
+      "count": 805
+    },
+    {
+      "phrase": "wildberries отмена",
+      "count": 804
+    },
+    {
+      "phrase": "3 https www wildberries ru",
+      "count": 804
+    },
+    {
+      "phrase": "wildberries устроиться",
+      "count": 804
+    },
+    {
+      "phrase": "wildberries осенние",
+      "count": 802
+    },
+    {
+      "phrase": "как отключить подписку wb wildberries",
+      "count": 802
+    },
+    {
+      "phrase": "wildberries трек",
+      "count": 799
+    },
+    {
+      "phrase": "wildberries самара",
+      "count": 798
+    },
+    {
+      "phrase": "wildberries удаленно",
+      "count": 797
+    },
+    {
+      "phrase": "китайский wildberries",
+      "count": 796
+    },
+    {
+      "phrase": "где найти промокоды для wildberries",
+      "count": 794
+    },
+    {
+      "phrase": "дверь wildberries",
+      "count": 794
+    },
+    {
+      "phrase": "wildberries духи",
+      "count": 793
+    },
+    {
+      "phrase": "wildberries штаны",
+      "count": 790
+    },
+    {
+      "phrase": "хранение заказа wildberries",
+      "count": 790
+    },
+    {
+      "phrase": "wildberries защита",
+      "count": 790
+    },
+    {
+      "phrase": "оптимизация карточек wildberries",
+      "count": 789
+    },
+    {
+      "phrase": "услуги по работе с wildberries",
+      "count": 789
+    },
+    {
+      "phrase": "wildberries просит",
+      "count": 789
+    },
+    {
+      "phrase": "приложения wildberries ru",
+      "count": 785
+    },
+    {
+      "phrase": "часы работы wildberries",
+      "count": 783
+    },
+    {
+      "phrase": "https www wildberries ru catalog 3",
+      "count": 783
+    },
+    {
+      "phrase": "wildberries собаки",
+      "count": 783
+    },
+    {
+      "phrase": "seller wildberries ru личный",
+      "count": 780
+    },
+    {
+      "phrase": "товары с промокодом на wildberries",
+      "count": 780
+    },
+    {
+      "phrase": "wildberries аккумуляторный",
+      "count": 780
+    },
+    {
+      "phrase": "wildberries спор",
+      "count": 780
+    },
+    {
+      "phrase": "wildberries личный кабинет по номеру телефона войти",
+      "count": 778
+    },
+    {
+      "phrase": "wildberries ru source",
+      "count": 777
+    },
+    {
+      "phrase": "создание карточек для wildberries",
+      "count": 776
+    },
+    {
+      "phrase": "владелец wildberries",
+      "count": 775
+    },
+    {
+      "phrase": "wildberries р",
+      "count": 774
+    },
+    {
+      "phrase": "wildberries почта",
+      "count": 774
+    },
+    {
+      "phrase": "сумки на wildberries",
+      "count": 773
+    },
+    {
+      "phrase": "wildberries коврик",
+      "count": 772
+    },
+    {
+      "phrase": "выгодный wildberries",
+      "count": 772
+    },
+    {
+      "phrase": "жалоба на wildberries",
+      "count": 768
+    },
+    {
+      "phrase": "как отключить подписку wb клуб на wildberries",
+      "count": 765
+    },
+    {
+      "phrase": "почему товары на wildberries",
+      "count": 763
+    },
+    {
+      "phrase": "wildberries последняя версия",
+      "count": 761
+    },
+    {
+      "phrase": "seller wildberries ru личный кабинет",
+      "count": 760
+    },
+    {
+      "phrase": "меха wildberries",
+      "count": 760
+    },
+    {
+      "phrase": "wildberries можно отказаться",
+      "count": 760
+    },
+    {
+      "phrase": "пункты wildberries работают",
+      "count": 759
+    },
+    {
+      "phrase": "wildberries платная",
+      "count": 759
+    },
+    {
+      "phrase": "что пришло на wildberries",
+      "count": 759
+    },
+    {
+      "phrase": "отправка wildberries",
+      "count": 758
+    },
+    {
+      "phrase": "wildberries нельзя",
+      "count": 757
+    },
+    {
+      "phrase": "wildberries в рублях",
+      "count": 756
+    },
+    {
+      "phrase": "не найду wildberries",
+      "count": 755
+    },
+    {
+      "phrase": "wildberries спортивные костюмы",
+      "count": 755
+    },
+    {
+      "phrase": "wildberries brands",
+      "count": 754
+    },
+    {
+      "phrase": "wildberries ru без",
+      "count": 753
+    },
+    {
+      "phrase": "остатки wildberries",
+      "count": 751
+    },
+    {
+      "phrase": "wildberries светодиодная",
+      "count": 751
+    },
+    {
+      "phrase": "wildberries озон можно",
+      "count": 750
+    },
+    {
+      "phrase": "скачать приложение wildberries бесплатно",
+      "count": 750
+    },
+    {
+      "phrase": "как связаться с поддержкой wildberries",
+      "count": 749
+    },
+    {
+      "phrase": "магазин возврата wildberries",
+      "count": 749
+    },
+    {
+      "phrase": "выплаты wildberries",
+      "count": 748
+    },
+    {
+      "phrase": "wildberries паспортные данные",
+      "count": 747
+    },
+    {
+      "phrase": "wildberries резина",
+      "count": 747
+    },
+    {
+      "phrase": "открыть сайт wildberries ru",
+      "count": 746
+    },
+    {
+      "phrase": "как ускорить доставку wildberries",
+      "count": 746
+    },
+    {
+      "phrase": "wildberries обзор",
+      "count": 746
+    },
+    {
+      "phrase": "wildberries wb кошелек",
+      "count": 745
+    },
+    {
+      "phrase": "google wildberries",
+      "count": 744
+    },
+    {
+      "phrase": "шаблоны для карточек товаров wildberries",
+      "count": 744
+    },
+    {
+      "phrase": "wildberries ru 7",
+      "count": 743
+    },
+    {
+      "phrase": "wildberries приложение сайт",
+      "count": 743
+    },
+    {
+      "phrase": "6 wildberries ru",
+      "count": 741
+    },
+    {
+      "phrase": "wildberries 27",
+      "count": 741
+    },
+    {
+      "phrase": "wildberries зеленый",
+      "count": 739
+    },
+    {
+      "phrase": "со скольки работает wildberries",
+      "count": 738
+    },
+    {
+      "phrase": "какого года wildberries",
+      "count": 734
+    },
+    {
+      "phrase": "wildberries ванна",
+      "count": 734
+    },
+    {
+      "phrase": "wildberries продлить хранение",
+      "count": 733
+    },
+    {
+      "phrase": "топы wildberries",
+      "count": 732
+    },
+    {
+      "phrase": "айфоны wildberries",
+      "count": 731
+    },
+    {
+      "phrase": "wildberries паспорту",
+      "count": 731
+    },
+    {
+      "phrase": "wildberries sellers вход в личный",
+      "count": 730
+    },
+    {
+      "phrase": "1с wildberries ozon",
+      "count": 728
+    },
+    {
+      "phrase": "wildberries стекло",
+      "count": 728
+    },
+    {
+      "phrase": "ultras wildberries",
+      "count": 728
+    },
+    {
+      "phrase": "wildberries ru профиль",
+      "count": 727
+    },
+    {
+      "phrase": "wildberries вазы",
+      "count": 726
+    },
+    {
+      "phrase": "wildberries мужские куртки",
+      "count": 722
+    },
+    {
+      "phrase": "wildberries ул ленина",
+      "count": 722
+    },
+    {
+      "phrase": "wildberries не подошел товар",
+      "count": 722
+    },
+    {
+      "phrase": "wildberries рязань",
+      "count": 722
+    },
+    {
+      "phrase": "wildberries русский язык",
+      "count": 719
+    },
+    {
+      "phrase": "wildberries мебель",
+      "count": 718
+    },
+    {
+      "phrase": "https www wildberries ru basket",
+      "count": 716
+    },
+    {
+      "phrase": "сайт wildberries личный кабинет войти",
+      "count": 716
+    },
+    {
+      "phrase": "мобильное приложение wildberries",
+      "count": 716
+    },
+    {
+      "phrase": "можно ли через wildberries",
+      "count": 715
+    },
+    {
+      "phrase": "открыть сайт wildberries в браузере",
+      "count": 715
+    },
+    {
+      "phrase": "wildberries карта банковская",
+      "count": 714
+    },
+    {
+      "phrase": "wildberries доход",
+      "count": 714
+    },
+    {
+      "phrase": "покупка товаров на wildberries с доставкой",
+      "count": 713
+    },
+    {
+      "phrase": "много wildberries",
+      "count": 713
+    },
+    {
+      "phrase": "шкаф wildberries",
+      "count": 712
+    },
+    {
+      "phrase": "wildberries код товара",
+      "count": 712
+    },
+    {
+      "phrase": "wildberries для бизнеса",
+      "count": 711
+    },
+    {
+      "phrase": "искусственный wildberries",
+      "count": 710
+    },
+    {
+      "phrase": "оригинальный wildberries",
+      "count": 710
+    },
+    {
+      "phrase": "колесо wildberries",
+      "count": 708
+    },
+    {
+      "phrase": "кнопка wildberries",
+      "count": 704
+    },
+    {
+      "phrase": "сайт wildberries ru личный кабинет",
+      "count": 704
+    },
+    {
+      "phrase": "wildberries ru куртки",
+      "count": 702
+    },
+    {
+      "phrase": "розовый wildberries",
+      "count": 702
+    },
+    {
+      "phrase": "wildberries пароль",
+      "count": 701
+    },
+    {
+      "phrase": "wildberries yandex",
+      "count": 701
+    },
+    {
+      "phrase": "wildberries очки",
+      "count": 701
+    },
+    {
+      "phrase": "wildberries каталог товаров и цены",
+      "count": 700
+    },
+    {
+      "phrase": "wildberries ru wildberries ru детские",
+      "count": 700
+    },
+    {
+      "phrase": "wildberries страна",
+      "count": 700
+    },
+    {
+      "phrase": "www wildberries lk",
+      "count": 699
+    },
+    {
+      "phrase": "доступ к wildberries",
+      "count": 699
+    },
+    {
+      "phrase": "wildberries техника",
+      "count": 698
+    },
+    {
+      "phrase": "wildberries столы",
+      "count": 698
+    },
+    {
+      "phrase": "маркировка wildberries",
+      "count": 698
+    },
+    {
+      "phrase": "пришел заказ wildberries",
+      "count": 697
+    },
+    {
+      "phrase": "открыть приложение wildberries",
+      "count": 695
+    },
+    {
+      "phrase": "раз wildberries",
+      "count": 695
+    },
+    {
+      "phrase": "купоны wildberries",
+      "count": 695
+    },
+    {
+      "phrase": "п wildberries",
+      "count": 695
+    },
+    {
+      "phrase": "wildberries дата",
+      "count": 695
+    },
+    {
+      "phrase": "wildberries постельное",
+      "count": 694
+    },
+    {
+      "phrase": "артикул товара wildberries",
+      "count": 692
+    },
+    {
+      "phrase": "wildberries пожалуйста",
+      "count": 692
+    },
+    {
+      "phrase": "www wildberries ru lk",
+      "count": 691
+    },
+    {
+      "phrase": "водитель wildberries",
+      "count": 690
+    },
+    {
+      "phrase": "каталог и цены магазина wildberries",
+      "count": 690
+    },
+    {
+      "phrase": "магазин интернет wildberries каталог и цены",
+      "count": 690
+    },
+    {
+      "phrase": "wildberries бесплатный телефон",
+      "count": 690
+    },
+    {
+      "phrase": "wildberries ключи",
+      "count": 689
+    },
+    {
+      "phrase": "продвижение карточек wildberries",
+      "count": 689
+    },
+    {
+      "phrase": "wildberries 000",
+      "count": 688
+    },
+    {
+      "phrase": "учет wildberries",
+      "count": 687
+    },
+    {
+      "phrase": "logistics wildberries",
+      "count": 687
+    },
+    {
+      "phrase": "wildberries краски",
+      "count": 687
+    },
+    {
+      "phrase": "wildberries l",
+      "count": 686
+    },
+    {
+      "phrase": "синий wildberries",
+      "count": 686
+    },
+    {
+      "phrase": "полный сайт wildberries",
+      "count": 685
+    },
+    {
+      "phrase": "интеграция wildberries с ozon",
+      "count": 684
+    },
+    {
+      "phrase": "wildberries интернет магазин каталог товаров и цены",
+      "count": 682
+    },
+    {
+      "phrase": "магазин wildberries каталог товаров и цены",
+      "count": 682
+    },
+    {
+      "phrase": "wildberries ru по номеру личный кабинет",
+      "count": 680
+    },
+    {
+      "phrase": "wildberries ru смартфоны",
+      "count": 679
+    },
+    {
+      "phrase": "wildberries оплата картами",
+      "count": 679
+    },
+    {
+      "phrase": "как стать продавцом на wildberries",
+      "count": 678
+    },
+    {
+      "phrase": "wildberries доставка заказа",
+      "count": 677
+    },
+    {
+      "phrase": "d wildberries",
+      "count": 676
+    },
+    {
+      "phrase": "сколько заработал wildberries",
+      "count": 676
+    },
+    {
+      "phrase": "wildberries ru отзывы",
+      "count": 675
+    },
+    {
+      "phrase": "средство на wildberries",
+      "count": 675
+    },
+    {
+      "phrase": "wildberries ru brand",
+      "count": 674
+    },
+    {
+      "phrase": "браузер сайт wildberries ru",
+      "count": 674
+    },
+    {
+      "phrase": "wildberries возврат претензия",
+      "count": 673
+    },
+    {
+      "phrase": "wildberries имена",
+      "count": 672
+    },
+    {
+      "phrase": "горячий номер wildberries",
+      "count": 672
+    },
+    {
+      "phrase": "1с ут wildberries",
+      "count": 672
+    },
+    {
+      "phrase": "wildberries ru открыть в браузере",
+      "count": 671
+    },
+    {
+      "phrase": "https lk wildberries ru",
+      "count": 671
+    },
+    {
+      "phrase": "wildberries t",
+      "count": 669
+    },
+    {
+      "phrase": "wildberries партнерская",
+      "count": 667
+    },
+    {
+      "phrase": "wildberries ламп",
+      "count": 665
+    },
+    {
+      "phrase": "wildberries алиэкспресс",
+      "count": 663
+    },
+    {
+      "phrase": "расчет wildberries",
+      "count": 662
+    },
+    {
+      "phrase": "интеграция wildberries 1с ут",
+      "count": 658
+    },
+    {
+      "phrase": "интеграция 1с и wildberries",
+      "count": 658
+    },
+    {
+      "phrase": "wildberries полная версия сайта",
+      "count": 657
+    },
+    {
+      "phrase": "ш wildberries",
+      "count": 657
+    },
+    {
+      "phrase": "форма wildberries",
+      "count": 656
+    },
+    {
+      "phrase": "маски wildberries",
+      "count": 655
+    },
+    {
+      "phrase": "wildberries 90",
+      "count": 651
+    },
+    {
+      "phrase": "wildberries за рубежом",
+      "count": 651
+    },
+    {
+      "phrase": "wildberries краснодар",
+      "count": 650
+    },
+    {
+      "phrase": "wildberries ru продажи",
+      "count": 650
+    },
+    {
+      "phrase": "wildberries российский",
+      "count": 650
+    },
+    {
+      "phrase": "юбка wildberries",
+      "count": 650
+    },
+    {
+      "phrase": "wildberries сертификация",
+      "count": 648
+    },
+    {
+      "phrase": "wildberries 199 рублей",
+      "count": 648
+    },
+    {
+      "phrase": "wildberries можно ли оплатить",
+      "count": 646
+    },
+    {
+      "phrase": "wildberries partners",
+      "count": 646
+    },
+    {
+      "phrase": "интеграция с маркетплейсами ozon wildberries",
+      "count": 644
+    },
+    {
+      "phrase": "девушка wildberries",
+      "count": 643
+    },
+    {
+      "phrase": "wildberries корма",
+      "count": 643
+    },
+    {
+      "phrase": "www wildberries ru найти",
+      "count": 643
+    },
+    {
+      "phrase": "wildberries теперь",
+      "count": 642
+    },
+    {
+      "phrase": "https www wildberries ru lk",
+      "count": 642
+    },
+    {
+      "phrase": "как продать товар на wildberries",
+      "count": 639
+    },
+    {
+      "phrase": "конверсии wildberries",
+      "count": 639
+    },
+    {
+      "phrase": "wildberries shop",
+      "count": 639
+    },
+    {
+      "phrase": "wildberries shopping",
+      "count": 639
+    },
+    {
+      "phrase": "вау wildberries",
+      "count": 639
+    },
+    {
+      "phrase": "на wildberries можно вернуть товар",
+      "count": 638
+    },
+    {
+      "phrase": "как перевести деньги на wildberries",
+      "count": 638
+    },
+    {
+      "phrase": "www wb ru wildberries",
+      "count": 637
+    },
+    {
+      "phrase": "wildberries купить дешевле",
+      "count": 637
+    },
+    {
+      "phrase": "1 откройте сайт wildberries ru",
+      "count": 635
+    },
+    {
+      "phrase": "wildberries сколько денег",
+      "count": 635
+    },
+    {
+      "phrase": "скачать wildberries на андроид",
+      "count": 635
+    },
+    {
+      "phrase": "смартфон www wildberries ru",
+      "count": 635
+    },
+    {
+      "phrase": "знак wildberries",
+      "count": 635
+    },
+    {
+      "phrase": "wildberries трек номер",
+      "count": 633
+    },
+    {
+      "phrase": "открывать на телефоне wildberries",
+      "count": 633
+    },
+    {
+      "phrase": "интеграция 1с с маркетплейсами ozon wildberries",
+      "count": 632
+    },
+    {
+      "phrase": "телефон поддержки wildberries",
+      "count": 632
+    },
+    {
+      "phrase": "создать товар на wildberries",
+      "count": 632
+    },
+    {
+      "phrase": "wildberries номер заказа",
+      "count": 632
+    },
+    {
+      "phrase": "реквизиты wildberries",
+      "count": 632
+    },
+    {
+      "phrase": "как отправлять через wildberries",
+      "count": 631
+    },
+    {
+      "phrase": "https www wildberries ru куртки",
+      "count": 630
+    },
+    {
+      "phrase": "заказ через wildberries",
+      "count": 629
+    },
+    {
+      "phrase": "wildberries поставьте",
+      "count": 628
+    },
+    {
+      "phrase": "номер горячей линии wildberries",
+      "count": 627
+    },
+    {
+      "phrase": "wildberries 28",
+      "count": 626
+    },
+    {
+      "phrase": "wildberries x",
+      "count": 626
+    },
+    {
+      "phrase": "й wildberries",
+      "count": 625
+    },
+    {
+      "phrase": "скачать версию wildberries",
+      "count": 625
+    },
+    {
+      "phrase": "wildberries колонка",
+      "count": 625
+    },
+    {
+      "phrase": "арты wildberries",
+      "count": 625
+    },
+    {
+      "phrase": "ноутбуки на wildberries",
+      "count": 624
+    },
+    {
+      "phrase": "оферта wildberries",
+      "count": 623
+    },
+    {
+      "phrase": "wildberries ru официальный личный кабинет",
+      "count": 622
+    },
+    {
+      "phrase": "v wildberries",
+      "count": 622
+    },
+    {
+      "phrase": "магазин www wildberries",
+      "count": 621
+    },
+    {
+      "phrase": "wildberries выписать",
+      "count": 621
+    },
+    {
+      "phrase": "wildberries 1000",
+      "count": 620
+    },
+    {
+      "phrase": "купить куртку на wildberries",
+      "count": 620
+    },
+    {
+      "phrase": "wildberries семена",
+      "count": 616
+    },
+    {
+      "phrase": "wildberries мыло",
+      "count": 616
+    },
+    {
+      "phrase": "перчатки wildberries",
+      "count": 615
+    },
+    {
+      "phrase": "wildberries кофты",
+      "count": 614
+    },
+    {
+      "phrase": "www wildberries ru brands",
+      "count": 614
+    },
+    {
+      "phrase": "срок хранения заказа wildberries",
+      "count": 613
+    },
+    {
+      "phrase": "заказать через wildberries",
+      "count": 613
+    },
+    {
+      "phrase": "wildberries am",
+      "count": 613
+    },
+    {
+      "phrase": "как вывести деньги с wildberries",
+      "count": 613
+    },
+    {
+      "phrase": "wildberries ru отключить подписку открыть сайт",
+      "count": 612
+    },
+    {
+      "phrase": "аналитика wildberries сервисы",
+      "count": 612
+    },
+    {
+      "phrase": "сервис аналитики wildberries",
+      "count": 612
+    },
+    {
+      "phrase": "wb https www wildberries ru",
+      "count": 612
+    },
+    {
+      "phrase": "wildberries r",
+      "count": 612
+    },
+    {
+      "phrase": "как зарабатывать на wildberries",
+      "count": 611
+    },
+    {
+      "phrase": "как заработать на wildberries",
+      "count": 611
+    },
+    {
+      "phrase": "wildberries стиль",
+      "count": 611
+    },
+    {
+      "phrase": "регистрация продавца на wildberries",
+      "count": 610
+    },
+    {
+      "phrase": "wildberries трусы",
+      "count": 610
+    },
+    {
+      "phrase": "офис wildberries",
+      "count": 609
+    },
+    {
+      "phrase": "сц wildberries",
+      "count": 609
+    },
+    {
+      "phrase": "рубашка wildberries",
+      "count": 608
+    },
+    {
+      "phrase": "wildberries возвращает деньги",
+      "count": 608
+    },
+    {
+      "phrase": "pvz wildberries",
+      "count": 608
+    },
+    {
+      "phrase": "пятница на wildberries",
+      "count": 607
+    },
+    {
+      "phrase": "можно ли в заказе wildberries",
+      "count": 607
+    },
+    {
+      "phrase": "seller wildberries вход в личный кабинет",
+      "count": 607
+    },
+    {
+      "phrase": "найти приложение wildberries",
+      "count": 607
+    },
+    {
+      "phrase": "wildberries купить костюм",
+      "count": 606
+    },
+    {
+      "phrase": "магазин www wildberries ru",
+      "count": 606
+    },
+    {
+      "phrase": "wildberries продлить срок",
+      "count": 605
+    },
+    {
+      "phrase": "wildberries ru нижний",
+      "count": 604
+    },
+    {
+      "phrase": "продлить хранение заказа wildberries",
+      "count": 604
+    },
+    {
+      "phrase": "обычный wildberries",
+      "count": 604
+    },
+    {
+      "phrase": "wb seller wildberries",
+      "count": 604
+    },
+    {
+      "phrase": "wildberries стиральная",
+      "count": 603
+    },
+    {
+      "phrase": "http wildberries",
+      "count": 603
+    },
+    {
+      "phrase": "wildberries войти в браузере",
+      "count": 603
+    },
+    {
+      "phrase": "wildberries официальный сайт личный кабинет войти",
+      "count": 602
+    },
+    {
+      "phrase": "wildberries 35",
+      "count": 602
+    },
+    {
+      "phrase": "официальный сайт wildberries ru личный кабинет",
+      "count": 601
+    },
+    {
+      "phrase": "отгрузка wildberries",
+      "count": 601
+    },
+    {
+      "phrase": "как пополнить кошелек wildberries",
+      "count": 601
+    },
+    {
+      "phrase": "wildberries кофе",
+      "count": 600
+    },
+    {
+      "phrase": "инструменты wildberries",
+      "count": 599
+    },
+    {
+      "phrase": "можно ли в пункте выдачи wildberries",
+      "count": 599
+    },
+    {
+      "phrase": "сайт продаж wildberry",
+      "count": 598
+    },
+    {
+      "phrase": "wildberries победы",
+      "count": 598
+    },
+    {
+      "phrase": "зимние куртки на wildberries",
+      "count": 597
+    },
+    {
+      "phrase": "wildberries юридический",
+      "count": 597
+    },
+    {
+      "phrase": "услуги логистики для wildberries",
+      "count": 597
+    },
+    {
+      "phrase": "молния wildberries",
+      "count": 597
+    },
+    {
+      "phrase": "wildberries кухонные",
+      "count": 596
+    },
+    {
+      "phrase": "m wildberries",
+      "count": 596
+    },
+    {
+      "phrase": "wildberries кровать",
+      "count": 596
+    },
+    {
+      "phrase": "реальный wildberries",
+      "count": 595
+    },
+    {
+      "phrase": "xiaomi wildberries",
+      "count": 595
+    },
+    {
+      "phrase": "wildberries генеральный",
+      "count": 595
+    },
+    {
+      "phrase": "wildberries чай",
+      "count": 594
+    },
+    {
+      "phrase": "wildberries оригинал",
+      "count": 594
+    },
+    {
+      "phrase": "www wildberries ru интернет",
+      "count": 594
+    },
+    {
+      "phrase": "wildberries край",
+      "count": 593
+    },
+    {
+      "phrase": "wb seller wildberries ru",
+      "count": 593
+    },
+    {
+      "phrase": "wildberries ru в браузере на телефоне",
+      "count": 593
+    },
+    {
+      "phrase": "wildberries com ru",
+      "count": 593
+    },
+    {
+      "phrase": "https www wildberries ru brands",
+      "count": 593
+    },
+    {
+      "phrase": "дизайн wildberries",
+      "count": 592
+    },
+    {
+      "phrase": "купить сертификат wildberries подарочный",
+      "count": 592
+    },
+    {
+      "phrase": "wildberries крышка",
+      "count": 590
+    },
+    {
+      "phrase": "товары со скидкой на wildberries",
+      "count": 590
+    },
+    {
+      "phrase": "wildberries место",
+      "count": 590
+    },
+    {
+      "phrase": "канал wildberries",
+      "count": 588
+    },
+    {
+      "phrase": "wildberries интернет магазин нижний",
+      "count": 588
+    },
+    {
+      "phrase": "магазин интернет wildberries женские",
+      "count": 587
+    },
+    {
+      "phrase": "wildberries деревянная",
+      "count": 587
+    },
+    {
+      "phrase": "wildberries скажу",
+      "count": 587
+    },
+    {
+      "phrase": "претензия на возврат товара wildberries",
+      "count": 585
+    },
+    {
+      "phrase": "wildberries lego",
+      "count": 585
+    },
+    {
+      "phrase": "wildberries сборки",
+      "count": 584
+    },
+    {
+      "phrase": "wildberries резинки",
+      "count": 584
+    },
+    {
+      "phrase": "wildberries зимние ботинки",
+      "count": 583
+    },
+    {
+      "phrase": "еду в wildberries",
+      "count": 583
+    },
+    {
+      "phrase": "где на wildberries посмотреть",
+      "count": 582
+    },
+    {
+      "phrase": "генеральный директор wildberries",
+      "count": 582
+    },
+    {
+      "phrase": "в браузере телефона открыть сайт wildberries",
+      "count": 582
+    },
+    {
+      "phrase": "где найти актуальные промокоды для wildberries",
+      "count": 582
+    },
+    {
+      "phrase": "wildberries ru брюки",
+      "count": 582
+    },
+    {
+      "phrase": "wildberries ru отключить подписку на телефоне",
+      "count": 581
+    },
+    {
+      "phrase": "требования wildberries",
+      "count": 578
+    },
+    {
+      "phrase": "натуральный на wildberries",
+      "count": 577
+    },
+    {
+      "phrase": "юрист по спорам с wildberries",
+      "count": 575
+    },
+    {
+      "phrase": "выдай wildberries",
+      "count": 575
+    },
+    {
+      "phrase": "сравнение wildberries ozon",
+      "count": 575
+    },
+    {
+      "phrase": "wildberries пульт",
+      "count": 575
+    },
+    {
+      "phrase": "b wildberries",
+      "count": 574
+    },
+    {
+      "phrase": "wildberries магазин нижний новгород",
+      "count": 574
+    },
+    {
+      "phrase": "wildberries ru s",
+      "count": 573
+    },
+    {
+      "phrase": "wildberries android",
+      "count": 572
+    },
+    {
+      "phrase": "wildberries веб",
+      "count": 572
+    },
+    {
+      "phrase": "wildberries казань",
+      "count": 571
+    },
+    {
+      "phrase": "wildberries красноярск",
+      "count": 570
+    },
+    {
+      "phrase": "wildberries ru войти в профиль",
+      "count": 570
+    },
+    {
+      "phrase": "не забирать товар wildberries",
+      "count": 570
+    },
+    {
+      "phrase": "wildberries ozon 3",
+      "count": 570
+    },
+    {
+      "phrase": "wildberries лента",
+      "count": 569
+    },
+    {
+      "phrase": "wildberries можно ли отказаться",
+      "count": 567
+    },
+    {
+      "phrase": "шины на wildberries",
+      "count": 566
+    },
+    {
+      "phrase": "wildberries интернет нижний новгород",
+      "count": 566
+    },
+    {
+      "phrase": "продвинуть товар на wildberries",
+      "count": 565
+    },
+    {
+      "phrase": "wildberries правда",
+      "count": 565
+    },
+    {
+      "phrase": "wildberries интернет магазин нижний новгород",
+      "count": 565
+    },
+    {
+      "phrase": "wildberries советская ул",
+      "count": 565
+    },
+    {
+      "phrase": "возврат через wildberries",
+      "count": 563
+    },
+    {
+      "phrase": "номер приложения wildberries",
+      "count": 561
+    },
+    {
+      "phrase": "wildberries resale",
+      "count": 560
+    },
+    {
+      "phrase": "женский костюм wildberries",
+      "count": 560
+    },
+    {
+      "phrase": "wildberries электроника",
+      "count": 560
+    },
+    {
+      "phrase": "промокод на покупку wildberries",
+      "count": 559
+    },
+    {
+      "phrase": "wildberries смена",
+      "count": 558
+    },
+    {
+      "phrase": "wildberries пижамы",
+      "count": 557
+    },
+    {
+      "phrase": "можно ли на wildberries забрать",
+      "count": 557
+    },
+    {
+      "phrase": "wildberries 38",
+      "count": 557
+    },
+    {
+      "phrase": "wildberries для подростков",
+      "count": 557
+    },
+    {
+      "phrase": "фотография wildberries",
+      "count": 557
+    },
+    {
+      "phrase": "ввести в телефон wildberries",
+      "count": 557
+    },
+    {
+      "phrase": "сравнить ozon и wildberries",
+      "count": 557
+    },
+    {
+      "phrase": "wildberries гирлянда",
+      "count": 556
+    },
+    {
+      "phrase": "wildberries ru сайт войти в личный",
+      "count": 555
+    },
+    {
+      "phrase": "код в приложении wildberries",
+      "count": 555
+    },
+    {
+      "phrase": "корпус wildberries",
+      "count": 555
+    },
+    {
+      "phrase": "как оформить товар на wildberries",
+      "count": 554
+    },
+    {
+      "phrase": "меню wildberries",
+      "count": 554
+    },
+    {
+      "phrase": "wildberries лист",
+      "count": 554
+    },
+    {
+      "phrase": "выбор wildberries",
+      "count": 552
+    },
+    {
+      "phrase": "wildberries снять деньги",
+      "count": 552
+    },
+    {
+      "phrase": "купить набор wildberries",
+      "count": 552
+    },
+    {
+      "phrase": "wildberries зима",
+      "count": 551
+    },
+    {
+      "phrase": "wildberries октябрьская",
+      "count": 548
+    },
+    {
+      "phrase": "wildberries store",
+      "count": 548
+    },
+    {
+      "phrase": "wildberries ru ли",
+      "count": 547
+    },
+    {
+      "phrase": "как использовать сертификат wildberries",
+      "count": 547
+    },
+    {
+      "phrase": "rwb wildberries russ",
+      "count": 546
+    },
+    {
+      "phrase": "wildberries yandex ru",
+      "count": 545
+    },
+    {
+      "phrase": "вб wildberries ru",
+      "count": 544
+    },
+    {
+      "phrase": "https www wildberries ru 6",
+      "count": 543
+    },
+    {
+      "phrase": "алексей куликов гендиректор wildberries",
+      "count": 543
+    },
+    {
+      "phrase": "как продвигать товар на wildberries",
+      "count": 543
+    },
+    {
+      "phrase": "закон wildberries",
+      "count": 542
+    },
+    {
+      "phrase": "wildberries honor",
+      "count": 542
+    },
+    {
+      "phrase": "wildberries резиновая",
+      "count": 542
+    },
+    {
+      "phrase": "wildberries telegram",
+      "count": 542
+    },
+    {
+      "phrase": "как написать в поддержку wildberries",
+      "count": 541
+    },
+    {
+      "phrase": "установить приложение wildberries",
+      "count": 540
+    },
+    {
+      "phrase": "распаковка с wildberries",
+      "count": 540
+    },
+    {
+      "phrase": "wildberries календаре",
+      "count": 540
+    },
+    {
+      "phrase": "avito wildberries",
+      "count": 540
+    },
+    {
+      "phrase": "wildberries сбер",
+      "count": 540
+    },
+    {
+      "phrase": "wildberries продукты",
+      "count": 540
+    },
+    {
+      "phrase": "бот wildberries",
+      "count": 539
+    },
+    {
+      "phrase": "три wildberries",
+      "count": 538
+    },
+    {
+      "phrase": "список wildberries",
+      "count": 538
+    },
+    {
+      "phrase": "wildberries где заказы",
+      "count": 538
+    },
+    {
+      "phrase": "логистические услуги для wildberries",
+      "count": 537
+    },
+    {
+      "phrase": "wildberries сайт вход",
+      "count": 537
+    },
+    {
+      "phrase": "wildberries потому",
+      "count": 537
+    },
+    {
+      "phrase": "wildberries упаковка товара",
+      "count": 536
+    },
+    {
+      "phrase": "wildberries 75",
+      "count": 535
+    },
+    {
+      "phrase": "зоны wildberries",
+      "count": 535
+    },
+    {
+      "phrase": "wildberries картина",
+      "count": 534
+    },
+    {
+      "phrase": "wildberries главное",
+      "count": 534
+    },
+    {
+      "phrase": "светильник wildberries",
+      "count": 533
+    },
+    {
+      "phrase": "wildberries клей",
+      "count": 533
+    },
+    {
+      "phrase": "как выглядит wildberries",
+      "count": 533
+    },
+    {
+      "phrase": "wildberries нету",
+      "count": 533
+    },
+    {
+      "phrase": "купить скидки wildberries",
+      "count": 533
+    },
+    {
+      "phrase": "пальто wildberries",
+      "count": 532
+    },
+    {
+      "phrase": "wildberries конструкторы",
+      "count": 532
+    },
+    {
+      "phrase": "как отследить посылку wildberries",
+      "count": 532
+    },
+    {
+      "phrase": "игрушечный wildberries",
+      "count": 531
+    },
+    {
+      "phrase": "wildberries производство",
+      "count": 531
+    },
+    {
+      "phrase": "wildberries настоящий",
+      "count": 531
+    },
+    {
+      "phrase": "время работы wildberries",
+      "count": 530
+    },
+    {
+      "phrase": "условия возврата на wildberries",
+      "count": 530
+    },
+    {
+      "phrase": "https www wildberries ru c",
+      "count": 530
+    },
+    {
+      "phrase": "wildberries омск",
+      "count": 530
+    },
+    {
+      "phrase": "wildberries логотип",
+      "count": 530
+    },
+    {
+      "phrase": "стоимость доставки wildberries",
+      "count": 530
+    },
+    {
+      "phrase": "wildberries tags",
+      "count": 529
+    },
+    {
+      "phrase": "скачать последний wildberries",
+      "count": 529
+    },
+    {
+      "phrase": "wildberries списал 199",
+      "count": 529
+    },
+    {
+      "phrase": "прибыль wildberries",
+      "count": 528
+    },
+    {
+      "phrase": "скачать wildberries последняя версия",
+      "count": 528
+    },
+    {
+      "phrase": "открой wildberries номер",
+      "count": 527
+    },
+    {
+      "phrase": "телевизоры на wildberries",
+      "count": 527
+    },
+    {
+      "phrase": "wildberries ии",
+      "count": 526
+    },
+    {
+      "phrase": "как понять wildberries",
+      "count": 526
+    },
+    {
+      "phrase": "досудебная претензия wildberries",
+      "count": 525
+    },
+    {
+      "phrase": "wildberries матрасы",
+      "count": 524
+    },
+    {
+      "phrase": "https www wildberries ru catalog 12",
+      "count": 524
+    },
+    {
+      "phrase": "galaxy wildberries",
+      "count": 523
+    },
+    {
+      "phrase": "wildberries можно посмотреть",
+      "count": 522
+    },
+    {
+      "phrase": "wildberries секс",
+      "count": 522
+    },
+    {
+      "phrase": "wildberries ru карта",
+      "count": 521
+    },
+    {
+      "phrase": "можно работать на wildberries",
+      "count": 521
+    },
+    {
+      "phrase": "wildberries 149",
+      "count": 521
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный личный",
+      "count": 521
+    },
+    {
+      "phrase": "находки из китая wildberries",
+      "count": 520
+    },
+    {
+      "phrase": "wildberries заказы приходят",
+      "count": 520
+    },
+    {
+      "phrase": "wildberries московская область",
+      "count": 520
+    },
+    {
+      "phrase": "wildberries нашли дешевле",
+      "count": 519
+    },
+    {
+      "phrase": "wildberries как переводится на русский",
+      "count": 518
+    },
+    {
+      "phrase": "wildberries корзина товаров",
+      "count": 518
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный личный кабинет",
+      "count": 517
+    },
+    {
+      "phrase": "wildberries перестал",
+      "count": 517
+    },
+    {
+      "phrase": "фигурки на wildberries",
+      "count": 516
+    },
+    {
+      "phrase": "ким покинула wildberries",
+      "count": 516
+    },
+    {
+      "phrase": "wildberries с английского на русский",
+      "count": 516
+    },
+    {
+      "phrase": "номер телефона wildberries открыть",
+      "count": 514
+    },
+    {
+      "phrase": "заказать карту wildberries",
+      "count": 514
+    },
+    {
+      "phrase": "wildberries экраны",
+      "count": 514
+    },
+    {
+      "phrase": "брелок wildberries",
+      "count": 513
+    },
+    {
+      "phrase": "wildberries кресла",
+      "count": 513
+    },
+    {
+      "phrase": "шторы на wildberries",
+      "count": 513
+    },
+    {
+      "phrase": "wildberries пере",
+      "count": 512
+    },
+    {
+      "phrase": "wildberries ru каталог",
+      "count": 511
+    },
+    {
+      "phrase": "как отменить заказ на wildberries",
+      "count": 511
+    },
+    {
+      "phrase": "центральный wildberries",
+      "count": 511
+    },
+    {
+      "phrase": "полки wildberries",
+      "count": 511
+    },
+    {
+      "phrase": "фотка wildberries",
+      "count": 510
+    },
+    {
+      "phrase": "wildberries безопасные",
+      "count": 509
+    },
+    {
+      "phrase": "калькулятор wildberries",
+      "count": 509
+    },
+    {
+      "phrase": "wildberries вывод",
+      "count": 508
+    },
+    {
+      "phrase": "wildberries ru 2 войдите в профиль",
+      "count": 508
+    },
+    {
+      "phrase": "фулфилмент для wildberries",
+      "count": 507
+    },
+    {
+      "phrase": "wildberries poco",
+      "count": 507
+    },
+    {
+      "phrase": "wildberries предложи",
+      "count": 506
+    },
+    {
+      "phrase": "wildberries зимние женские куртки",
+      "count": 506
+    },
+    {
+      "phrase": "wildberries большие размеры женские",
+      "count": 506
+    },
+    {
+      "phrase": "wildberries 00",
+      "count": 506
+    },
+    {
+      "phrase": "www wildberrie",
+      "count": 505
+    },
+    {
+      "phrase": "wildberries получение заказа",
+      "count": 505
+    },
+    {
+      "phrase": "официальный номер wildberries",
+      "count": 505
+    },
+    {
+      "phrase": "дорогой на wildberries",
+      "count": 505
+    },
+    {
+      "phrase": "интернет магазин www wildberries",
+      "count": 505
+    },
+    {
+      "phrase": "где магазин wildberries",
+      "count": 505
+    },
+    {
+      "phrase": "logistics wildberries ru",
+      "count": 504
+    },
+    {
+      "phrase": "wildberries панели",
+      "count": 504
+    },
+    {
+      "phrase": "диваны на wildberries",
+      "count": 503
+    },
+    {
+      "phrase": "кредитная карта wildberries",
+      "count": 503
+    },
+    {
+      "phrase": "телефон wildberries банка",
+      "count": 503
+    },
+    {
+      "phrase": "ozon заказал wildberries",
+      "count": 501
+    },
+    {
+      "phrase": "wildberries рвб",
+      "count": 501
+    },
+    {
+      "phrase": "wildberries премиум",
+      "count": 501
+    },
+    {
+      "phrase": "wildberries операции",
+      "count": 501
+    },
+    {
+      "phrase": "wildberries авто",
+      "count": 501
+    },
+    {
+      "phrase": "wildberries роботов",
+      "count": 500
+    },
+    {
+      "phrase": "группы wildberries",
+      "count": 500
+    },
+    {
+      "phrase": "wildberries подработка",
+      "count": 500
+    },
+    {
+      "phrase": "wildberries рынок",
+      "count": 499
+    },
+    {
+      "phrase": "wildberries официальный телефон",
+      "count": 498
+    },
+    {
+      "phrase": "промокод wildberries ноябрь",
+      "count": 498
+    },
+    {
+      "phrase": "приложение wildberries вб",
+      "count": 497
+    },
+    {
+      "phrase": "wildberries app",
+      "count": 497
+    },
+    {
+      "phrase": "как увеличить продажи на wildberries",
+      "count": 497
+    },
+    {
+      "phrase": "магазин wildberries озон",
+      "count": 496
+    },
+    {
+      "phrase": "wildberries работникам",
+      "count": 496
+    },
+    {
+      "phrase": "20 wildberries ru",
+      "count": 495
+    },
+    {
+      "phrase": "услуги по настройке wildberries",
+      "count": 495
+    },
+    {
+      "phrase": "сделали ли wildberries",
+      "count": 495
+    },
+    {
+      "phrase": "id wildberries ru",
+      "count": 494
+    },
+    {
+      "phrase": "wildberries ozon доставка",
+      "count": 494
+    },
+    {
+      "phrase": "wildberries ru платье",
+      "count": 493
+    },
+    {
+      "phrase": "https www wildberries ru catalog 16",
+      "count": 493
+    },
+    {
+      "phrase": "wildberries h",
+      "count": 493
+    },
+    {
+      "phrase": "wildberries списанные товары",
+      "count": 492
+    },
+    {
+      "phrase": "wildberries торговая",
+      "count": 491
+    },
+    {
+      "phrase": "wildberries для кошек",
+      "count": 491
+    },
+    {
+      "phrase": "tracking wildberries",
+      "count": 490
+    },
+    {
+      "phrase": "wildberries track",
+      "count": 490
+    },
+    {
+      "phrase": "заполнение карточки wildberries",
+      "count": 490
+    },
+    {
+      "phrase": "wildberries не пришел товар",
+      "count": 490
+    },
+    {
+      "phrase": "wildberries налоги",
+      "count": 490
+    },
+    {
+      "phrase": "www wildberries ru интернет магазин",
+      "count": 489
+    },
+    {
+      "phrase": "wildberries пункты доставок",
+      "count": 489
+    },
+    {
+      "phrase": "консультация юриста по работе с wildberries",
+      "count": 489
+    },
+    {
+      "phrase": "wildberries уходит",
+      "count": 488
+    },
+    {
+      "phrase": "wildberries сообщение",
+      "count": 487
+    },
+    {
+      "phrase": "wildberries рост",
+      "count": 487
+    },
+    {
+      "phrase": "как активировать сертификат на wildberries",
+      "count": 487
+    },
+    {
+      "phrase": "wildberries через госуслуги",
+      "count": 487
+    },
+    {
+      "phrase": "wildberries какие склады",
+      "count": 486
+    },
+    {
+      "phrase": "как узнать статус заказа на wildberries",
+      "count": 486
+    },
+    {
+      "phrase": "сайт wildberries клуб",
+      "count": 486
+    },
+    {
+      "phrase": "как сделать wildberries кошелек",
+      "count": 486
+    },
+    {
+      "phrase": "wildberries ярославль",
+      "count": 485
+    },
+    {
+      "phrase": "рюкзак wildberries",
+      "count": 485
+    },
+    {
+      "phrase": "экономика wildberries",
+      "count": 485
+    },
+    {
+      "phrase": "примера wildberries",
+      "count": 484
+    },
+    {
+      "phrase": "wildberries rus",
+      "count": 484
+    },
+    {
+      "phrase": "www wildberries ru телефон",
+      "count": 484
+    },
+    {
+      "phrase": "seller wildberries ru вход",
+      "count": 484
+    },
+    {
+      "phrase": "wildberries карта втб",
+      "count": 483
+    },
+    {
+      "phrase": "s www wildberries ru",
+      "count": 483
+    },
+    {
+      "phrase": "wildberries округ",
+      "count": 482
+    },
+    {
+      "phrase": "wildberries товар принят",
+      "count": 482
+    },
+    {
+      "phrase": "wildberries кирове",
+      "count": 481
+    },
+    {
+      "phrase": "http wildberries ru",
+      "count": 480
+    },
+    {
+      "phrase": "wildberries пр",
+      "count": 480
+    },
+    {
+      "phrase": "wildberries ru реклама",
+      "count": 480
+    },
+    {
+      "phrase": "wildberries мужчинам",
+      "count": 477
+    },
+    {
+      "phrase": "носки wildberries",
+      "count": 477
+    },
+    {
+      "phrase": "wildberries cards",
+      "count": 476
+    },
+    {
+      "phrase": "сотрудники пвз wildberries",
+      "count": 476
+    },
+    {
+      "phrase": "wildberries гагарина",
+      "count": 475
+    },
+    {
+      "phrase": "wildberries пропавшие",
+      "count": 475
+    },
+    {
+      "phrase": "wildberries ру",
+      "count": 475
+    },
+    {
+      "phrase": "wildberries модный",
+      "count": 474
+    },
+    {
+      "phrase": "wildberries g",
+      "count": 474
+    },
+    {
+      "phrase": "wildberries перед",
+      "count": 473
+    },
+    {
+      "phrase": "wildberries лего",
+      "count": 472
+    },
+    {
+      "phrase": "какие пункты выдачи wildberries",
+      "count": 472
+    },
+    {
+      "phrase": "можно возврат на wildberries",
+      "count": 471
+    },
+    {
+      "phrase": "wildberries стена",
+      "count": 471
+    },
+    {
+      "phrase": "https wildberries личный кабинет",
+      "count": 470
+    },
+    {
+      "phrase": "сравнить цены на wildberries",
+      "count": 470
+    },
+    {
+      "phrase": "wildberries воронеж",
+      "count": 469
+    },
+    {
+      "phrase": "озон цена wildberries",
+      "count": 469
+    },
+    {
+      "phrase": "https www wildberrie",
+      "count": 469
+    },
+    {
+      "phrase": "wildberries причины",
+      "count": 468
+    },
+    {
+      "phrase": "wb https seller wildberries ru",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries на дону",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries самой дешево",
+      "count": 468
+    },
+    {
+      "phrase": "https wildberries ru личный кабинет",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries тольятти",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries ru интернет магазин купить",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries пистолет",
+      "count": 468
+    },
+    {
+      "phrase": "wildberries club",
+      "count": 467
+    },
+    {
+      "phrase": "wildberries ключевая",
+      "count": 467
+    },
+    {
+      "phrase": "как отправить посылку через wildberries",
+      "count": 466
+    },
+    {
+      "phrase": "wildberries ru игрушки",
+      "count": 466
+    },
+    {
+      "phrase": "wildberries p",
+      "count": 466
+    },
+    {
+      "phrase": "на wildberries пластиковая",
+      "count": 466
+    },
+    {
+      "phrase": "wildberries закрывается",
+      "count": 466
+    },
+    {
+      "phrase": "номер телефона приложения wildberries",
+      "count": 466
+    },
+    {
+      "phrase": "wb ru wildberries личный",
+      "count": 466
+    },
+    {
+      "phrase": "открытие пвз wildberries",
+      "count": 465
+    },
+    {
+      "phrase": "wildberries декоративная",
+      "count": 465
+    },
+    {
+      "phrase": "w wildberries",
+      "count": 465
+    },
+    {
+      "phrase": "wildberries браслеты",
+      "count": 465
+    },
+    {
+      "phrase": "номер wildberries банка",
+      "count": 464
+    },
+    {
+      "phrase": "wildberries волгоград",
+      "count": 464
+    },
+    {
+      "phrase": "wildberries украшения",
+      "count": 463
+    },
+    {
+      "phrase": "в 2026 году на wildberries",
+      "count": 463
+    },
+    {
+      "phrase": "https www wildberries ru s",
+      "count": 463
+    },
+    {
+      "phrase": "основы wildberries",
+      "count": 463
+    },
+    {
+      "phrase": "оплата wildberries кошельком",
+      "count": 462
+    },
+    {
+      "phrase": "маркировка товара wildberries",
+      "count": 461
+    },
+    {
+      "phrase": "wildberries ru личный кабинет войти по номеру",
+      "count": 461
+    },
+    {
+      "phrase": "wildberries генератор",
+      "count": 460
+    },
+    {
+      "phrase": "wildberries таблетки",
+      "count": 460
+    },
+    {
+      "phrase": "сеть wildberries",
+      "count": 459
+    },
+    {
+      "phrase": "www wildberries ru catalog 10",
+      "count": 458
+    },
+    {
+      "phrase": "ногти wildberries",
+      "count": 458
+    },
+    {
+      "phrase": "wildberries уфа",
+      "count": 458
+    },
+    {
+      "phrase": "wildberries карта покупок",
+      "count": 458
+    },
+    {
+      "phrase": "wildberries 3d",
+      "count": 458
+    },
+    {
+      "phrase": "wildberries характеристика",
+      "count": 457
+    },
+    {
+      "phrase": "адреса складов wildberries",
+      "count": 457
+    },
+    {
+      "phrase": "seo wildberries",
+      "count": 457
+    },
+    {
+      "phrase": "ножи на wildberries",
+      "count": 457
+    },
+    {
+      "phrase": "сбп wildberries",
+      "count": 457
+    },
+    {
+      "phrase": "день рождения wildberries",
+      "count": 456
+    },
+    {
+      "phrase": "смс wildberries",
+      "count": 455
+    },
+    {
+      "phrase": "wildberries велосипед",
+      "count": 454
+    },
+    {
+      "phrase": "банк wildberries перевести",
+      "count": 454
+    },
+    {
+      "phrase": "wildberries задания",
+      "count": 453
+    },
+    {
+      "phrase": "wildberries купить аккумуляторы",
+      "count": 453
+    },
+    {
+      "phrase": "wildberries говорю",
+      "count": 453
+    },
+    {
+      "phrase": "ванная wildberries",
+      "count": 453
+    },
+    {
+      "phrase": "что писать на wildberries",
+      "count": 452
+    },
+    {
+      "phrase": "скачать wildberries на телефон",
+      "count": 452
+    },
+    {
+      "phrase": "штуки на wildberries",
+      "count": 451
+    },
+    {
+      "phrase": "wildberries не принимает",
+      "count": 451
+    },
+    {
+      "phrase": "wildberries настольный",
+      "count": 451
+    },
+    {
+      "phrase": "здравствуй wildberries",
+      "count": 451
+    },
+    {
+      "phrase": "банкоматы wildberries",
+      "count": 451
+    },
+    {
+      "phrase": "wildberries наличные",
+      "count": 451
+    },
+    {
+      "phrase": "wb ru wildberries ru личный кабинет",
+      "count": 450
+    },
+    {
+      "phrase": "сравнение цен на wildberries",
+      "count": 449
+    },
+    {
+      "phrase": "wildberries низкие цены",
+      "count": 449
+    },
+    {
+      "phrase": "wildberries самозанятые",
+      "count": 449
+    },
+    {
+      "phrase": "wildberries самозанятый",
+      "count": 449
+    },
+    {
+      "phrase": "wildberries кешбэк",
+      "count": 449
+    },
+    {
+      "phrase": "wildberries на андроид бесплатно",
+      "count": 448
+    },
+    {
+      "phrase": "работа в пвз wildberries",
+      "count": 448
+    },
+    {
+      "phrase": "wildberries кошелек приложение",
+      "count": 448
+    },
+    {
+      "phrase": "wildberries ru описание товара",
+      "count": 447
+    },
+    {
+      "phrase": "вау баллы wildberries",
+      "count": 446
+    },
+    {
+      "phrase": "пункты возврата wildberries",
+      "count": 446
+    },
+    {
+      "phrase": "сортировка wildberries",
+      "count": 445
+    },
+    {
+      "phrase": "платье www wildberries ru",
+      "count": 445
+    },
+    {
+      "phrase": "wildberries помогаем",
+      "count": 444
+    },
+    {
+      "phrase": "wildberries школьные",
+      "count": 444
+    },
+    {
+      "phrase": "https www wildberries платье",
+      "count": 444
+    },
+    {
+      "phrase": "wildberries куртки размер",
+      "count": 444
+    },
+    {
+      "phrase": "wildberries ru кроссовки",
+      "count": 443
+    },
+    {
+      "phrase": "wildberries насосы",
+      "count": 443
+    },
+    {
+      "phrase": "wildberries рф",
+      "count": 442
+    },
+    {
+      "phrase": "со склада wildberries",
+      "count": 442
+    },
+    {
+      "phrase": "play wildberries",
+      "count": 442
+    },
+    {
+      "phrase": "traveling wildberries",
+      "count": 441
+    },
+    {
+      "phrase": "wildberries travel",
+      "count": 441
+    },
+    {
+      "phrase": "можно ли вернуть товар на wildberries",
+      "count": 441
+    },
+    {
+      "phrase": "wildberries брак товара",
+      "count": 441
+    },
+    {
+      "phrase": "https www wildberries ru платья",
+      "count": 440
+    },
+    {
+      "phrase": "wildberries ru сайт войти в личный кабинет",
+      "count": 440
+    },
+    {
+      "phrase": "e wildberries",
+      "count": 439
+    },
+    {
+      "phrase": "товары wildberries фото",
+      "count": 439
+    },
+    {
+      "phrase": "wildberries ru официальный сайт отключить",
+      "count": 439
+    },
+    {
+      "phrase": "wildberries пар",
+      "count": 439
+    },
+    {
+      "phrase": "магазин wildberries екатеринбург",
+      "count": 438
+    },
+    {
+      "phrase": "куртка демисезонная wildberries",
+      "count": 438
+    },
+    {
+      "phrase": "wildberries pay",
+      "count": 436
+    },
+    {
+      "phrase": "щетки wildberries",
+      "count": 435
+    },
+    {
+      "phrase": "wildberries пер",
+      "count": 435
+    },
+    {
+      "phrase": "долги wildberries",
+      "count": 432
+    },
+    {
+      "phrase": "инфографика для wildberries",
+      "count": 432
+    },
+    {
+      "phrase": "wildberries магниты",
+      "count": 432
+    },
+    {
+      "phrase": "сайт wildberries купить",
+      "count": 432
+    },
+    {
+      "phrase": "схемы wildberries",
+      "count": 432
+    },
+    {
+      "phrase": "где склад wildberries",
+      "count": 432
+    },
+    {
+      "phrase": "посмотреть товары на wildberries",
+      "count": 431
+    },
+    {
+      "phrase": "wildberries ростов на дону",
+      "count": 431
+    },
+    {
+      "phrase": "купить автомобиль на wildberries",
+      "count": 431
+    },
+    {
+      "phrase": "wildberries ru официальный отключить подписку",
+      "count": 430
+    },
+    {
+      "phrase": "wildberries ru фото",
+      "count": 430
+    },
+    {
+      "phrase": "wildberries владимир",
+      "count": 430
+    },
+    {
+      "phrase": "можно ли купить на wildberries",
+      "count": 430
+    },
+    {
+      "phrase": "wildberries мобильные телефоны",
+      "count": 430
+    },
+    {
+      "phrase": "wildberries ru официальный сайт отключить подписку",
+      "count": 429
+    },
+    {
+      "phrase": "официальный сайт wildberries каталог товаров цены",
+      "count": 429
+    },
+    {
+      "phrase": "официальная версия wildberries",
+      "count": 428
+    },
+    {
+      "phrase": "пила wildberries",
+      "count": 428
+    },
+    {
+      "phrase": "wildberries комсомольское",
+      "count": 428
+    },
+    {
+      "phrase": "wildberries статья",
+      "count": 427
+    },
+    {
+      "phrase": "wildberries вход лично номер",
+      "count": 427
+    },
+    {
+      "phrase": "wildberries примерка",
+      "count": 427
+    },
+    {
+      "phrase": "обороты wildberries",
+      "count": 427
+    },
+    {
+      "phrase": "https wildberries com",
+      "count": 427
+    },
+    {
+      "phrase": "wildberries лояльность",
+      "count": 427
+    },
+    {
+      "phrase": "wildberries redmi",
+      "count": 426
+    },
+    {
+      "phrase": "wildberries не приходит товар",
+      "count": 426
+    },
+    {
+      "phrase": "скачать русский wildberries",
+      "count": 426
+    },
+    {
+      "phrase": "wildberries ru работа",
+      "count": 426
+    },
+    {
+      "phrase": "дело wildberries",
+      "count": 425
+    },
+    {
+      "phrase": "вб www wildberries ru",
+      "count": 425
+    },
+    {
+      "phrase": "пфц wildberries",
+      "count": 424
+    },
+    {
+      "phrase": "wildberries оплата заказа",
+      "count": 424
+    },
+    {
+      "phrase": "wildberries задерживается",
+      "count": 424
+    },
+    {
+      "phrase": "wildberries введите код",
+      "count": 424
+    },
+    {
+      "phrase": "wildberries производителям",
+      "count": 423
+    },
+    {
+      "phrase": "приложение wildberries банк",
+      "count": 423
+    },
+    {
+      "phrase": "горячий номер телефона wildberries",
+      "count": 423
+    },
+    {
+      "phrase": "заработок на wildberries",
+      "count": 423
+    },
+    {
+      "phrase": "атаки на wildberries",
+      "count": 422
+    },
+    {
+      "phrase": "wildberries пенза",
+      "count": 422
+    },
+    {
+      "phrase": "wildberries надежен",
+      "count": 422
+    },
+    {
+      "phrase": "оценить wildberries",
+      "count": 422
+    },
+    {
+      "phrase": "wildberries гарантия",
+      "count": 422
+    },
+    {
+      "phrase": "скачать wildberries на русском бесплатно",
+      "count": 421
+    },
+    {
+      "phrase": "wildberries возможности",
+      "count": 420
+    },
+    {
+      "phrase": "настройка рекламы на wildberries",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries ru официальный сайт войти в личный",
+      "count": 420
+    },
+    {
+      "phrase": "со скольки лет wildberries",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries vk",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries запустил",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries планы",
+      "count": 420
+    },
+    {
+      "phrase": "купить одежду в wildberries",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries поставщиков",
+      "count": 420
+    },
+    {
+      "phrase": "wildberries снизил",
+      "count": 419
+    },
+    {
+      "phrase": "розыгрыш wildberries",
+      "count": 419
+    },
+    {
+      "phrase": "отделы wildberries",
+      "count": 419
+    },
+    {
+      "phrase": "техподдержка wildberries",
+      "count": 418
+    },
+    {
+      "phrase": "wildberries ru ботинки",
+      "count": 418
+    },
+    {
+      "phrase": "wildberries шуруповерт",
+      "count": 417
+    },
+    {
+      "phrase": "fbo wildberries",
+      "count": 417
+    },
+    {
+      "phrase": "аренды wildberries",
+      "count": 417
+    },
+    {
+      "phrase": "wildberries приставке",
+      "count": 417
+    },
+    {
+      "phrase": "wildberries 2024",
+      "count": 416
+    },
+    {
+      "phrase": "wildberries приемка",
+      "count": 416
+    },
+    {
+      "phrase": "wildberries личный кабинет вход по номеру",
+      "count": 416
+    },
+    {
+      "phrase": "t wildberries ru",
+      "count": 416
+    },
+    {
+      "phrase": "против wildberries",
+      "count": 415
+    },
+    {
+      "phrase": "почему приложение wildberries",
+      "count": 414
+    },
+    {
+      "phrase": "wildberries wi",
+      "count": 414
+    },
+    {
+      "phrase": "wildberries интернет екатеринбург",
+      "count": 412
+    },
+    {
+      "phrase": "ssd wildberries",
+      "count": 412
+    },
+    {
+      "phrase": "wildberries скачать бесплатно на андроид",
+      "count": 412
+    },
+    {
+      "phrase": "как использовать баллы на wildberries",
+      "count": 412
+    },
+    {
+      "phrase": "принтер wildberries",
+      "count": 412
+    },
+    {
+      "phrase": "парки wildberries",
+      "count": 412
+    },
+    {
+      "phrase": "wildberries каталог товаров и цены официальный",
+      "count": 410
+    },
+    {
+      "phrase": "wildberries вишлист",
+      "count": 410
+    },
+    {
+      "phrase": "wildberries интернет магазин екатеринбург",
+      "count": 410
+    },
+    {
+      "phrase": "школы wildberries",
+      "count": 409
+    },
+    {
+      "phrase": "wildberries купить масло",
+      "count": 409
+    },
+    {
+      "phrase": "wildberries интернет 1",
+      "count": 409
+    },
+    {
+      "phrase": "www wildberries ru игрушки",
+      "count": 408
+    },
+    {
+      "phrase": "https global wildberries",
+      "count": 408
+    },
+    {
+      "phrase": "замок wildberries",
+      "count": 408
+    },
+    {
+      "phrase": "доставка wildberries сколько",
+      "count": 408
+    },
+    {
+      "phrase": "wildberries мужские кроссовки",
+      "count": 408
+    },
+    {
+      "phrase": "официальный номер телефона wildberries",
+      "count": 407
+    },
+    {
+      "phrase": "https www wildberries ru игрушки",
+      "count": 407
+    },
+    {
+      "phrase": "официальная версия сайта wildberries",
+      "count": 407
+    },
+    {
+      "phrase": "сайт wildberries отключить подписку клуб",
+      "count": 407
+    },
+    {
+      "phrase": "сколько хранится wildberries",
+      "count": 407
+    },
+    {
+      "phrase": "wildberries сайт официальный полная",
+      "count": 406
+    },
+    {
+      "phrase": "зарядка wildberries",
+      "count": 406
+    },
+    {
+      "phrase": "условия доставки wildberries",
+      "count": 406
+    },
+    {
+      "phrase": "https global wildberries ru",
+      "count": 405
+    },
+    {
+      "phrase": "wildberries письма",
+      "count": 405
+    },
+    {
+      "phrase": "пользователи wildberries",
+      "count": 405
+    },
+    {
+      "phrase": "туфли wildberries",
+      "count": 405
+    },
+    {
+      "phrase": "ассортимент wildberries",
+      "count": 404
+    },
+    {
+      "phrase": "страховка wildberries",
+      "count": 404
+    },
+    {
+      "phrase": "найти промокоды на wildberries",
+      "count": 403
+    },
+    {
+      "phrase": "создание карточек товаров для wildberries",
+      "count": 403
+    },
+    {
+      "phrase": "wildberries какой банк",
+      "count": 402
+    },
+    {
+      "phrase": "https www wildberries ru catalog игрушки",
+      "count": 402
+    },
+    {
+      "phrase": "код wildberries ru",
+      "count": 402
+    },
+    {
+      "phrase": "какие работает wildberries",
+      "count": 402
+    },
+    {
+      "phrase": "комбинезоны wildberries",
+      "count": 402
+    },
+    {
+      "phrase": "wildberries задержки",
+      "count": 402
+    },
+    {
+      "phrase": "wildberries помещение",
+      "count": 402
+    },
+    {
+      "phrase": "wildberries раньше",
+      "count": 401
+    },
+    {
+      "phrase": "wildberries сколько возврат",
+      "count": 401
+    },
+    {
+      "phrase": "wildberries кружка",
+      "count": 401
+    },
+    {
+      "phrase": "wildberries кружки",
+      "count": 401
+    },
+    {
+      "phrase": "как восстановить wildberries",
+      "count": 401
+    },
+    {
+      "phrase": "https www wildberries ru кроссовки",
+      "count": 401
+    },
+    {
+      "phrase": "wildberries home",
+      "count": 400
+    },
+    {
+      "phrase": "wildberries audit",
+      "count": 400
+    },
+    {
+      "phrase": "купить под wildberries",
+      "count": 399
+    },
+    {
+      "phrase": "wildberries склад работать",
+      "count": 399
+    },
+    {
+      "phrase": "digital wildberries",
+      "count": 399
+    },
+    {
+      "phrase": "бесплатно wildberries последнюю версию",
+      "count": 399
+    },
+    {
+      "phrase": "wildberries бпл",
+      "count": 399
+    },
+    {
+      "phrase": "поставка товаров на wildberries",
+      "count": 399
+    },
+    {
+      "phrase": "https телефон wildberries",
+      "count": 398
+    },
+    {
+      "phrase": "мобильный сайт wildberries",
+      "count": 398
+    },
+    {
+      "phrase": "номер телефона горячей линии wildberries",
+      "count": 398
+    },
+    {
+      "phrase": "gta wildberries",
+      "count": 397
+    },
+    {
+      "phrase": "wildberries скачать приложение на андроид",
+      "count": 397
+    },
+    {
+      "phrase": "wildberries такси",
+      "count": 397
+    },
+    {
+      "phrase": "блузка wildberries",
+      "count": 397
+    },
+    {
+      "phrase": "www wildberries ru войти",
+      "count": 397
+    },
+    {
+      "phrase": "как отслеживать статус заказа на wildberries",
+      "count": 397
+    },
+    {
+      "phrase": "wildberries темные",
+      "count": 397
+    },
+    {
+      "phrase": "худи wildberries",
+      "count": 396
+    },
+    {
+      "phrase": "2 магазин wildberries",
+      "count": 396
+    },
+    {
+      "phrase": "как сделать вб кошелек на wildberries",
+      "count": 396
+    },
+    {
+      "phrase": "сделай в телефоне wildberries",
+      "count": 396
+    },
+    {
+      "phrase": "купить телефон на wildberries",
+      "count": 396
+    },
+    {
+      "phrase": "o wildberries",
+      "count": 395
+    },
+    {
+      "phrase": "https www wildberries by",
+      "count": 395
+    },
+    {
+      "phrase": "wildberries wi fi",
+      "count": 395
+    },
+    {
+      "phrase": "кольца на wildberries",
+      "count": 395
+    },
+    {
+      "phrase": "купить через wildberries",
+      "count": 394
+    },
+    {
+      "phrase": "pvz audit wildberries",
+      "count": 394
+    },
+    {
+      "phrase": "карта пвз wildberries",
+      "count": 394
+    },
+    {
+      "phrase": "wildberries штрихкод",
+      "count": 394
+    },
+    {
+      "phrase": "адрес магазина wildberries",
+      "count": 394
+    },
+    {
+      "phrase": "как закрыть wildberries кошелек",
+      "count": 393
+    },
+    {
+      "phrase": "упд wildberries",
+      "count": 393
+    },
+    {
+      "phrase": "конкуренты wildberries",
+      "count": 393
+    },
+    {
+      "phrase": "зарплата на wildberries",
+      "count": 392
+    },
+    {
+      "phrase": "https yandex ru wildberries",
+      "count": 392
+    },
+    {
+      "phrase": "wildberries отслеживание цены",
+      "count": 392
+    },
+    {
+      "phrase": "wildberries 1 8",
+      "count": 391
+    },
+    {
+      "phrase": "wildberries можно частями",
+      "count": 391
+    },
+    {
+      "phrase": "wildberries дзен",
+      "count": 391
+    },
+    {
+      "phrase": "wildberries калининград",
+      "count": 391
+    },
+    {
+      "phrase": "как привязать карту к wildberries",
+      "count": 391
+    },
+    {
+      "phrase": "на wildberries золотые",
+      "count": 390
+    },
+    {
+      "phrase": "wildberries партнерская программа",
+      "count": 390
+    },
+    {
+      "phrase": "просмотр wildberries",
+      "count": 390
+    },
+    {
+      "phrase": "wildberries туле",
+      "count": 390
+    },
+    {
+      "phrase": "скачать вб wildberries последняя",
+      "count": 390
+    },
+    {
+      "phrase": "скачать вб wildberries последняя версия",
+      "count": 390
+    },
+    {
+      "phrase": "wildberries полная официальная версия",
+      "count": 389
+    },
+    {
+      "phrase": "что можно заказать на wildberries",
+      "count": 389
+    },
+    {
+      "phrase": "wildberries доставки пункта выдачи",
+      "count": 389
+    },
+    {
+      "phrase": "сколько пвз wildberries",
+      "count": 389
+    },
+    {
+      "phrase": "wildberries сайт официальный полная версия",
+      "count": 388
+    },
+    {
+      "phrase": "как отвязать карту от wildberries",
+      "count": 388
+    },
+    {
+      "phrase": "автоматизация wildberries",
+      "count": 388
+    },
+    {
+      "phrase": "wildberries интернет новосибирск",
+      "count": 387
+    },
+    {
+      "phrase": "продавцы ozon и wildberries",
+      "count": 387
+    },
+    {
+      "phrase": "suppliers wildberries",
+      "count": 387
+    },
+    {
+      "phrase": "газель wildberries",
+      "count": 387
+    },
+    {
+      "phrase": "юнит экономика wildberries",
+      "count": 387
+    },
+    {
+      "phrase": "wildberries marketing",
+      "count": 387
+    },
+    {
+      "phrase": "wildberry market",
+      "count": 387
+    },
+    {
+      "phrase": "проценты выкупа wildberries",
+      "count": 386
+    },
+    {
+      "phrase": "samsung galaxy wildberries",
+      "count": 386
+    },
+    {
+      "phrase": "менеджер маркетплейсов wildberries",
+      "count": 386
+    },
+    {
+      "phrase": "покупки через wildberries",
+      "count": 385
+    },
+    {
+      "phrase": "wildberries фонарь",
+      "count": 385
+    },
+    {
+      "phrase": "wildberries пункт выдачи возврат",
+      "count": 385
+    },
+    {
+      "phrase": "wildberries александров",
+      "count": 385
+    },
+    {
+      "phrase": "получатели wildberries",
+      "count": 385
+    },
+    {
+      "phrase": "wildberries 1 интернет магазины",
+      "count": 385
+    },
+    {
+      "phrase": "wildberries интернет магазин новосибирск",
+      "count": 385
+    },
+    {
+      "phrase": "сертификация https seller wildberries ru certification",
+      "count": 384
+    },
+    {
+      "phrase": "wildberries вход по телефону",
+      "count": 384
+    },
+    {
+      "phrase": "заказывать ли товары на wildberries",
+      "count": 384
+    },
+    {
+      "phrase": "playstation wildberries",
+      "count": 384
+    },
+    {
+      "phrase": "wildberries садовая",
+      "count": 384
+    },
+    {
+      "phrase": "wildberries plus",
+      "count": 384
+    },
+    {
+      "phrase": "wildberries выкупила",
+      "count": 383
+    },
+    {
+      "phrase": "стикер wildberries",
+      "count": 383
+    },
+    {
+      "phrase": "оценка wildberries",
+      "count": 382
+    },
+    {
+      "phrase": "wildberries ru интернет магазин каталог",
+      "count": 381
+    },
+    {
+      "phrase": "во сколько открывается wildberries",
+      "count": 381
+    },
+    {
+      "phrase": "номер поддержки wildberries",
+      "count": 381
+    },
+    {
+      "phrase": "wildberries если не забрал товар",
+      "count": 380
+    },
+    {
+      "phrase": "wildberries смарт",
+      "count": 379
+    },
+    {
+      "phrase": "магазин wildberries самара",
+      "count": 379
+    },
+    {
+      "phrase": "где заказать wildberries",
+      "count": 379
+    },
+    {
+      "phrase": "wildberries вход по номеру телефона",
+      "count": 379
+    },
+    {
+      "phrase": "организация wildberries",
+      "count": 379
+    },
+    {
+      "phrase": "wildberries порно",
+      "count": 379
+    },
+    {
+      "phrase": "wildberries клавиатуры",
+      "count": 378
+    },
+    {
+      "phrase": "wildberries честный знак",
+      "count": 378
+    },
+    {
+      "phrase": "wildberries ткани",
+      "count": 378
+    },
+    {
+      "phrase": "как оплатить заказ на wildberries",
+      "count": 378
+    },
+    {
+      "phrase": "магазин wildberries телефон",
+      "count": 378
+    },
+    {
+      "phrase": "content wildberries",
+      "count": 377
+    },
+    {
+      "phrase": "wildberries ru джинсы",
+      "count": 377
+    },
+    {
+      "phrase": "wildberries бракованный товар",
+      "count": 377
+    },
+    {
+      "phrase": "wb сертификация https seller wildberries ru certification",
+      "count": 377
+    },
+    {
+      "phrase": "капсулы wildberries",
+      "count": 377
+    },
+    {
+      "phrase": "wildberries свечи",
+      "count": 377
+    },
+    {
+      "phrase": "услуги пвз wildberries",
+      "count": 377
+    },
+    {
+      "phrase": "wildberries balance",
+      "count": 376
+    },
+    {
+      "phrase": "подсветка wildberries",
+      "count": 376
+    },
+    {
+      "phrase": "горячая линия wildberries банк",
+      "count": 376
+    },
+    {
+      "phrase": "твой wildberries",
+      "count": 376
+    },
+    {
+      "phrase": "образ wildberries",
+      "count": 376
+    },
+    {
+      "phrase": "бесплатные товары wildberries",
+      "count": 376
+    },
+    {
+      "phrase": "сколько лет wildberries",
+      "count": 375
+    },
+    {
+      "phrase": "как добраться до пункта выдачи wildberries",
+      "count": 375
+    },
+    {
+      "phrase": "wildberries заказ курьера",
+      "count": 375
+    },
+    {
+      "phrase": "wildberries кошелек вывести",
+      "count": 375
+    },
+    {
+      "phrase": "wildberries go",
+      "count": 375
+    },
+    {
+      "phrase": "wildberries результаты",
+      "count": 374
+    },
+    {
+      "phrase": "надпись wildberries",
+      "count": 374
+    },
+    {
+      "phrase": "wildberries света",
+      "count": 374
+    },
+    {
+      "phrase": "купить карту wildberries",
+      "count": 374
+    },
+    {
+      "phrase": "wildberries расходы",
+      "count": 374
+    },
+    {
+      "phrase": "wildberries женский брюки",
+      "count": 374
+    },
+    {
+      "phrase": "https www wildberries ru catalog tags",
+      "count": 374
+    },
+    {
+      "phrase": "wildberries маршрут",
+      "count": 373
+    },
+    {
+      "phrase": "продажи ozon и wildberries",
+      "count": 373
+    },
+    {
+      "phrase": "рисунки wildberries",
+      "count": 372
+    },
+    {
+      "phrase": "seller wildberries ru вход в личный",
+      "count": 372
+    },
+    {
+      "phrase": "александра wildberries",
+      "count": 372
+    },
+    {
+      "phrase": "обои на wildberries",
+      "count": 372
+    },
+    {
+      "phrase": "wildberries официальный сайт телефон",
+      "count": 372
+    },
+    {
+      "phrase": "wildberries текст",
+      "count": 371
+    },
+    {
+      "phrase": "открыть wildberries товары",
+      "count": 371
+    },
+    {
+      "phrase": "доставка через wildberries",
+      "count": 371
+    },
+    {
+      "phrase": "постельное белье на wildberries",
+      "count": 371
+    },
+    {
+      "phrase": "wildberries подставки",
+      "count": 371
+    },
+    {
+      "phrase": "как открыть выдачи wildberries",
+      "count": 370
+    },
+    {
+      "phrase": "10 лет wildberries",
+      "count": 370
+    },
+    {
+      "phrase": "анализ продаж wildberries",
+      "count": 369
+    },
+    {
+      "phrase": "wildberries товары из за рубежа",
+      "count": 369
+    },
+    {
+      "phrase": "wildberries ru книги",
+      "count": 368
+    },
+    {
+      "phrase": "wildberries зачем",
+      "count": 368
+    },
+    {
+      "phrase": "оформить заявку на wildberries",
+      "count": 368
+    },
+    {
+      "phrase": "wildberries запчасти",
+      "count": 367
+    },
+    {
+      "phrase": "декларация wildberries",
+      "count": 367
+    },
+    {
+      "phrase": "купить кроссовки на wildberries",
+      "count": 367
+    },
+    {
+      "phrase": "купальник wildberries",
+      "count": 366
+    },
+    {
+      "phrase": "wildberries 39",
+      "count": 366
+    },
+    {
+      "phrase": "функции wildberries",
+      "count": 366
+    },
+    {
+      "phrase": "уведомления приложения wildberries",
+      "count": 366
+    },
+    {
+      "phrase": "pvz wildberries ru",
+      "count": 366
+    },
+    {
+      "phrase": "www wildberries ru кабинет войти",
+      "count": 365
+    },
+    {
+      "phrase": "wildberries хранение товара",
+      "count": 365
+    },
+    {
+      "phrase": "пути wildberries",
+      "count": 364
+    },
+    {
+      "phrase": "заказать доставку на wildberries",
+      "count": 364
+    },
+    {
+      "phrase": "wildberries заводская",
+      "count": 364
+    },
+    {
+      "phrase": "wildberries заводской",
+      "count": 364
+    },
+    {
+      "phrase": "как уведомления на wildberries",
+      "count": 364
+    },
+    {
+      "phrase": "wildberries apk",
+      "count": 364
+    },
+    {
+      "phrase": "накладная wildberries",
+      "count": 364
+    },
+    {
+      "phrase": "wildberries зимние сапоги",
+      "count": 364
+    },
+    {
+      "phrase": "wildberries ru доставка",
+      "count": 364
+    },
+    {
+      "phrase": "реклама wildberries 2026",
+      "count": 364
+    },
+    {
+      "phrase": "www wildberries ru личный кабинет войти",
+      "count": 364
+    },
+    {
+      "phrase": "шорты wildberries",
+      "count": 363
+    },
+    {
+      "phrase": "wildberries этикетки",
+      "count": 363
+    },
+    {
+      "phrase": "тапочки wildberries",
+      "count": 363
+    },
+    {
+      "phrase": "программа лояльности wildberries",
+      "count": 363
+    },
+    {
+      "phrase": "wildberries беларусь",
+      "count": 362
+    },
+    {
+      "phrase": "v wildberries ru",
+      "count": 362
+    },
+    {
+      "phrase": "wildberries личный кабинет вход по телефону",
+      "count": 362
+    },
+    {
+      "phrase": "каталог wildberries москва",
+      "count": 362
+    },
+    {
+      "phrase": "wildberries интернет самара",
+      "count": 361
+    },
+    {
+      "phrase": "wildberries телеграм",
+      "count": 361
+    },
+    {
+      "phrase": "wildberries чат с продавцом",
+      "count": 361
+    },
+    {
+      "phrase": "wildberries верхняя",
+      "count": 361
+    },
+    {
+      "phrase": "купить косметику в wildberries",
+      "count": 360
+    },
+    {
+      "phrase": "wildberries озон авито",
+      "count": 360
+    },
+    {
+      "phrase": "wildberries интернет магазин самара",
+      "count": 360
+    },
+    {
+      "phrase": "content wildberries ru",
+      "count": 360
+    },
+    {
+      "phrase": "https www wildberries ru джинсы",
+      "count": 360
+    },
+    {
+      "phrase": "предмет wildberries",
+      "count": 360
+    },
+    {
+      "phrase": "wildberries личный вход по номеру телефона",
+      "count": 360
+    },
+    {
+      "phrase": "wildberries личный кабинет вход по номеру телефона",
+      "count": 360
+    },
+    {
+      "phrase": "wildberries товар отменен",
+      "count": 360
+    },
+    {
+      "phrase": "seller wildberries ru вход в личный кабинет",
+      "count": 359
+    },
+    {
+      "phrase": "wildberries лежит",
+      "count": 359
+    },
+    {
+      "phrase": "опыт wildberries",
+      "count": 358
+    },
+    {
+      "phrase": "тысяча wildberries",
+      "count": 358
+    },
+    {
+      "phrase": "создание товара на wildberries",
+      "count": 358
+    },
+    {
+      "phrase": "карта выдачи wildberries",
+      "count": 358
+    },
+    {
+      "phrase": "wildberries стул",
+      "count": 358
+    },
+    {
+      "phrase": "wildberries ru полная",
+      "count": 357
+    },
+    {
+      "phrase": "wildberries лампочки",
+      "count": 357
+    },
+    {
+      "phrase": "мобильный браузер wildberries",
+      "count": 357
+    },
+    {
+      "phrase": "свитер на wildberries",
+      "count": 357
+    },
+    {
+      "phrase": "wildberries насадки",
+      "count": 357
+    },
+    {
+      "phrase": "wildberries официальный сайт каталог москва",
+      "count": 357
+    },
+    {
+      "phrase": "wildberries ресницы",
+      "count": 356
+    },
+    {
+      "phrase": "wildberries проекты",
+      "count": 356
+    },
+    {
+      "phrase": "магазин wildberries вход",
+      "count": 356
+    },
+    {
+      "phrase": "кошелек wildberries банк",
+      "count": 356
+    },
+    {
+      "phrase": "wildberries товары 18",
+      "count": 356
+    },
+    {
+      "phrase": "wildberries сменил",
+      "count": 356
+    },
+    {
+      "phrase": "www wildberries ru 20",
+      "count": 355
+    },
+    {
+      "phrase": "wildberries за границей",
+      "count": 355
+    },
+    {
+      "phrase": "https www wildberries ru личный",
+      "count": 355
+    },
+    {
+      "phrase": "wildberries ru футболки",
+      "count": 355
+    },
+    {
+      "phrase": "упаковка для wildberries",
+      "count": 354
+    },
+    {
+      "phrase": "карточка wildberries продам",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries на пк",
+      "count": 354
+    },
+    {
+      "phrase": "площадь wildberries",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries безопасность",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries оформление товара",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries обращение",
+      "count": 354
+    },
+    {
+      "phrase": "маме wildberries",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries ru 9",
+      "count": 354
+    },
+    {
+      "phrase": "wildberries видео товара",
+      "count": 353
+    },
+    {
+      "phrase": "wildberries маш",
+      "count": 353
+    },
+    {
+      "phrase": "товары из китая на wildberries",
+      "count": 353
+    },
+    {
+      "phrase": "wildberries интернет вход",
+      "count": 353
+    },
+    {
+      "phrase": "выручка wildberries",
+      "count": 353
+    },
+    {
+      "phrase": "сколько складов wildberries",
+      "count": 352
+    },
+    {
+      "phrase": "wildberries компьютерная",
+      "count": 352
+    },
+    {
+      "phrase": "wb id wildberries",
+      "count": 352
+    },
+    {
+      "phrase": "покажите wildberries заказать",
+      "count": 352
+    },
+    {
+      "phrase": "wildberries голубое",
+      "count": 351
+    },
+    {
+      "phrase": "wildberries 01",
+      "count": 351
+    },
+    {
+      "phrase": "https wildberries ru сайт",
+      "count": 351
+    },
+    {
+      "phrase": "белое платье wildberries",
+      "count": 351
+    },
+    {
+      "phrase": "wildberries n",
+      "count": 351
+    },
+    {
+      "phrase": "wildberries перевод с английского",
+      "count": 351
+    },
+    {
+      "phrase": "сайт wildberries ozon",
+      "count": 351
+    },
+    {
+      "phrase": "wildberries wildberries плита плита",
+      "count": 350
+    },
+    {
+      "phrase": "вакансии в пункте выдачи wildberries",
+      "count": 350
+    },
+    {
+      "phrase": "возврат заказа wildberries",
+      "count": 350
+    },
+    {
+      "phrase": "wildberries период",
+      "count": 350
+    },
+    {
+      "phrase": "wildberries светлый",
+      "count": 349
+    },
+    {
+      "phrase": "wildberries камень",
+      "count": 349
+    },
+    {
+      "phrase": "алексей куликов директор wildberries",
+      "count": 349
+    },
+    {
+      "phrase": "где пункт выдачи wildberries",
+      "count": 349
+    },
+    {
+      "phrase": "wildberries пошлина",
+      "count": 349
+    },
+    {
+      "phrase": "wildberries владивосток",
+      "count": 349
+    },
+    {
+      "phrase": "пункты wildberries на карте",
+      "count": 349
+    },
+    {
+      "phrase": "wildberries купить со скидкой",
+      "count": 349
+    },
+    {
+      "phrase": "wildberries ozon можно ли",
+      "count": 348
+    },
+    {
+      "phrase": "покупка wildberries ozon",
+      "count": 348
+    },
+    {
+      "phrase": "печать wildberries",
+      "count": 348
+    },
+    {
+      "phrase": "wildberries вк",
+      "count": 348
+    },
+    {
+      "phrase": "магазины продаж wildberries",
+      "count": 348
+    },
+    {
+      "phrase": "wildberries нормально",
+      "count": 348
+    },
+    {
+      "phrase": "зимняя обувь wildberries",
+      "count": 348
+    },
+    {
+      "phrase": "купить резину на wildberries",
+      "count": 347
+    },
+    {
+      "phrase": "wildberries возвраты где",
+      "count": 347
+    },
+    {
+      "phrase": "регистрация ип на wildberries",
+      "count": 347
+    },
+    {
+      "phrase": "wildberries marketplace",
+      "count": 347
+    },
+    {
+      "phrase": "wildberries подделка",
+      "count": 346
+    },
+    {
+      "phrase": "лет можно работать на wildberries",
+      "count": 346
+    },
+    {
+      "phrase": "wildberries веб версия",
+      "count": 346
+    },
+    {
+      "phrase": "wildberries бесплатно доставка",
+      "count": 346
+    },
+    {
+      "phrase": "турецкий wildberries",
+      "count": 346
+    },
+    {
+      "phrase": "сайт wildberries в мобильном браузере",
+      "count": 346
+    },
+    {
+      "phrase": "wildberries интернет магазин вход",
+      "count": 346
+    },
+    {
+      "phrase": "wildberries зеркала",
+      "count": 345
+    },
+    {
+      "phrase": "пострадавшие wildberries",
+      "count": 345
+    },
+    {
+      "phrase": "wildberries батарейки",
+      "count": 345
+    },
+    {
+      "phrase": "как отключить подписку в приложении wildberries",
+      "count": 344
+    },
+    {
+      "phrase": "оборудование для wildberries",
+      "count": 344
+    },
+    {
+      "phrase": "проверка продавца на wildberries",
+      "count": 343
+    },
+    {
+      "phrase": "wildberries сотрудники пунктов выдачи",
+      "count": 343
+    },
+    {
+      "phrase": "wildberries шоколад",
+      "count": 343
+    },
+    {
+      "phrase": "что можно купить на wildberries",
+      "count": 342
+    },
+    {
+      "phrase": "премиум wildberries ru",
+      "count": 342
+    },
+    {
+      "phrase": "серьги wildberries",
+      "count": 342
+    },
+    {
+      "phrase": "wildberries крым",
+      "count": 342
+    },
+    {
+      "phrase": "как оформить сертификат на wildberries",
+      "count": 342
+    },
+    {
+      "phrase": "wildberries код заказа",
+      "count": 342
+    },
+    {
+      "phrase": "как проверить условия на wildberries",
+      "count": 341
+    },
+    {
+      "phrase": "wildberries глобус",
+      "count": 341
+    },
+    {
+      "phrase": "белорусский wildberries",
+      "count": 341
+    },
+    {
+      "phrase": "подарочная карта wildberries",
+      "count": 340
+    },
+    {
+      "phrase": "wildberries ru интернет магазин личный",
+      "count": 340
+    },
+    {
+      "phrase": "https www wildberries ru 20",
+      "count": 340
+    },
+    {
+      "phrase": "паста wildberries",
+      "count": 340
+    },
+    {
+      "phrase": "перейти на сайт wildberries",
+      "count": 340
+    },
+    {
+      "phrase": "потеряла wildberries",
+      "count": 339
+    },
+    {
+      "phrase": "как проверить акции на wildberries",
+      "count": 339
+    },
+    {
+      "phrase": "отслеживание посылок wildberries",
+      "count": 339
+    },
+    {
+      "phrase": "wildberries пришел код на телефон",
+      "count": 339
+    },
+    {
+      "phrase": "https wb wildberries catalog ru",
+      "count": 339
+    },
+    {
+      "phrase": "wildberries тв",
+      "count": 339
+    },
+    {
+      "phrase": "wildberries южная",
+      "count": 338
+    },
+    {
+      "phrase": "wildberries apple",
+      "count": 338
+    },
+    {
+      "phrase": "wildberries интернет магазин москва каталог",
+      "count": 338
+    },
+    {
+      "phrase": "wildberries звезда",
+      "count": 338
+    },
+    {
+      "phrase": "wildberries не приходит код",
+      "count": 338
+    },
+    {
+      "phrase": "ozon интернет магазин wildberries",
+      "count": 338
+    },
+    {
+      "phrase": "black wildberries",
+      "count": 337
+    },
+    {
+      "phrase": "услуги фулфилмента для wildberries",
+      "count": 337
+    },
+    {
+      "phrase": "https www wildberries ru кабинет",
+      "count": 337
+    },
+    {
+      "phrase": "купить на wildberries платье",
+      "count": 336
+    },
+    {
+      "phrase": "как создать карточку товара на wildberries",
+      "count": 336
+    },
+    {
+      "phrase": "как с английского переводится wildberries",
+      "count": 336
+    },
+    {
+      "phrase": "wildberries интернет магазин каталог москва официальный",
+      "count": 336
+    },
+    {
+      "phrase": "wildberries интернет магазин официальный сайт москва каталог",
+      "count": 336
+    },
+    {
+      "phrase": "wb ru интернет магазин wildberries личный",
+      "count": 336
+    },
+    {
+      "phrase": "как вернуть деньги за товар на wildberries",
+      "count": 336
+    },
+    {
+      "phrase": "wb wildberries скидки",
+      "count": 335
+    },
+    {
+      "phrase": "wildberries google play",
+      "count": 335
+    },
+    {
+      "phrase": "wildberries интернет телефон",
+      "count": 335
+    },
+    {
+      "phrase": "wildberries магазин россия",
+      "count": 335
+    },
+    {
+      "phrase": "запуск wildberries",
+      "count": 334
+    },
+    {
+      "phrase": "магазин wildberries войти",
+      "count": 334
+    },
+    {
+      "phrase": "где чеки на wildberries",
+      "count": 334
+    },
+    {
+      "phrase": "wildberries х",
+      "count": 334
+    },
+    {
+      "phrase": "https www wildberries ru личный кабинет",
+      "count": 333
+    },
+    {
+      "phrase": "тюль на wildberries",
+      "count": 333
+    },
+    {
+      "phrase": "wildberries рыбалка",
+      "count": 332
+    },
+    {
+      "phrase": "е wildberries",
+      "count": 332
+    },
+    {
+      "phrase": "комментарий wildberries",
+      "count": 332
+    },
+    {
+      "phrase": "удали приложение wildberries",
+      "count": 331
+    },
+    {
+      "phrase": "wildberries вообще wildberries",
+      "count": 331
+    },
+    {
+      "phrase": "заказать на wildberries или на озон",
+      "count": 331
+    },
+    {
+      "phrase": "https www wildberries ru футболки",
+      "count": 331
+    },
+    {
+      "phrase": "wildberries пермь",
+      "count": 331
+    },
+    {
+      "phrase": "wildberries ленинградская",
+      "count": 330
+    },
+    {
+      "phrase": "стойка wildberries",
+      "count": 330
+    },
+    {
+      "phrase": "дизайн карточек wildberries",
+      "count": 330
+    },
+    {
+      "phrase": "как отменить подписку на wildberries",
+      "count": 330
+    },
+    {
+      "phrase": "как создать карточки для wildberries",
+      "count": 330
+    },
+    {
+      "phrase": "как пишется wildberries",
+      "count": 330
+    },
+    {
+      "phrase": "wildberries теле",
+      "count": 329
+    },
+    {
+      "phrase": "нижнее белье wildberries",
+      "count": 329
+    },
+    {
+      "phrase": "aliexpress ozon wildberries",
+      "count": 329
+    },
+    {
+      "phrase": "wildberries животные",
+      "count": 329
+    },
+    {
+      "phrase": "wildberries питание",
+      "count": 329
+    },
+    {
+      "phrase": "wildberries аналоги",
+      "count": 329
+    },
+    {
+      "phrase": "y2k wildberries",
+      "count": 328
+    },
+    {
+      "phrase": "как разместить на wildberries",
+      "count": 328
+    },
+    {
+      "phrase": "яндекс wildberries ru",
+      "count": 328
+    },
+    {
+      "phrase": "wildberries для взрослых",
+      "count": 328
+    }
+  ]
+}

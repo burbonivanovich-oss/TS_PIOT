@@ -1,0 +1,43 @@
+{
+  "seed": "ФН для УСН",
+  "slug": "фн-для-усн",
+  "category": "audience",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-08T01:56:45.955Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 5,
+  "phrases": [
+    {
+      "phrase": "фн для усн",
+      "count": 163
+    },
+    {
+      "phrase": "какой фн для усн",
+      "count": 51
+    },
+    {
+      "phrase": "фн для ип усн",
+      "count": 46
+    },
+    {
+      "phrase": "какой фн нужен при усн для ип",
+      "count": 18
+    },
+    {
+      "phrase": "купить фн для усн",
+      "count": 18
+    }
+  ]
+}

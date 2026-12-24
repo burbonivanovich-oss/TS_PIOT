@@ -1,0 +1,47 @@
+{
+  "seed": "изменения для ООО 2026",
+  "slug": "изменения-для-ооо-2026",
+  "category": "intent",
+  "cluster": "zakonodatelstvo",
+  "fetchedAt": "2026-11-30T14:46:00.761Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 6,
+  "phrases": [
+    {
+      "phrase": "изменения для ооо в 2026",
+      "count": 247
+    },
+    {
+      "phrase": "изменения для ооо в 2026 году",
+      "count": 126
+    },
+    {
+      "phrase": "усн для ооо изменения в 2026",
+      "count": 29
+    },
+    {
+      "phrase": "усн 2026 год изменения для ооо",
+      "count": 29
+    },
+    {
+      "phrase": "какие изменения для ооо в 2026",
+      "count": 23
+    },
+    {
+      "phrase": "налоговые изменения 2026 для ооо",
+      "count": 17
+    }
+  ]
+}

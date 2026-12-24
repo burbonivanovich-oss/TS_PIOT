@@ -1,0 +1,47 @@
+{
+  "seed": "ЕГАИС для общепита",
+  "slug": "егаис-для-общепита",
+  "category": "audience",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-10T04:18:43.621Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 6,
+  "phrases": [
+    {
+      "phrase": "егаис для общепита",
+      "count": 180
+    },
+    {
+      "phrase": "система егаис для общепита",
+      "count": 25
+    },
+    {
+      "phrase": "консультация по работе с егаис для общепита",
+      "count": 19
+    },
+    {
+      "phrase": "регистрация в егаис для общепита",
+      "count": 11
+    },
+    {
+      "phrase": "услуги по настройке егаис для общепита",
+      "count": 9
+    },
+    {
+      "phrase": "купить систему егаис для общепита",
+      "count": 8
+    }
+  ]
+}

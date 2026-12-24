@@ -1,0 +1,35 @@
+{
+  "seed": "касса для пекарни",
+  "slug": "касса-для-пекарни",
+  "category": "audience",
+  "cluster": "horeca",
+  "fetchedAt": "2026-12-10T04:19:07.234Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 3,
+  "phrases": [
+    {
+      "phrase": "касса для пекарни",
+      "count": 80
+    },
+    {
+      "phrase": "онлайн касса для пекарни",
+      "count": 17
+    },
+    {
+      "phrase": "купить онлайн кассу для пекарни",
+      "count": 9
+    }
+  ]
+}

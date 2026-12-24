@@ -1,0 +1,59 @@
+{
+  "seed": "установка УТМ",
+  "slug": "установка-утм",
+  "category": "intent",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-12T06:37:16.194Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "установка утм",
+      "count": 321
+    },
+    {
+      "phrase": "установка утм егаис",
+      "count": 82
+    },
+    {
+      "phrase": "буровая установка утм",
+      "count": 45
+    },
+    {
+      "phrase": "установка утм эвотор",
+      "count": 28
+    },
+    {
+      "phrase": "самоходная буровая установка утм",
+      "count": 26
+    },
+    {
+      "phrase": "установка утм инструкция",
+      "count": 22
+    },
+    {
+      "phrase": "установка утм егаис инструкция",
+      "count": 11
+    },
+    {
+      "phrase": "установка утм егаис инструкция рутокен",
+      "count": 9
+    },
+    {
+      "phrase": "не запускается установка утм",
+      "count": 7
+    }
+  ]
+}

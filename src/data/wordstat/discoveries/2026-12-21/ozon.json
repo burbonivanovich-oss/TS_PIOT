@@ -1,0 +1,8023 @@
+{
+  "seed": "Ozon",
+  "slug": "ozon",
+  "category": "entity",
+  "cluster": "marketplace",
+  "fetchedAt": "2026-12-21T11:25:22.121Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 2000,
+  "phrases": [
+    {
+      "phrase": "ozon",
+      "count": 2720805
+    },
+    {
+      "phrase": "ozon ru",
+      "count": 339019
+    },
+    {
+      "phrase": "https ozon",
+      "count": 157809
+    },
+    {
+      "phrase": "https ozon ru",
+      "count": 152779
+    },
+    {
+      "phrase": "ozon банку",
+      "count": 111750
+    },
+    {
+      "phrase": "ozon банк",
+      "count": 111675
+    },
+    {
+      "phrase": "промокоды ozon",
+      "count": 99244
+    },
+    {
+      "phrase": "ozon карта",
+      "count": 92321
+    },
+    {
+      "phrase": "ozon t",
+      "count": 90212
+    },
+    {
+      "phrase": "ozon ru t",
+      "count": 88556
+    },
+    {
+      "phrase": "https ozon t",
+      "count": 84344
+    },
+    {
+      "phrase": "https ozon ru t",
+      "count": 83853
+    },
+    {
+      "phrase": "магазин ozon",
+      "count": 80067
+    },
+    {
+      "phrase": "ozon seller",
+      "count": 73555
+    },
+    {
+      "phrase": "ozon интернет",
+      "count": 69126
+    },
+    {
+      "phrase": "ozon интернет магазин",
+      "count": 65473
+    },
+    {
+      "phrase": "ozon ул",
+      "count": 64273
+    },
+    {
+      "phrase": "ozon отзывы",
+      "count": 62959
+    },
+    {
+      "phrase": "ozon доставка",
+      "count": 62793
+    },
+    {
+      "phrase": "товары на ozon",
+      "count": 58603
+    },
+    {
+      "phrase": "www ozon",
+      "count": 58558
+    },
+    {
+      "phrase": "www ozon ru",
+      "count": 57725
+    },
+    {
+      "phrase": "купить на ozon",
+      "count": 56681
+    },
+    {
+      "phrase": "пункт ozon",
+      "count": 54253
+    },
+    {
+      "phrase": "магазина ozon ru",
+      "count": 53945
+    },
+    {
+      "phrase": "ozon ru интернет",
+      "count": 53211
+    },
+    {
+      "phrase": "ozon ru интернет магазин",
+      "count": 52826
+    },
+    {
+      "phrase": "https www ozon",
+      "count": 51266
+    },
+    {
+      "phrase": "https www ozon ru",
+      "count": 50913
+    },
+    {
+      "phrase": "1 ozon",
+      "count": 49503
+    },
+    {
+      "phrase": "ozon личный",
+      "count": 49256
+    },
+    {
+      "phrase": "wildberries ozon",
+      "count": 47328
+    },
+    {
+      "phrase": "ozon кабинет",
+      "count": 47258
+    },
+    {
+      "phrase": "ozon выдачи",
+      "count": 46665
+    },
+    {
+      "phrase": "ozon личный кабинет",
+      "count": 45451
+    },
+    {
+      "phrase": "ozon product",
+      "count": 45270
+    },
+    {
+      "phrase": "ozon ru product",
+      "count": 44745
+    },
+    {
+      "phrase": "пункт выдачи ozon",
+      "count": 44533
+    },
+    {
+      "phrase": "ozon работа",
+      "count": 42390
+    },
+    {
+      "phrase": "https ozon ru product",
+      "count": 41725
+    },
+    {
+      "phrase": "www ozon ru product",
+      "count": 39264
+    },
+    {
+      "phrase": "фото ozon",
+      "count": 39042
+    },
+    {
+      "phrase": "ozon job",
+      "count": 38164
+    },
+    {
+      "phrase": "https www ozon ru product",
+      "count": 37880
+    },
+    {
+      "phrase": "ozon склад",
+      "count": 34914
+    },
+    {
+      "phrase": "приложение ozon",
+      "count": 31749
+    },
+    {
+      "phrase": "ozon fresh",
+      "count": 31247
+    },
+    {
+      "phrase": "ozon 2",
+      "count": 30499
+    },
+    {
+      "phrase": "ozon посылка",
+      "count": 30410
+    },
+    {
+      "phrase": "цены на ozon",
+      "count": 29334
+    },
+    {
+      "phrase": "ozon ли",
+      "count": 29204
+    },
+    {
+      "phrase": "ozon select",
+      "count": 28843
+    },
+    {
+      "phrase": "скидки на ozon",
+      "count": 27959
+    },
+    {
+      "phrase": "ozon sh",
+      "count": 27252
+    },
+    {
+      "phrase": "ozon можно",
+      "count": 25682
+    },
+    {
+      "phrase": "карта ozon банка",
+      "count": 24954
+    },
+    {
+      "phrase": "карточки ozon",
+      "count": 24438
+    },
+    {
+      "phrase": "через ozon",
+      "count": 23778
+    },
+    {
+      "phrase": "ozon сайт",
+      "count": 23193
+    },
+    {
+      "phrase": "акции ozon",
+      "count": 22969
+    },
+    {
+      "phrase": "ozon 3",
+      "count": 20855
+    },
+    {
+      "phrase": "ozon вакансии",
+      "count": 19658
+    },
+    {
+      "phrase": "ozon каком",
+      "count": 19524
+    },
+    {
+      "phrase": "5 ozon",
+      "count": 19320
+    },
+    {
+      "phrase": "ozon пвз",
+      "count": 18806
+    },
+    {
+      "phrase": "ozon официальный",
+      "count": 18226
+    },
+    {
+      "phrase": "ozon ru 1",
+      "count": 18204
+    },
+    {
+      "phrase": "ozon travel",
+      "count": 18203
+    },
+    {
+      "phrase": "ozon traveling",
+      "count": 18203
+    },
+    {
+      "phrase": "ozon seller личный",
+      "count": 18106
+    },
+    {
+      "phrase": "ozon скачать",
+      "count": 17166
+    },
+    {
+      "phrase": "ozon seller кабинет",
+      "count": 17126
+    },
+    {
+      "phrase": "ozon seller личный кабинет",
+      "count": 16752
+    },
+    {
+      "phrase": "ozon деньги",
+      "count": 16135
+    },
+    {
+      "phrase": "ozon 4",
+      "count": 16096
+    },
+    {
+      "phrase": "ozon баллы",
+      "count": 15922
+    },
+    {
+      "phrase": "ozon premium",
+      "count": 15846
+    },
+    {
+      "phrase": "ozon счет",
+      "count": 15690
+    },
+    {
+      "phrase": "1 https ozon ru",
+      "count": 15538
+    },
+    {
+      "phrase": "сертификат ozon",
+      "count": 15472
+    },
+    {
+      "phrase": "ozon s",
+      "count": 15346
+    },
+    {
+      "phrase": "ozon сервис",
+      "count": 15115
+    },
+    {
+      "phrase": "возврат на ozon",
+      "count": 15026
+    },
+    {
+      "phrase": "где ozon",
+      "count": 14994
+    },
+    {
+      "phrase": "отслеживание ozon",
+      "count": 14836
+    },
+    {
+      "phrase": "ozon открыт",
+      "count": 14793
+    },
+    {
+      "phrase": "ozon bank",
+      "count": 14734
+    },
+    {
+      "phrase": "открыть ozon",
+      "count": 14722
+    },
+    {
+      "phrase": "ozon поддержка",
+      "count": 14657
+    },
+    {
+      "phrase": "найти ozon",
+      "count": 14627
+    },
+    {
+      "phrase": "телефон ozon",
+      "count": 14436
+    },
+    {
+      "phrase": "ozon селект",
+      "count": 14359
+    },
+    {
+      "phrase": "ozon покупки",
+      "count": 14264
+    },
+    {
+      "phrase": "ozon услуги",
+      "count": 14216
+    },
+    {
+      "phrase": "ozon маркетплейс",
+      "count": 13932
+    },
+    {
+      "phrase": "ozon официальный сайт",
+      "count": 13877
+    },
+    {
+      "phrase": "ozon 2026",
+      "count": 13595
+    },
+    {
+      "phrase": "ozon год",
+      "count": 13511
+    },
+    {
+      "phrase": "ozon помощь",
+      "count": 13425
+    },
+    {
+      "phrase": "ozon select промокод",
+      "count": 13119
+    },
+    {
+      "phrase": "ozon условия",
+      "count": 13064
+    },
+    {
+      "phrase": "проверила ozon",
+      "count": 13042
+    },
+    {
+      "phrase": "s ozon ru",
+      "count": 12886
+    },
+    {
+      "phrase": "ozon 6",
+      "count": 12779
+    },
+    {
+      "phrase": "ozon вход",
+      "count": 12537
+    },
+    {
+      "phrase": "ozon fintech",
+      "count": 12537
+    },
+    {
+      "phrase": "ozon аналитик",
+      "count": 12384
+    },
+    {
+      "phrase": "ozon 10",
+      "count": 12273
+    },
+    {
+      "phrase": "оформить ozon",
+      "count": 12221
+    },
+    {
+      "phrase": "ozon номер",
+      "count": 12167
+    },
+    {
+      "phrase": "оформление ozon",
+      "count": 12014
+    },
+    {
+      "phrase": "ozon ru fintech",
+      "count": 12003
+    },
+    {
+      "phrase": "ozon реклама",
+      "count": 11945
+    },
+    {
+      "phrase": "настройка ozon",
+      "count": 11917
+    },
+    {
+      "phrase": "яндекс ozon",
+      "count": 11883
+    },
+    {
+      "phrase": "ozon 8",
+      "count": 11864
+    },
+    {
+      "phrase": "ozon activate",
+      "count": 11848
+    },
+    {
+      "phrase": "ozon card",
+      "count": 11610
+    },
+    {
+      "phrase": "озон ozon",
+      "count": 11530
+    },
+    {
+      "phrase": "ozon рассрочка",
+      "count": 11513
+    },
+    {
+      "phrase": "ozon проверка",
+      "count": 11407
+    },
+    {
+      "phrase": "pro ozon",
+      "count": 11282
+    },
+    {
+      "phrase": "ozon кредитная",
+      "count": 11038
+    },
+    {
+      "phrase": "ozon для продавцов",
+      "count": 11036
+    },
+    {
+      "phrase": "https s ozon ru",
+      "count": 10769
+    },
+    {
+      "phrase": "ozon ru activate",
+      "count": 10743
+    },
+    {
+      "phrase": "комиссия ozon",
+      "count": 10701
+    },
+    {
+      "phrase": "ozon сколько",
+      "count": 10626
+    },
+    {
+      "phrase": "wb ozon",
+      "count": 10605
+    },
+    {
+      "phrase": "2 ozon ru",
+      "count": 10543
+    },
+    {
+      "phrase": "ozon курьер",
+      "count": 10357
+    },
+    {
+      "phrase": "ozon fintech activate",
+      "count": 10212
+    },
+    {
+      "phrase": "ozon кредитная карта",
+      "count": 10146
+    },
+    {
+      "phrase": "ozon морковки",
+      "count": 10074
+    },
+    {
+      "phrase": "ozon отправка",
+      "count": 10065
+    },
+    {
+      "phrase": "ozon 12",
+      "count": 10051
+    },
+    {
+      "phrase": "ozon рубли",
+      "count": 9992
+    },
+    {
+      "phrase": "pvz ozon",
+      "count": 9943
+    },
+    {
+      "phrase": "ozon 7",
+      "count": 9858
+    },
+    {
+      "phrase": "ozon ru fintech activate",
+      "count": 9854
+    },
+    {
+      "phrase": "ozon бизнес",
+      "count": 9806
+    },
+    {
+      "phrase": "ozon данных",
+      "count": 9784
+    },
+    {
+      "phrase": "ozon москва",
+      "count": 9775
+    },
+    {
+      "phrase": "ozon подарочный",
+      "count": 9710
+    },
+    {
+      "phrase": "ozon новый",
+      "count": 9678
+    },
+    {
+      "phrase": "ozon морковск",
+      "count": 9527
+    },
+    {
+      "phrase": "ozon счет банк",
+      "count": 9375
+    },
+    {
+      "phrase": "ozon 16",
+      "count": 9360
+    },
+    {
+      "phrase": "ozon черная",
+      "count": 9354
+    },
+    {
+      "phrase": "ozon profit",
+      "count": 9346
+    },
+    {
+      "phrase": "ozon банкомат",
+      "count": 9335
+    },
+    {
+      "phrase": "card ozon ru",
+      "count": 9287
+    },
+    {
+      "phrase": "дешевый ozon",
+      "count": 9269
+    },
+    {
+      "phrase": "возврат товара на ozon",
+      "count": 9264
+    },
+    {
+      "phrase": "ozon сравнение",
+      "count": 9078
+    },
+    {
+      "phrase": "www ozon ru 1",
+      "count": 9075
+    },
+    {
+      "phrase": "почему ozon",
+      "count": 8976
+    },
+    {
+      "phrase": "ozon отправить",
+      "count": 8925
+    },
+    {
+      "phrase": "ozon global",
+      "count": 8702
+    },
+    {
+      "phrase": "ozon адреса",
+      "count": 8667
+    },
+    {
+      "phrase": "ozon activate card",
+      "count": 8584
+    },
+    {
+      "phrase": "продажа на ozon",
+      "count": 8527
+    },
+    {
+      "phrase": "ozon id",
+      "count": 8483
+    },
+    {
+      "phrase": "ozon fintech activate card",
+      "count": 8370
+    },
+    {
+      "phrase": "ozon me",
+      "count": 8298
+    },
+    {
+      "phrase": "ozon ru activate card",
+      "count": 8177
+    },
+    {
+      "phrase": "ozon улица",
+      "count": 8159
+    },
+    {
+      "phrase": "s www ozon ru",
+      "count": 8137
+    },
+    {
+      "phrase": "ozon работа на складе",
+      "count": 8023
+    },
+    {
+      "phrase": "ozon ru fintech activate card",
+      "count": 8015
+    },
+    {
+      "phrase": "staff ozon",
+      "count": 7979
+    },
+    {
+      "phrase": "ozon бонусы",
+      "count": 7968
+    },
+    {
+      "phrase": "ozon маркет",
+      "count": 7897
+    },
+    {
+      "phrase": "https www ozon ru s",
+      "count": 7892
+    },
+    {
+      "phrase": "ozon входящее",
+      "count": 7840
+    },
+    {
+      "phrase": "ozon войти",
+      "count": 7833
+    },
+    {
+      "phrase": "ozon turbo",
+      "count": 7792
+    },
+    {
+      "phrase": "промокод на заказ ozon",
+      "count": 7682
+    },
+    {
+      "phrase": "https www ozon ru products 1",
+      "count": 7654
+    },
+    {
+      "phrase": "ozon finance",
+      "count": 7610
+    },
+    {
+      "phrase": "ozon первый заказ",
+      "count": 7558
+    },
+    {
+      "phrase": "seller ozon ru",
+      "count": 7526
+    },
+    {
+      "phrase": "ozon одежда",
+      "count": 7497
+    },
+    {
+      "phrase": "открытие ozon",
+      "count": 7483
+    },
+    {
+      "phrase": "ozon 2 1",
+      "count": 7482
+    },
+    {
+      "phrase": "официальные магазины ozon",
+      "count": 7478
+    },
+    {
+      "phrase": "ozon россия",
+      "count": 7438
+    },
+    {
+      "phrase": "ozon статус",
+      "count": 7369
+    },
+    {
+      "phrase": "ozon консультация",
+      "count": 7237
+    },
+    {
+      "phrase": "отслеживание посылки ozon",
+      "count": 7173
+    },
+    {
+      "phrase": "ozon лучшее",
+      "count": 7152
+    },
+    {
+      "phrase": "оплата на ozon",
+      "count": 7056
+    },
+    {
+      "phrase": "ссылка на ozon",
+      "count": 7027
+    },
+    {
+      "phrase": "ozon ru личный",
+      "count": 7024
+    },
+    {
+      "phrase": "ozon 20",
+      "count": 7012
+    },
+    {
+      "phrase": "карточки товаров на ozon",
+      "count": 7003
+    },
+    {
+      "phrase": "ozon бесплатно",
+      "count": 6980
+    },
+    {
+      "phrase": "ozon яндекс маркет",
+      "count": 6943
+    },
+    {
+      "phrase": "ozon каталог",
+      "count": 6871
+    },
+    {
+      "phrase": "ozon 9",
+      "count": 6859
+    },
+    {
+      "phrase": "кэшбэк ozon",
+      "count": 6829
+    },
+    {
+      "phrase": "ozon 15",
+      "count": 6813
+    },
+    {
+      "phrase": "ozon контакты",
+      "count": 6803
+    },
+    {
+      "phrase": "ozon api",
+      "count": 6769
+    },
+    {
+      "phrase": "50 ozon",
+      "count": 6739
+    },
+    {
+      "phrase": "ozon выбирайте",
+      "count": 6734
+    },
+    {
+      "phrase": "ozon личный кабинет вход",
+      "count": 6733
+    },
+    {
+      "phrase": "ozon г",
+      "count": 6729
+    },
+    {
+      "phrase": "turbo pvz ozon",
+      "count": 6727
+    },
+    {
+      "phrase": "виртуальная ozon",
+      "count": 6629
+    },
+    {
+      "phrase": "ozon ru сайт",
+      "count": 6610
+    },
+    {
+      "phrase": "ozon промокод на скидку",
+      "count": 6604
+    },
+    {
+      "phrase": "ozon ru 5",
+      "count": 6566
+    },
+    {
+      "phrase": "ozon мужская",
+      "count": 6544
+    },
+    {
+      "phrase": "pvz ozon ru",
+      "count": 6527
+    },
+    {
+      "phrase": "низкие цены на ozon",
+      "count": 6430
+    },
+    {
+      "phrase": "ozon как получить",
+      "count": 6418
+    },
+    {
+      "phrase": "программа ozon",
+      "count": 6414
+    },
+    {
+      "phrase": "ozon видео",
+      "count": 6396
+    },
+    {
+      "phrase": "правила ozon",
+      "count": 6388
+    },
+    {
+      "phrase": "размеры ozon",
+      "count": 6368
+    },
+    {
+      "phrase": "ozon селлер",
+      "count": 6350
+    },
+    {
+      "phrase": "скачать приложение ozon",
+      "count": 6338
+    },
+    {
+      "phrase": "виртуальная карта ozon",
+      "count": 6298
+    },
+    {
+      "phrase": "ozon перевод",
+      "count": 6281
+    },
+    {
+      "phrase": "ozon ru кабинет",
+      "count": 6225
+    },
+    {
+      "phrase": "fbs ozon",
+      "count": 6188
+    },
+    {
+      "phrase": "ozon ru me",
+      "count": 6178
+    },
+    {
+      "phrase": "ozon ru личный кабинет",
+      "count": 6160
+    },
+    {
+      "phrase": "ozon вернули",
+      "count": 6147
+    },
+    {
+      "phrase": "ozon am",
+      "count": 6089
+    },
+    {
+      "phrase": "ozon интернет официальный",
+      "count": 6080
+    },
+    {
+      "phrase": "ozon интернет магазин официальный",
+      "count": 6031
+    },
+    {
+      "phrase": "c ozon",
+      "count": 6015
+    },
+    {
+      "phrase": "ozon женская",
+      "count": 5990
+    },
+    {
+      "phrase": "подарочные сертификаты ozon",
+      "count": 5963
+    },
+    {
+      "phrase": "ozon промокод первый",
+      "count": 5909
+    },
+    {
+      "phrase": "ozon search",
+      "count": 5904
+    },
+    {
+      "phrase": "ozon отправка посылок",
+      "count": 5864
+    },
+    {
+      "phrase": "ozon горячая",
+      "count": 5852
+    },
+    {
+      "phrase": "заказать на ozon",
+      "count": 5845
+    },
+    {
+      "phrase": "ozon большой",
+      "count": 5835
+    },
+    {
+      "phrase": "ozon 30",
+      "count": 5810
+    },
+    {
+      "phrase": "ozon обучение",
+      "count": 5808
+    },
+    {
+      "phrase": "посылка через ozon",
+      "count": 5793
+    },
+    {
+      "phrase": "как использовать ozon",
+      "count": 5672
+    },
+    {
+      "phrase": "калькулятор ozon",
+      "count": 5654
+    },
+    {
+      "phrase": "купить на ozon по низкой цене",
+      "count": 5653
+    },
+    {
+      "phrase": "сайт магазина ozon",
+      "count": 5629
+    },
+    {
+      "phrase": "ozon ru search",
+      "count": 5609
+    },
+    {
+      "phrase": "ozon 0",
+      "count": 5604
+    },
+    {
+      "phrase": "клиенты ozon",
+      "count": 5589
+    },
+    {
+      "phrase": "ozon 18",
+      "count": 5572
+    },
+    {
+      "phrase": "можно ли на ozon",
+      "count": 5545
+    },
+    {
+      "phrase": "turbo ozon ru",
+      "count": 5537
+    },
+    {
+      "phrase": "ozon 11",
+      "count": 5536
+    },
+    {
+      "phrase": "ozon новогодние",
+      "count": 5535
+    },
+    {
+      "phrase": "1 https ozon ru t",
+      "count": 5508
+    },
+    {
+      "phrase": "горячая линия ozon",
+      "count": 5496
+    },
+    {
+      "phrase": "интернет сайт ozon",
+      "count": 5491
+    },
+    {
+      "phrase": "ozon промокоды на первый заказ",
+      "count": 5489
+    },
+    {
+      "phrase": "расчет ozon",
+      "count": 5484
+    },
+    {
+      "phrase": "ozon вход в личный",
+      "count": 5422
+    },
+    {
+      "phrase": "ozon пришли",
+      "count": 5399
+    },
+    {
+      "phrase": "ozon сайт интернет магазин",
+      "count": 5380
+    },
+    {
+      "phrase": "am ozon ru",
+      "count": 5377
+    },
+    {
+      "phrase": "ozon магазин официальный сайт",
+      "count": 5357
+    },
+    {
+      "phrase": "ozon официальный сайт интернет",
+      "count": 5329
+    },
+    {
+      "phrase": "банкоматы ozon банка",
+      "count": 5323
+    },
+    {
+      "phrase": "ozon официальный сайт интернет магазин",
+      "count": 5284
+    },
+    {
+      "phrase": "ozon 14",
+      "count": 5283
+    },
+    {
+      "phrase": "ozon ru товары",
+      "count": 5275
+    },
+    {
+      "phrase": "ozon карта оплата",
+      "count": 5273
+    },
+    {
+      "phrase": "села ozon",
+      "count": 5245
+    },
+    {
+      "phrase": "ozon время",
+      "count": 5224
+    },
+    {
+      "phrase": "www ozon ru search",
+      "count": 5188
+    },
+    {
+      "phrase": "turbo pvz ozon ru",
+      "count": 5144
+    },
+    {
+      "phrase": "ozon 100",
+      "count": 5140
+    },
+    {
+      "phrase": "ozon отследить",
+      "count": 5127
+    },
+    {
+      "phrase": "подарки на ozon",
+      "count": 5106
+    },
+    {
+      "phrase": "https ozon am ozon ru",
+      "count": 5105
+    },
+    {
+      "phrase": "ozon дома",
+      "count": 5024
+    },
+    {
+      "phrase": "https www ozon ru search",
+      "count": 4993
+    },
+    {
+      "phrase": "набор на ozon",
+      "count": 4968
+    },
+    {
+      "phrase": "www ozon am",
+      "count": 4942
+    },
+    {
+      "phrase": "пополнение ozon",
+      "count": 4911
+    },
+    {
+      "phrase": "дайте ozon",
+      "count": 4908
+    },
+    {
+      "phrase": "система ozon",
+      "count": 4864
+    },
+    {
+      "phrase": "www ozon ru 2",
+      "count": 4846
+    },
+    {
+      "phrase": "ozon ru официальный",
+      "count": 4840
+    },
+    {
+      "phrase": "ozon выдача заказов",
+      "count": 4773
+    },
+    {
+      "phrase": "ozon города",
+      "count": 4745
+    },
+    {
+      "phrase": "ozon аккаунт",
+      "count": 4715
+    },
+    {
+      "phrase": "детский ozon",
+      "count": 4712
+    },
+    {
+      "phrase": "sku ozon",
+      "count": 4704
+    },
+    {
+      "phrase": "сравнение цен на ozon",
+      "count": 4677
+    },
+    {
+      "phrase": "ozon 1 1 3",
+      "count": 4676
+    },
+    {
+      "phrase": "ozon компания",
+      "count": 4670
+    },
+    {
+      "phrase": "https www ozon ru 2",
+      "count": 4668
+    },
+    {
+      "phrase": "finance ozon ru",
+      "count": 4667
+    },
+    {
+      "phrase": "staff ozon ru",
+      "count": 4650
+    },
+    {
+      "phrase": "ozon для ип",
+      "count": 4635
+    },
+    {
+      "phrase": "ozon билеты",
+      "count": 4623
+    },
+    {
+      "phrase": "ozon отчет",
+      "count": 4587
+    },
+    {
+      "phrase": "https www ozon ru product me",
+      "count": 4581
+    },
+    {
+      "phrase": "оформить ozon карту",
+      "count": 4577
+    },
+    {
+      "phrase": "сотрудник ozon",
+      "count": 4558
+    },
+    {
+      "phrase": "ozon ru черная",
+      "count": 4546
+    },
+    {
+      "phrase": "ozon v",
+      "count": 4519
+    },
+    {
+      "phrase": "ozon селект промокод",
+      "count": 4518
+    },
+    {
+      "phrase": "ozon онлайн",
+      "count": 4495
+    },
+    {
+      "phrase": "ru ozon select",
+      "count": 4490
+    },
+    {
+      "phrase": "ozon shares",
+      "count": 4440
+    },
+    {
+      "phrase": "аналитика для ozon",
+      "count": 4393
+    },
+    {
+      "phrase": "ответы ozon",
+      "count": 4348
+    },
+    {
+      "phrase": "яндекс ozon wildberries",
+      "count": 4346
+    },
+    {
+      "phrase": "https www ozon ru products 2",
+      "count": 4339
+    },
+    {
+      "phrase": "продвижение на ozon",
+      "count": 4324
+    },
+    {
+      "phrase": "ozon банк контакты",
+      "count": 4319
+    },
+    {
+      "phrase": "ozon ultra",
+      "count": 4311
+    },
+    {
+      "phrase": "регистрация на ozon",
+      "count": 4297
+    },
+    {
+      "phrase": "статус заказа ozon",
+      "count": 4295
+    },
+    {
+      "phrase": "ozon 13",
+      "count": 4295
+    },
+    {
+      "phrase": "8 ozon ru",
+      "count": 4292
+    },
+    {
+      "phrase": "ozon логистика",
+      "count": 4277
+    },
+    {
+      "phrase": "ozon электронная",
+      "count": 4275
+    },
+    {
+      "phrase": "https ozon select ru",
+      "count": 4268
+    },
+    {
+      "phrase": "ozon баланс",
+      "count": 4261
+    },
+    {
+      "phrase": "ozon юристы",
+      "count": 4260
+    },
+    {
+      "phrase": "ozon ru официальный сайт",
+      "count": 4252
+    },
+    {
+      "phrase": "номер телефона ozon",
+      "count": 4246
+    },
+    {
+      "phrase": "ozon 40",
+      "count": 4246
+    },
+    {
+      "phrase": "ozon доставка посылок",
+      "count": 4229
+    },
+    {
+      "phrase": "ozon хранение",
+      "count": 4225
+    },
+    {
+      "phrase": "аналитика ozon сервис",
+      "count": 4213
+    },
+    {
+      "phrase": "ozon ленина",
+      "count": 4213
+    },
+    {
+      "phrase": "ozon дебетовая карта",
+      "count": 4212
+    },
+    {
+      "phrase": "кредитная ozon банк",
+      "count": 4197
+    },
+    {
+      "phrase": "ozon под",
+      "count": 4194
+    },
+    {
+      "phrase": "ozon м",
+      "count": 4172
+    },
+    {
+      "phrase": "курьерская доставка ozon",
+      "count": 4170
+    },
+    {
+      "phrase": "ozon камеры",
+      "count": 4154
+    },
+    {
+      "phrase": "ozon 17",
+      "count": 4132
+    },
+    {
+      "phrase": "ozon каталог товаров",
+      "count": 4130
+    },
+    {
+      "phrase": "ozon лимит",
+      "count": 4098
+    },
+    {
+      "phrase": "ozon 25",
+      "count": 4095
+    },
+    {
+      "phrase": "ozon отправить посылку",
+      "count": 4072
+    },
+    {
+      "phrase": "ozon ru t 2",
+      "count": 4070
+    },
+    {
+      "phrase": "https www ozon select",
+      "count": 4064
+    },
+    {
+      "phrase": "https www ozon ru select",
+      "count": 4056
+    },
+    {
+      "phrase": "промокоды ozon морковки",
+      "count": 4031
+    },
+    {
+      "phrase": "маркетплейсы ozon wildberries",
+      "count": 4030
+    },
+    {
+      "phrase": "ozon наличные",
+      "count": 4003
+    },
+    {
+      "phrase": "ozon отслеживание заказа",
+      "count": 3990
+    },
+    {
+      "phrase": "ozon oos search false",
+      "count": 3970
+    },
+    {
+      "phrase": "ozon режим",
+      "count": 3962
+    },
+    {
+      "phrase": "ozon создание",
+      "count": 3961
+    },
+    {
+      "phrase": "пункт выдачи заказов ozon",
+      "count": 3932
+    },
+    {
+      "phrase": "ozon 10 ru",
+      "count": 3926
+    },
+    {
+      "phrase": "ozon д",
+      "count": 3915
+    },
+    {
+      "phrase": "ozon 24",
+      "count": 3877
+    },
+    {
+      "phrase": "utm ozon",
+      "count": 3862
+    },
+    {
+      "phrase": "ozon петербург",
+      "count": 3855
+    },
+    {
+      "phrase": "упаковка для ozon",
+      "count": 3849
+    },
+    {
+      "phrase": "другое на ozon",
+      "count": 3831
+    },
+    {
+      "phrase": "ozon звезды",
+      "count": 3828
+    },
+    {
+      "phrase": "ооо ozon",
+      "count": 3826
+    },
+    {
+      "phrase": "ozon wildberries яндекс маркет",
+      "count": 3819
+    },
+    {
+      "phrase": "1с ozon",
+      "count": 3819
+    },
+    {
+      "phrase": "ozon цвет",
+      "count": 3799
+    },
+    {
+      "phrase": "кредитная карта ozon банка",
+      "count": 3798
+    },
+    {
+      "phrase": "ozon отключили",
+      "count": 3790
+    },
+    {
+      "phrase": "ozon санкт петербург",
+      "count": 3787
+    },
+    {
+      "phrase": "ozon fresh промокод",
+      "count": 3763
+    },
+    {
+      "phrase": "ozon чаты",
+      "count": 3726
+    },
+    {
+      "phrase": "ozon сегодня",
+      "count": 3720
+    },
+    {
+      "phrase": "m ozon",
+      "count": 3715
+    },
+    {
+      "phrase": "ozon центр",
+      "count": 3681
+    },
+    {
+      "phrase": "лицо ozon",
+      "count": 3650
+    },
+    {
+      "phrase": "подписка ozon premium",
+      "count": 3633
+    },
+    {
+      "phrase": "ozon android",
+      "count": 3630
+    },
+    {
+      "phrase": "ozon личный кабинет войти",
+      "count": 3627
+    },
+    {
+      "phrase": "ozon job вакансии",
+      "count": 3594
+    },
+    {
+      "phrase": "ozon машина",
+      "count": 3593
+    },
+    {
+      "phrase": "ozon модели",
+      "count": 3591
+    },
+    {
+      "phrase": "ozon авиабилеты",
+      "count": 3573
+    },
+    {
+      "phrase": "ozon игровые",
+      "count": 3572
+    },
+    {
+      "phrase": "ozon автомобили",
+      "count": 3563
+    },
+    {
+      "phrase": "ozon 2 3",
+      "count": 3553
+    },
+    {
+      "phrase": "работа пункт ozon",
+      "count": 3531
+    },
+    {
+      "phrase": "ozon открытие пункта",
+      "count": 3526
+    },
+    {
+      "phrase": "купить товары на ozon",
+      "count": 3519
+    },
+    {
+      "phrase": "ozon водитель",
+      "count": 3485
+    },
+    {
+      "phrase": "ozon вау",
+      "count": 3478
+    },
+    {
+      "phrase": "yandex ozon",
+      "count": 3444
+    },
+    {
+      "phrase": "ozon com",
+      "count": 3444
+    },
+    {
+      "phrase": "штрихкод ozon",
+      "count": 3440
+    },
+    {
+      "phrase": "открыт пункт ozon",
+      "count": 3437
+    },
+    {
+      "phrase": "открыть пункт ozon",
+      "count": 3429
+    },
+    {
+      "phrase": "ozon кредит",
+      "count": 3413
+    },
+    {
+      "phrase": "ozon управление",
+      "count": 3410
+    },
+    {
+      "phrase": "ozon банк приложение",
+      "count": 3407
+    },
+    {
+      "phrase": "ozon детям",
+      "count": 3402
+    },
+    {
+      "phrase": "ozon продукты",
+      "count": 3401
+    },
+    {
+      "phrase": "магазин ozon товары",
+      "count": 3392
+    },
+    {
+      "phrase": "розыгрыши ozon",
+      "count": 3384
+    },
+    {
+      "phrase": "ozon ежедневно",
+      "count": 3380
+    },
+    {
+      "phrase": "ozon нижний",
+      "count": 3375
+    },
+    {
+      "phrase": "открытие пунктов выдачи ozon",
+      "count": 3368
+    },
+    {
+      "phrase": "ozon отели",
+      "count": 3353
+    },
+    {
+      "phrase": "сервис аналитики для ozon",
+      "count": 3349
+    },
+    {
+      "phrase": "ozon почта",
+      "count": 3345
+    },
+    {
+      "phrase": "ozon x",
+      "count": 3320
+    },
+    {
+      "phrase": "подключить ozon",
+      "count": 3310
+    },
+    {
+      "phrase": "ozon track",
+      "count": 3310
+    },
+    {
+      "phrase": "ozon tracking",
+      "count": 3310
+    },
+    {
+      "phrase": "цены ozon ru",
+      "count": 3309
+    },
+    {
+      "phrase": "промокоды ozon морковск",
+      "count": 3306
+    },
+    {
+      "phrase": "na ozon",
+      "count": 3302
+    },
+    {
+      "phrase": "оформление ozon карты",
+      "count": 3293
+    },
+    {
+      "phrase": "цены на ozon и wildberries",
+      "count": 3292
+    },
+    {
+      "phrase": "ozon игры",
+      "count": 3289
+    },
+    {
+      "phrase": "ozon ru интернет магазин официальный",
+      "count": 3284
+    },
+    {
+      "phrase": "отправка через ozon",
+      "count": 3268
+    },
+    {
+      "phrase": "работы выдачи ozon",
+      "count": 3260
+    },
+    {
+      "phrase": "ozon ru вход",
+      "count": 3255
+    },
+    {
+      "phrase": "ozon media",
+      "count": 3252
+    },
+    {
+      "phrase": "сайт магазина ozon ru",
+      "count": 3248
+    },
+    {
+      "phrase": "ozon ru интернет сайт",
+      "count": 3223
+    },
+    {
+      "phrase": "ozon вау баллы",
+      "count": 3220
+    },
+    {
+      "phrase": "xiaomi ozon",
+      "count": 3218
+    },
+    {
+      "phrase": "ozon доставка заказа",
+      "count": 3218
+    },
+    {
+      "phrase": "ozon китай",
+      "count": 3216
+    },
+    {
+      "phrase": "ozon график",
+      "count": 3214
+    },
+    {
+      "phrase": "ozon пункт выдачи работа",
+      "count": 3211
+    },
+    {
+      "phrase": "samsung ozon",
+      "count": 3203
+    },
+    {
+      "phrase": "пополнить ozon",
+      "count": 3194
+    },
+    {
+      "phrase": "ozon ru интернет магазин сайт",
+      "count": 3193
+    },
+    {
+      "phrase": "артикул на ozon",
+      "count": 3189
+    },
+    {
+      "phrase": "ozon при получении",
+      "count": 3162
+    },
+    {
+      "phrase": "ozon без комиссии",
+      "count": 3159
+    },
+    {
+      "phrase": "ozon заявка",
+      "count": 3159
+    },
+    {
+      "phrase": "сроки доставки ozon",
+      "count": 3159
+    },
+    {
+      "phrase": "7 ozon ru",
+      "count": 3153
+    },
+    {
+      "phrase": "c ozon ru",
+      "count": 3153
+    },
+    {
+      "phrase": "ozon tech",
+      "count": 3151
+    },
+    {
+      "phrase": "ozon pro ru",
+      "count": 3148
+    },
+    {
+      "phrase": "курс ozon",
+      "count": 3142
+    },
+    {
+      "phrase": "ozon ru официальный сайт интернет",
+      "count": 3141
+    },
+    {
+      "phrase": "ozon смена",
+      "count": 3135
+    },
+    {
+      "phrase": "ozon ru интернет магазин официальный сайт",
+      "count": 3134
+    },
+    {
+      "phrase": "ozon самозанятый",
+      "count": 3130
+    },
+    {
+      "phrase": "ozon 1000",
+      "count": 3128
+    },
+    {
+      "phrase": "ozon вклад",
+      "count": 3118
+    },
+    {
+      "phrase": "ozon накопительный",
+      "count": 3107
+    },
+    {
+      "phrase": "ozon покупатель",
+      "count": 3101
+    },
+    {
+      "phrase": "ozon промокоды 2026",
+      "count": 3097
+    },
+    {
+      "phrase": "посмотри на ozon",
+      "count": 3077
+    },
+    {
+      "phrase": "ozon л",
+      "count": 3062
+    },
+    {
+      "phrase": "открыть пункт выдачи ozon",
+      "count": 3060
+    },
+    {
+      "phrase": "ozon чек",
+      "count": 3051
+    },
+    {
+      "phrase": "https seller ozon",
+      "count": 3050
+    },
+    {
+      "phrase": "ozon smm",
+      "count": 3046
+    },
+    {
+      "phrase": "yandex ru ozon ru",
+      "count": 3028
+    },
+    {
+      "phrase": "ozon запросы",
+      "count": 3018
+    },
+    {
+      "phrase": "жалоба на ozon",
+      "count": 3016
+    },
+    {
+      "phrase": "smm ozon ru",
+      "count": 3006
+    },
+    {
+      "phrase": "ozon алиса",
+      "count": 3006
+    },
+    {
+      "phrase": "забери ozon",
+      "count": 3005
+    },
+    {
+      "phrase": "ozon полка",
+      "count": 3003
+    },
+    {
+      "phrase": "деньги на ozon карту",
+      "count": 3003
+    },
+    {
+      "phrase": "пылесос ozon",
+      "count": 3002
+    },
+    {
+      "phrase": "ozon p",
+      "count": 3001
+    },
+    {
+      "phrase": "договор ozon",
+      "count": 2997
+    },
+    {
+      "phrase": "ozon мир",
+      "count": 2993
+    },
+    {
+      "phrase": "ozon накопительный счет",
+      "count": 2993
+    },
+    {
+      "phrase": "ozon п",
+      "count": 2986
+    },
+    {
+      "phrase": "цены на товары на ozon",
+      "count": 2981
+    },
+    {
+      "phrase": "перейти на ozon",
+      "count": 2976
+    },
+    {
+      "phrase": "ozon карта без карты",
+      "count": 2973
+    },
+    {
+      "phrase": "куртка ozon",
+      "count": 2973
+    },
+    {
+      "phrase": "ozon товары за 1",
+      "count": 2971
+    },
+    {
+      "phrase": "ozon rr",
+      "count": 2968
+    },
+    {
+      "phrase": "ozon наушник",
+      "count": 2962
+    },
+    {
+      "phrase": "https seller ozon ru",
+      "count": 2960
+    },
+    {
+      "phrase": "ozon сумм",
+      "count": 2952
+    },
+    {
+      "phrase": "т ozon",
+      "count": 2952
+    },
+    {
+      "phrase": "проценты ozon",
+      "count": 2949
+    },
+    {
+      "phrase": "https ozon pro ru",
+      "count": 2919
+    },
+    {
+      "phrase": "удалить ozon",
+      "count": 2909
+    },
+    {
+      "phrase": "сбербанк ozon",
+      "count": 2906
+    },
+    {
+      "phrase": "ozon 21",
+      "count": 2897
+    },
+    {
+      "phrase": "ozon спб",
+      "count": 2890
+    },
+    {
+      "phrase": "интеграция с ozon",
+      "count": 2873
+    },
+    {
+      "phrase": "ozon ru найти",
+      "count": 2873
+    },
+    {
+      "phrase": "ozon 500",
+      "count": 2869
+    },
+    {
+      "phrase": "карта банкоматов ozon",
+      "count": 2864
+    },
+    {
+      "phrase": "qr ozon",
+      "count": 2860
+    },
+    {
+      "phrase": "ozon служба",
+      "count": 2858
+    },
+    {
+      "phrase": "ozon отменил",
+      "count": 2856
+    },
+    {
+      "phrase": "ozon выдача товара",
+      "count": 2855
+    },
+    {
+      "phrase": "ozon история",
+      "count": 2852
+    },
+    {
+      "phrase": "ozon ru 0",
+      "count": 2847
+    },
+    {
+      "phrase": "ozon человек",
+      "count": 2846
+    },
+    {
+      "phrase": "версии ozon",
+      "count": 2838
+    },
+    {
+      "phrase": "ozon fresh доставка",
+      "count": 2834
+    },
+    {
+      "phrase": "ozon страница",
+      "count": 2821
+    },
+    {
+      "phrase": "рейтинг ozon",
+      "count": 2817
+    },
+    {
+      "phrase": "ozon штрафы",
+      "count": 2798
+    },
+    {
+      "phrase": "косметика на ozon",
+      "count": 2797
+    },
+    {
+      "phrase": "ozon режим работы",
+      "count": 2796
+    },
+    {
+      "phrase": "ozon став",
+      "count": 2793
+    },
+    {
+      "phrase": "ближайший ozon",
+      "count": 2793
+    },
+    {
+      "phrase": "становишься ozon",
+      "count": 2792
+    },
+    {
+      "phrase": "ozon документы",
+      "count": 2787
+    },
+    {
+      "phrase": "ozon банк отзывы",
+      "count": 2786
+    },
+    {
+      "phrase": "отмена ozon",
+      "count": 2784
+    },
+    {
+      "phrase": "ошибка ozon",
+      "count": 2782
+    },
+    {
+      "phrase": "ozon 32",
+      "count": 2774
+    },
+    {
+      "phrase": "ozon ru перейти",
+      "count": 2759
+    },
+    {
+      "phrase": "ozon travel авиабилеты",
+      "count": 2754
+    },
+    {
+      "phrase": "ozon карта условия",
+      "count": 2751
+    },
+    {
+      "phrase": "списание ozon",
+      "count": 2749
+    },
+    {
+      "phrase": "отправка посылки через ozon",
+      "count": 2743
+    },
+    {
+      "phrase": "каталог магазинов ozon",
+      "count": 2739
+    },
+    {
+      "phrase": "ozon руба руба",
+      "count": 2736
+    },
+    {
+      "phrase": "ozon тренды",
+      "count": 2731
+    },
+    {
+      "phrase": "ozon fresh заказ",
+      "count": 2731
+    },
+    {
+      "phrase": "ozon группа",
+      "count": 2727
+    },
+    {
+      "phrase": "ozon usb",
+      "count": 2723
+    },
+    {
+      "phrase": "категории ozon",
+      "count": 2718
+    },
+    {
+      "phrase": "купоны на ozon",
+      "count": 2705
+    },
+    {
+      "phrase": "1 ozon банк",
+      "count": 2697
+    },
+    {
+      "phrase": "варианты на ozon",
+      "count": 2690
+    },
+    {
+      "phrase": "ozon новый год",
+      "count": 2689
+    },
+    {
+      "phrase": "консультация по работе с ozon",
+      "count": 2688
+    },
+    {
+      "phrase": "поиск по ozon",
+      "count": 2687
+    },
+    {
+      "phrase": "озон ozon ru",
+      "count": 2677
+    },
+    {
+      "phrase": "ozon l",
+      "count": 2676
+    },
+    {
+      "phrase": "http ozon",
+      "count": 2675
+    },
+    {
+      "phrase": "каталог ozon интернет",
+      "count": 2674
+    },
+    {
+      "phrase": "3 www ozon ru",
+      "count": 2665
+    },
+    {
+      "phrase": "ozon 256",
+      "count": 2658
+    },
+    {
+      "phrase": "ozon интернет магазин каталог",
+      "count": 2655
+    },
+    {
+      "phrase": "ozon инструкция",
+      "count": 2649
+    },
+    {
+      "phrase": "акция ozon морковск",
+      "count": 2648
+    },
+    {
+      "phrase": "ozon оператор",
+      "count": 2639
+    },
+    {
+      "phrase": "ozon советская",
+      "count": 2630
+    },
+    {
+      "phrase": "ozon home",
+      "count": 2618
+    },
+    {
+      "phrase": "ozon маркировка",
+      "count": 2617
+    },
+    {
+      "phrase": "ozon песня",
+      "count": 2615
+    },
+    {
+      "phrase": "ozon банк дебетовая",
+      "count": 2613
+    },
+    {
+      "phrase": "ozon max",
+      "count": 2612
+    },
+    {
+      "phrase": "ozon ростов",
+      "count": 2610
+    },
+    {
+      "phrase": "дебетовая карта ozon банка",
+      "count": 2605
+    },
+    {
+      "phrase": "ozon ru rr 1",
+      "count": 2590
+    },
+    {
+      "phrase": "ozon карта кэшбэк",
+      "count": 2584
+    },
+    {
+      "phrase": "ozon банк вклады",
+      "count": 2577
+    },
+    {
+      "phrase": "ozon уведомления",
+      "count": 2570
+    },
+    {
+      "phrase": "ozon ru android",
+      "count": 2567
+    },
+    {
+      "phrase": "ssd ozon",
+      "count": 2563
+    },
+    {
+      "phrase": "фильтр ozon",
+      "count": 2560
+    },
+    {
+      "phrase": "ozon box",
+      "count": 2555
+    },
+    {
+      "phrase": "https www ozon ru product na",
+      "count": 2541
+    },
+    {
+      "phrase": "ozon техник",
+      "count": 2529
+    },
+    {
+      "phrase": "ozon 1 рубль",
+      "count": 2528
+    },
+    {
+      "phrase": "ozon техника",
+      "count": 2528
+    },
+    {
+      "phrase": "ozon московский",
+      "count": 2524
+    },
+    {
+      "phrase": "сервис ozon посылка",
+      "count": 2524
+    },
+    {
+      "phrase": "ozon учет",
+      "count": 2520
+    },
+    {
+      "phrase": "v www ozon ru",
+      "count": 2520
+    },
+    {
+      "phrase": "смартфоны на ozon",
+      "count": 2516
+    },
+    {
+      "phrase": "сравнение ozon и wildberries",
+      "count": 2515
+    },
+    {
+      "phrase": "ozon авито",
+      "count": 2501
+    },
+    {
+      "phrase": "ozon 200",
+      "count": 2476
+    },
+    {
+      "phrase": "ozon category",
+      "count": 2468
+    },
+    {
+      "phrase": "id ozon ru",
+      "count": 2466
+    },
+    {
+      "phrase": "https www ozon ru rr",
+      "count": 2452
+    },
+    {
+      "phrase": "покупка товаров на ozon",
+      "count": 2450
+    },
+    {
+      "phrase": "ozon ул ленина",
+      "count": 2450
+    },
+    {
+      "phrase": "ozon d",
+      "count": 2445
+    },
+    {
+      "phrase": "ozon карта комиссии",
+      "count": 2445
+    },
+    {
+      "phrase": "пополнение карты ozon",
+      "count": 2441
+    },
+    {
+      "phrase": "ozon кг",
+      "count": 2437
+    },
+    {
+      "phrase": "ozon уровень",
+      "count": 2435
+    },
+    {
+      "phrase": "ozon не работает",
+      "count": 2427
+    },
+    {
+      "phrase": "ozon 3 4",
+      "count": 2427
+    },
+    {
+      "phrase": "qr код ozon",
+      "count": 2427
+    },
+    {
+      "phrase": "ozon 26",
+      "count": 2422
+    },
+    {
+      "phrase": "ozon сравни",
+      "count": 2419
+    },
+    {
+      "phrase": "без ozon банка",
+      "count": 2413
+    },
+    {
+      "phrase": "ozon ru category",
+      "count": 2413
+    },
+    {
+      "phrase": "ozon blogger",
+      "count": 2410
+    },
+    {
+      "phrase": "ozon seller api",
+      "count": 2410
+    },
+    {
+      "phrase": "пункт выдачи товара ozon",
+      "count": 2407
+    },
+    {
+      "phrase": "покажи ozon",
+      "count": 2398
+    },
+    {
+      "phrase": "pvz ozon вход",
+      "count": 2393
+    },
+    {
+      "phrase": "ozon доход",
+      "count": 2378
+    },
+    {
+      "phrase": "ozon shorts",
+      "count": 2374
+    },
+    {
+      "phrase": "игрушки на ozon",
+      "count": 2371
+    },
+    {
+      "phrase": "ozon ноябрь",
+      "count": 2370
+    },
+    {
+      "phrase": "актуальные промокоды ozon",
+      "count": 2369
+    },
+    {
+      "phrase": "товары ozon банка",
+      "count": 2366
+    },
+    {
+      "phrase": "ozon банк накопительный",
+      "count": 2364
+    },
+    {
+      "phrase": "пакет ozon",
+      "count": 2364
+    },
+    {
+      "phrase": "ozon дата",
+      "count": 2361
+    },
+    {
+      "phrase": "ozon интернет магазин товаров интернет магазин",
+      "count": 2351
+    },
+    {
+      "phrase": "https www ozon ru product 3",
+      "count": 2351
+    },
+    {
+      "phrase": "сервис отслеживания посылок ozon",
+      "count": 2351
+    },
+    {
+      "phrase": "ozon банк оплата",
+      "count": 2350
+    },
+    {
+      "phrase": "открытая карта ozon",
+      "count": 2349
+    },
+    {
+      "phrase": "ozon картинка",
+      "count": 2346
+    },
+    {
+      "phrase": "открыть ozon карту",
+      "count": 2343
+    },
+    {
+      "phrase": "ozon трек",
+      "count": 2337
+    },
+    {
+      "phrase": "ozon 45",
+      "count": 2333
+    },
+    {
+      "phrase": "ozon требования",
+      "count": 2331
+    },
+    {
+      "phrase": "ozon camp",
+      "count": 2325
+    },
+    {
+      "phrase": "ozon банк накопительный счет",
+      "count": 2323
+    },
+    {
+      "phrase": "похожие ozon",
+      "count": 2322
+    },
+    {
+      "phrase": "g ozon",
+      "count": 2314
+    },
+    {
+      "phrase": "turbo ozon вход",
+      "count": 2310
+    },
+    {
+      "phrase": "ozon text",
+      "count": 2309
+    },
+    {
+      "phrase": "доставка товаров на ozon",
+      "count": 2305
+    },
+    {
+      "phrase": "предложение ozon",
+      "count": 2304
+    },
+    {
+      "phrase": "ozon банк телефон",
+      "count": 2297
+    },
+    {
+      "phrase": "turbo pvz ozon вход",
+      "count": 2297
+    },
+    {
+      "phrase": "ozon начал",
+      "count": 2288
+    },
+    {
+      "phrase": "комиссия ozon банк",
+      "count": 2287
+    },
+    {
+      "phrase": "ozon банк условия",
+      "count": 2285
+    },
+    {
+      "phrase": "ozon новосибирск",
+      "count": 2280
+    },
+    {
+      "phrase": "продажа товаров на ozon",
+      "count": 2274
+    },
+    {
+      "phrase": "ozon garsas",
+      "count": 2266
+    },
+    {
+      "phrase": "ozon 23",
+      "count": 2266
+    },
+    {
+      "phrase": "ozon фармацевтика",
+      "count": 2263
+    },
+    {
+      "phrase": "сумка ozon",
+      "count": 2260
+    },
+    {
+      "phrase": "коробки для ozon",
+      "count": 2254
+    },
+    {
+      "phrase": "установить ozon",
+      "count": 2250
+    },
+    {
+      "phrase": "ozon web",
+      "count": 2245
+    },
+    {
+      "phrase": "часы на ozon",
+      "count": 2244
+    },
+    {
+      "phrase": "услуги по настройке ozon",
+      "count": 2242
+    },
+    {
+      "phrase": "ozon банк личный",
+      "count": 2240
+    },
+    {
+      "phrase": "коды для ozon",
+      "count": 2238
+    },
+    {
+      "phrase": "доставка через ozon",
+      "count": 2229
+    },
+    {
+      "phrase": "wildberries ozon 1 1",
+      "count": 2227
+    },
+    {
+      "phrase": "ozon ru реклама",
+      "count": 2225
+    },
+    {
+      "phrase": "ozon краснодар",
+      "count": 2221
+    },
+    {
+      "phrase": "https www ozon ru rr 1",
+      "count": 2219
+    },
+    {
+      "phrase": "книги на ozon",
+      "count": 2219
+    },
+    {
+      "phrase": "площадка ozon",
+      "count": 2217
+    },
+    {
+      "phrase": "ozon ключ",
+      "count": 2214
+    },
+    {
+      "phrase": "комплекты на ozon",
+      "count": 2212
+    },
+    {
+      "phrase": "ozon начали",
+      "count": 2209
+    },
+    {
+      "phrase": "ozon хочу",
+      "count": 2208
+    },
+    {
+      "phrase": "ozon банк скачать",
+      "count": 2207
+    },
+    {
+      "phrase": "ozon волосы",
+      "count": 2206
+    },
+    {
+      "phrase": "ozon нижний новгород",
+      "count": 2196
+    },
+    {
+      "phrase": "ozon nuor",
+      "count": 2196
+    },
+    {
+      "phrase": "ozon выплаты",
+      "count": 2190
+    },
+    {
+      "phrase": "ozon ссылка на товар",
+      "count": 2189
+    },
+    {
+      "phrase": "ozon партнер",
+      "count": 2188
+    },
+    {
+      "phrase": "ozon staff личный",
+      "count": 2188
+    },
+    {
+      "phrase": "ввести ozon",
+      "count": 2186
+    },
+    {
+      "phrase": "ozon cart",
+      "count": 2184
+    },
+    {
+      "phrase": "банковская ozon",
+      "count": 2179
+    },
+    {
+      "phrase": "www ozon ru category",
+      "count": 2170
+    },
+    {
+      "phrase": "ozon реквизиты",
+      "count": 2165
+    },
+    {
+      "phrase": "ozon скидка на заказ",
+      "count": 2161
+    },
+    {
+      "phrase": "тарифы на ozon",
+      "count": 2157
+    },
+    {
+      "phrase": "ozon ru cart",
+      "count": 2157
+    },
+    {
+      "phrase": "ozon вода",
+      "count": 2153
+    },
+    {
+      "phrase": "аналоги ozon",
+      "count": 2152
+    },
+    {
+      "phrase": "ozon банк кабинет",
+      "count": 2144
+    },
+    {
+      "phrase": "ozon екатеринбург",
+      "count": 2134
+    },
+    {
+      "phrase": "смотреть ozon",
+      "count": 2134
+    },
+    {
+      "phrase": "ozon авто",
+      "count": 2132
+    },
+    {
+      "phrase": "ozon банк личный кабинет",
+      "count": 2131
+    },
+    {
+      "phrase": "бренды на ozon",
+      "count": 2130
+    },
+    {
+      "phrase": "ozon job приложение",
+      "count": 2129
+    },
+    {
+      "phrase": "ozon банк виртуальный",
+      "count": 2126
+    },
+    {
+      "phrase": "компьютер ozon",
+      "count": 2124
+    },
+    {
+      "phrase": "https ozon ru category",
+      "count": 2122
+    },
+    {
+      "phrase": "скидки на товары ozon",
+      "count": 2122
+    },
+    {
+      "phrase": "ozon ru https yandex ru",
+      "count": 2119
+    },
+    {
+      "phrase": "ozon travel промокод",
+      "count": 2117
+    },
+    {
+      "phrase": "что значит ozon",
+      "count": 2109
+    },
+    {
+      "phrase": "ozon банк для бизнеса",
+      "count": 2105
+    },
+    {
+      "phrase": "ozon налог",
+      "count": 2103
+    },
+    {
+      "phrase": "ozon снятие наличных",
+      "count": 2100
+    },
+    {
+      "phrase": "https www ozon ru category",
+      "count": 2100
+    },
+    {
+      "phrase": "виртуальная карта ozon банка",
+      "count": 2095
+    },
+    {
+      "phrase": "озон банк ozon",
+      "count": 2094
+    },
+    {
+      "phrase": "изменить ozon",
+      "count": 2094
+    },
+    {
+      "phrase": "ozon fresh работа",
+      "count": 2087
+    },
+    {
+      "phrase": "как настроить ozon",
+      "count": 2086
+    },
+    {
+      "phrase": "ozon led",
+      "count": 2085
+    },
+    {
+      "phrase": "ozon nuor garsas",
+      "count": 2085
+    },
+    {
+      "phrase": "проверка товара на ozon",
+      "count": 2085
+    },
+    {
+      "phrase": "ozon leading",
+      "count": 2083
+    },
+    {
+      "phrase": "ozon график работы",
+      "count": 2082
+    },
+    {
+      "phrase": "ozon 1 заказ",
+      "count": 2079
+    },
+    {
+      "phrase": "ozon fresh курьер",
+      "count": 2079
+    },
+    {
+      "phrase": "ozon пр",
+      "count": 2077
+    },
+    {
+      "phrase": "отгрузка ozon",
+      "count": 2077
+    },
+    {
+      "phrase": "ozon товары за рубль",
+      "count": 2069
+    },
+    {
+      "phrase": "продвижение товаров на ozon",
+      "count": 2068
+    },
+    {
+      "phrase": "ozon сейчас",
+      "count": 2065
+    },
+    {
+      "phrase": "ozon vk",
+      "count": 2065
+    },
+    {
+      "phrase": "номер ozon банка",
+      "count": 2063
+    },
+    {
+      "phrase": "ozon ru 20",
+      "count": 2059
+    },
+    {
+      "phrase": "аналитика для продавцов ozon",
+      "count": 2055
+    },
+    {
+      "phrase": "ozon р",
+      "count": 2053
+    },
+    {
+      "phrase": "й ozon",
+      "count": 2051
+    },
+    {
+      "phrase": "https pvz ozon",
+      "count": 2049
+    },
+    {
+      "phrase": "стикер ozon",
+      "count": 2047
+    },
+    {
+      "phrase": "ozon арт",
+      "count": 2042
+    },
+    {
+      "phrase": "ozon удаленно",
+      "count": 2042
+    },
+    {
+      "phrase": "шаблоны для ozon",
+      "count": 2033
+    },
+    {
+      "phrase": "чехлы на ozon",
+      "count": 2028
+    },
+    {
+      "phrase": "honor ozon",
+      "count": 2028
+    },
+    {
+      "phrase": "ozon сбп",
+      "count": 2023
+    },
+    {
+      "phrase": "ozon bank личный",
+      "count": 2021
+    },
+    {
+      "phrase": "обувь на ozon",
+      "count": 2020
+    },
+    {
+      "phrase": "заказать карту ozon",
+      "count": 2020
+    },
+    {
+      "phrase": "ozon fi",
+      "count": 2019
+    },
+    {
+      "phrase": "ozon отделения",
+      "count": 2018
+    },
+    {
+      "phrase": "претензия на ozon",
+      "count": 2016
+    },
+    {
+      "phrase": "товар проверен ozon",
+      "count": 2016
+    },
+    {
+      "phrase": "ozon ru 9",
+      "count": 2014
+    },
+    {
+      "phrase": "каталог товаров магазина ozon",
+      "count": 2010
+    },
+    {
+      "phrase": "где находится ozon",
+      "count": 2002
+    },
+    {
+      "phrase": "ozon анализ",
+      "count": 2001
+    },
+    {
+      "phrase": "про ozon",
+      "count": 1994
+    },
+    {
+      "phrase": "средства на ozon",
+      "count": 1993
+    },
+    {
+      "phrase": "ozon 90",
+      "count": 1991
+    },
+    {
+      "phrase": "https finance ozon",
+      "count": 1990
+    },
+    {
+      "phrase": "сколько стоит ozon",
+      "count": 1988
+    },
+    {
+      "phrase": "экономика ozon",
+      "count": 1987
+    },
+    {
+      "phrase": "адрес пункта ozon",
+      "count": 1985
+    },
+    {
+      "phrase": "менеджер ozon",
+      "count": 1984
+    },
+    {
+      "phrase": "каталог товаров интернет магазина ozon",
+      "count": 1977
+    },
+    {
+      "phrase": "ozon id https id",
+      "count": 1976
+    },
+    {
+      "phrase": "платежи ozon",
+      "count": 1975
+    },
+    {
+      "phrase": "https finance ozon ru",
+      "count": 1974
+    },
+    {
+      "phrase": "кабинет ozon bank",
+      "count": 1971
+    },
+    {
+      "phrase": "dns ozon",
+      "count": 1969
+    },
+    {
+      "phrase": "ozon bank личный кабинет",
+      "count": 1968
+    },
+    {
+      "phrase": "возьми ozon",
+      "count": 1967
+    },
+    {
+      "phrase": "ozon банк кэшбэк",
+      "count": 1966
+    },
+    {
+      "phrase": "ozon кэшбэк банки",
+      "count": 1966
+    },
+    {
+      "phrase": "m ozon ru",
+      "count": 1963
+    },
+    {
+      "phrase": "номер заказа ozon",
+      "count": 1962
+    },
+    {
+      "phrase": "ozon app",
+      "count": 1962
+    },
+    {
+      "phrase": "ozon банк горячая",
+      "count": 1962
+    },
+    {
+      "phrase": "https pvz ozon ru",
+      "count": 1961
+    },
+    {
+      "phrase": "pvz ozon ru вход",
+      "count": 1959
+    },
+    {
+      "phrase": "ozon веб",
+      "count": 1957
+    },
+    {
+      "phrase": "ozon спор",
+      "count": 1947
+    },
+    {
+      "phrase": "сервис для продавцов ozon",
+      "count": 1947
+    },
+    {
+      "phrase": "ozon название",
+      "count": 1945
+    },
+    {
+      "phrase": "ozon где купить",
+      "count": 1937
+    },
+    {
+      "phrase": "служба поддержки ozon",
+      "count": 1937
+    },
+    {
+      "phrase": "ozon старый",
+      "count": 1935
+    },
+    {
+      "phrase": "ozon job склад",
+      "count": 1935
+    },
+    {
+      "phrase": "ozon 300",
+      "count": 1933
+    },
+    {
+      "phrase": "https ozon com",
+      "count": 1929
+    },
+    {
+      "phrase": "ozon вещи",
+      "count": 1928
+    },
+    {
+      "phrase": "белье ozon",
+      "count": 1927
+    },
+    {
+      "phrase": "подписка на ozon",
+      "count": 1927
+    },
+    {
+      "phrase": "ozon стажировка",
+      "count": 1927
+    },
+    {
+      "phrase": "ozon pay",
+      "count": 1925
+    },
+    {
+      "phrase": "как связаться с ozon",
+      "count": 1923
+    },
+    {
+      "phrase": "ozon электроника",
+      "count": 1922
+    },
+    {
+      "phrase": "наличными ozon банк",
+      "count": 1922
+    },
+    {
+      "phrase": "ozon банк горячая линия",
+      "count": 1920
+    },
+    {
+      "phrase": "доставит ozon",
+      "count": 1918
+    },
+    {
+      "phrase": "интернет решения ozon",
+      "count": 1913
+    },
+    {
+      "phrase": "стол ozon",
+      "count": 1912
+    },
+    {
+      "phrase": "ozon получение товара",
+      "count": 1911
+    },
+    {
+      "phrase": "ozon ru каталог",
+      "count": 1909
+    },
+    {
+      "phrase": "ботинки ozon",
+      "count": 1907
+    },
+    {
+      "phrase": "1 2 3 ozon",
+      "count": 1893
+    },
+    {
+      "phrase": "оформить ozon банк",
+      "count": 1892
+    },
+    {
+      "phrase": "turbo pvz ozon ru вход",
+      "count": 1891
+    },
+    {
+      "phrase": "ozon письмо",
+      "count": 1887
+    },
+    {
+      "phrase": "яндекс ozon ru",
+      "count": 1878
+    },
+    {
+      "phrase": "ozon закрывает",
+      "count": 1876
+    },
+    {
+      "phrase": "ozon закрыт",
+      "count": 1876
+    },
+    {
+      "phrase": "wi fi ozon",
+      "count": 1875
+    },
+    {
+      "phrase": "http ozon ru",
+      "count": 1866
+    },
+    {
+      "phrase": "знак ozon",
+      "count": 1861
+    },
+    {
+      "phrase": "пластиковая карта ozon",
+      "count": 1859
+    },
+    {
+      "phrase": "ozon на пк",
+      "count": 1847
+    },
+    {
+      "phrase": "купить на ozon или wildberries",
+      "count": 1845
+    },
+    {
+      "phrase": "приемка ozon",
+      "count": 1844
+    },
+    {
+      "phrase": "ozon банк войти",
+      "count": 1839
+    },
+    {
+      "phrase": "ozon правильное",
+      "count": 1838
+    },
+    {
+      "phrase": "ozon аналитик продаж",
+      "count": 1832
+    },
+    {
+      "phrase": "аналитика продаж ozon",
+      "count": 1832
+    },
+    {
+      "phrase": "ozon предметы",
+      "count": 1831
+    },
+    {
+      "phrase": "трек номер ozon",
+      "count": 1831
+    },
+    {
+      "phrase": "юридическая помощь при возврате на ozon",
+      "count": 1829
+    },
+    {
+      "phrase": "открыть счет в ozon",
+      "count": 1829
+    },
+    {
+      "phrase": "ozon оплата при получении",
+      "count": 1828
+    },
+    {
+      "phrase": "ozon premium промокод",
+      "count": 1825
+    },
+    {
+      "phrase": "футболка ozon",
+      "count": 1825
+    },
+    {
+      "phrase": "упаковка для посылки ozon",
+      "count": 1824
+    },
+    {
+      "phrase": "ozon пункты доставки",
+      "count": 1822
+    },
+    {
+      "phrase": "order ozon",
+      "count": 1822
+    },
+    {
+      "phrase": "ozon 2027",
+      "count": 1821
+    },
+    {
+      "phrase": "покупка ozon карты",
+      "count": 1819
+    },
+    {
+      "phrase": "задачи ozon",
+      "count": 1819
+    },
+    {
+      "phrase": "поставка на ozon",
+      "count": 1819
+    },
+    {
+      "phrase": "ozon мобильный",
+      "count": 1818
+    },
+    {
+      "phrase": "телефон ozon горячая",
+      "count": 1815
+    },
+    {
+      "phrase": "ozon призы",
+      "count": 1813
+    },
+    {
+      "phrase": "ozon ооо интернет",
+      "count": 1808
+    },
+    {
+      "phrase": "ноутбук на ozon",
+      "count": 1804
+    },
+    {
+      "phrase": "ozon 3d",
+      "count": 1802
+    },
+    {
+      "phrase": "ozon интеграция с 1с",
+      "count": 1801
+    },
+    {
+      "phrase": "ozon b",
+      "count": 1799
+    },
+    {
+      "phrase": "магазин wildberries и ozon",
+      "count": 1799
+    },
+    {
+      "phrase": "ozon из за рубежа",
+      "count": 1799
+    },
+    {
+      "phrase": "как продавать на ozon",
+      "count": 1795
+    },
+    {
+      "phrase": "ozon map",
+      "count": 1795
+    },
+    {
+      "phrase": "ozon seller товары",
+      "count": 1788
+    },
+    {
+      "phrase": "оптимизация ozon",
+      "count": 1787
+    },
+    {
+      "phrase": "ozon ул советская",
+      "count": 1785
+    },
+    {
+      "phrase": "sim ozon",
+      "count": 1782
+    },
+    {
+      "phrase": "ozon частями",
+      "count": 1777
+    },
+    {
+      "phrase": "ozon интернет спб",
+      "count": 1777
+    },
+    {
+      "phrase": "ооо интернет решения ozon",
+      "count": 1773
+    },
+    {
+      "phrase": "ozon интернет магазин спб",
+      "count": 1773
+    },
+    {
+      "phrase": "как отправить через ozon",
+      "count": 1771
+    },
+    {
+      "phrase": "ozon расчетный счет",
+      "count": 1770
+    },
+    {
+      "phrase": "юнит экономика ozon",
+      "count": 1765
+    },
+    {
+      "phrase": "х ozon",
+      "count": 1763
+    },
+    {
+      "phrase": "ozon двери",
+      "count": 1762
+    },
+    {
+      "phrase": "масло на ozon",
+      "count": 1760
+    },
+    {
+      "phrase": "ozon горячая линия телефон",
+      "count": 1759
+    },
+    {
+      "phrase": "ozon питание",
+      "count": 1755
+    },
+    {
+      "phrase": "операции ozon",
+      "count": 1755
+    },
+    {
+      "phrase": "ozon платит",
+      "count": 1755
+    },
+    {
+      "phrase": "ozon товары за 1 рубль",
+      "count": 1754
+    },
+    {
+      "phrase": "ozon 2025",
+      "count": 1752
+    },
+    {
+      "phrase": "сервис аналитики для продавцов ozon",
+      "count": 1741
+    },
+    {
+      "phrase": "https m ozon ru",
+      "count": 1738
+    },
+    {
+      "phrase": "ozon video",
+      "count": 1735
+    },
+    {
+      "phrase": "сравнение цен на wildberries и ozon",
+      "count": 1728
+    },
+    {
+      "phrase": "ozon найти пункт",
+      "count": 1727
+    },
+    {
+      "phrase": "скачать бесплатно ozon",
+      "count": 1723
+    },
+    {
+      "phrase": "основание ozon",
+      "count": 1721
+    },
+    {
+      "phrase": "банковская карта ozon",
+      "count": 1719
+    },
+    {
+      "phrase": "ozon карта наличными",
+      "count": 1719
+    },
+    {
+      "phrase": "staff ozon личный кабинет",
+      "count": 1719
+    },
+    {
+      "phrase": "ozon ru p",
+      "count": 1719
+    },
+    {
+      "phrase": "как пользоваться ozon",
+      "count": 1716
+    },
+    {
+      "phrase": "настройка рекламы на ozon",
+      "count": 1714
+    },
+    {
+      "phrase": "ozon доставка цена",
+      "count": 1713
+    },
+    {
+      "phrase": "ozon h",
+      "count": 1713
+    },
+    {
+      "phrase": "сборка ozon",
+      "count": 1708
+    },
+    {
+      "phrase": "ozon синий",
+      "count": 1707
+    },
+    {
+      "phrase": "ozon яндекс магазин",
+      "count": 1706
+    },
+    {
+      "phrase": "просто ozon",
+      "count": 1701
+    },
+    {
+      "phrase": "ozon цифровой",
+      "count": 1699
+    },
+    {
+      "phrase": "ozon мои заказы",
+      "count": 1697
+    },
+    {
+      "phrase": "ozon банк поддержка",
+      "count": 1697
+    },
+    {
+      "phrase": "ozon ru l",
+      "count": 1696
+    },
+    {
+      "phrase": "www ozon 10 ru",
+      "count": 1691
+    },
+    {
+      "phrase": "юридическая помощь при возврате товара на ozon",
+      "count": 1690
+    },
+    {
+      "phrase": "ozon акции и скидки",
+      "count": 1689
+    },
+    {
+      "phrase": "ozon plus",
+      "count": 1688
+    },
+    {
+      "phrase": "проспект ozon",
+      "count": 1687
+    },
+    {
+      "phrase": "ozon паспортные данные",
+      "count": 1686
+    },
+    {
+      "phrase": "ozon подробно",
+      "count": 1684
+    },
+    {
+      "phrase": "стоимость на ozon",
+      "count": 1683
+    },
+    {
+      "phrase": "ozon ru банк",
+      "count": 1682
+    },
+    {
+      "phrase": "ozon скидка на первый",
+      "count": 1680
+    },
+    {
+      "phrase": "https id ozon ru",
+      "count": 1677
+    },
+    {
+      "phrase": "ozon изменения",
+      "count": 1672
+    },
+    {
+      "phrase": "обучение работе с ozon",
+      "count": 1671
+    },
+    {
+      "phrase": "ozon обзор",
+      "count": 1671
+    },
+    {
+      "phrase": "ozon текст",
+      "count": 1669
+    },
+    {
+      "phrase": "ozon банк отделения",
+      "count": 1669
+    },
+    {
+      "phrase": "ozon galaxy",
+      "count": 1664
+    },
+    {
+      "phrase": "google ozon",
+      "count": 1663
+    },
+    {
+      "phrase": "вози ozon",
+      "count": 1662
+    },
+    {
+      "phrase": "ozon хранение заказа",
+      "count": 1658
+    },
+    {
+      "phrase": "ozon ram",
+      "count": 1658
+    },
+    {
+      "phrase": "ozon e",
+      "count": 1655
+    },
+    {
+      "phrase": "ozon limit",
+      "count": 1653
+    },
+    {
+      "phrase": "ozon rocket",
+      "count": 1653
+    },
+    {
+      "phrase": "костюм на ozon",
+      "count": 1650
+    },
+    {
+      "phrase": "ssd ozon ru",
+      "count": 1644
+    },
+    {
+      "phrase": "ozon 31",
+      "count": 1643
+    },
+    {
+      "phrase": "поддержка продавца ozon",
+      "count": 1642
+    },
+    {
+      "phrase": "адрес пункта выдачи ozon",
+      "count": 1642
+    },
+    {
+      "phrase": "зарабатывать на ozon",
+      "count": 1642
+    },
+    {
+      "phrase": "https www ozon ru c",
+      "count": 1632
+    },
+    {
+      "phrase": "способы оплаты на ozon",
+      "count": 1629
+    },
+    {
+      "phrase": "ozon профиль",
+      "count": 1628
+    },
+    {
+      "phrase": "ozon оригинал",
+      "count": 1623
+    },
+    {
+      "phrase": "ozon ru product 10",
+      "count": 1622
+    },
+    {
+      "phrase": "ozon информация",
+      "count": 1619
+    },
+    {
+      "phrase": "телефон поддержки ozon",
+      "count": 1619
+    },
+    {
+      "phrase": "wildberries ru ozon ru",
+      "count": 1616
+    },
+    {
+      "phrase": "ozon скидка на первый заказ",
+      "count": 1616
+    },
+    {
+      "phrase": "кнопка ozon",
+      "count": 1615
+    },
+    {
+      "phrase": "товары дня ozon",
+      "count": 1613
+    },
+    {
+      "phrase": "чат поддержки ozon",
+      "count": 1612
+    },
+    {
+      "phrase": "поиск товаров на ozon",
+      "count": 1611
+    },
+    {
+      "phrase": "вазе ozon",
+      "count": 1610
+    },
+    {
+      "phrase": "ozon карта сбербанк",
+      "count": 1609
+    },
+    {
+      "phrase": "order ozon ru",
+      "count": 1609
+    },
+    {
+      "phrase": "ozon fresh первый заказ",
+      "count": 1608
+    },
+    {
+      "phrase": "помощь в возврате на ozon",
+      "count": 1605
+    },
+    {
+      "phrase": "ozon ru интернет магазин каталог",
+      "count": 1604
+    },
+    {
+      "phrase": "ozon магазин маркет",
+      "count": 1604
+    },
+    {
+      "phrase": "пополнение ozon банка",
+      "count": 1603
+    },
+    {
+      "phrase": "ozon ближайший пункт",
+      "count": 1601
+    },
+    {
+      "phrase": "карточки ozon и wildberries",
+      "count": 1599
+    },
+    {
+      "phrase": "ozon самара",
+      "count": 1597
+    },
+    {
+      "phrase": "подарочная карта ozon",
+      "count": 1594
+    },
+    {
+      "phrase": "телевизор на ozon",
+      "count": 1594
+    },
+    {
+      "phrase": "открыть счет в ozon банке",
+      "count": 1591
+    },
+    {
+      "phrase": "ozon отказ",
+      "count": 1590
+    },
+    {
+      "phrase": "товары на ozon и wildberries",
+      "count": 1589
+    },
+    {
+      "phrase": "ozon слова",
+      "count": 1587
+    },
+    {
+      "phrase": "ozon октябрьский",
+      "count": 1585
+    },
+    {
+      "phrase": "ozon для самозанятых",
+      "count": 1583
+    },
+    {
+      "phrase": "сообщения ozon",
+      "count": 1582
+    },
+    {
+      "phrase": "ozon mini",
+      "count": 1578
+    },
+    {
+      "phrase": "зарегистрировать ozon",
+      "count": 1576
+    },
+    {
+      "phrase": "ozon n",
+      "count": 1571
+    },
+    {
+      "phrase": "ozon карта счет",
+      "count": 1570
+    },
+    {
+      "phrase": "ozon карта без комиссии",
+      "count": 1570
+    },
+    {
+      "phrase": "ozon берет",
+      "count": 1567
+    },
+    {
+      "phrase": "промокод ozon на сегодня",
+      "count": 1567
+    },
+    {
+      "phrase": "срок хранения ozon",
+      "count": 1564
+    },
+    {
+      "phrase": "ozon печать",
+      "count": 1560
+    },
+    {
+      "phrase": "ozon пвз работа",
+      "count": 1560
+    },
+    {
+      "phrase": "ozon дизайн",
+      "count": 1559
+    },
+    {
+      "phrase": "ozon андроид",
+      "count": 1559
+    },
+    {
+      "phrase": "ozon возврат заказа",
+      "count": 1559
+    },
+    {
+      "phrase": "ozon самозанятость",
+      "count": 1556
+    },
+    {
+      "phrase": "https www ozon ru att 1",
+      "count": 1555
+    },
+    {
+      "phrase": "ozon новости",
+      "count": 1552
+    },
+    {
+      "phrase": "ozon подбор",
+      "count": 1552
+    },
+    {
+      "phrase": "ozon карта приложение",
+      "count": 1551
+    },
+    {
+      "phrase": "ozon премиум",
+      "count": 1550
+    },
+    {
+      "phrase": "калькулятор комиссий ozon",
+      "count": 1544
+    },
+    {
+      "phrase": "пополнить ozon карту",
+      "count": 1544
+    },
+    {
+      "phrase": "global ozon ru",
+      "count": 1544
+    },
+    {
+      "phrase": "staff ozon ru личный",
+      "count": 1542
+    },
+    {
+      "phrase": "ozon где посмотреть",
+      "count": 1538
+    },
+    {
+      "phrase": "ozon стекло",
+      "count": 1538
+    },
+    {
+      "phrase": "ozon обычный",
+      "count": 1536
+    },
+    {
+      "phrase": "ozon store",
+      "count": 1536
+    },
+    {
+      "phrase": "ozon performance",
+      "count": 1535
+    },
+    {
+      "phrase": "ozon job скачать",
+      "count": 1533
+    },
+    {
+      "phrase": "прибыль ozon",
+      "count": 1529
+    },
+    {
+      "phrase": "ozon российский",
+      "count": 1529
+    },
+    {
+      "phrase": "ozon до скольки",
+      "count": 1529
+    },
+    {
+      "phrase": "ozon воронеж",
+      "count": 1528
+    },
+    {
+      "phrase": "ozon ванна",
+      "count": 1526
+    },
+    {
+      "phrase": "ozon полная",
+      "count": 1523
+    },
+    {
+      "phrase": "карта ozon ru",
+      "count": 1516
+    },
+    {
+      "phrase": "купить карту ozon",
+      "count": 1512
+    },
+    {
+      "phrase": "ozon аренда",
+      "count": 1508
+    },
+    {
+      "phrase": "ozon рядом",
+      "count": 1504
+    },
+    {
+      "phrase": "как активировать ozon",
+      "count": 1497
+    },
+    {
+      "phrase": "имя ozon",
+      "count": 1497
+    },
+    {
+      "phrase": "ozon топ",
+      "count": 1496
+    },
+    {
+      "phrase": "ozon задания",
+      "count": 1495
+    },
+    {
+      "phrase": "ozon для подростков",
+      "count": 1493
+    },
+    {
+      "phrase": "очки ozon",
+      "count": 1491
+    },
+    {
+      "phrase": "ozon тест",
+      "count": 1491
+    },
+    {
+      "phrase": "ozon щетка",
+      "count": 1489
+    },
+    {
+      "phrase": "ozon бонусы и баллы",
+      "count": 1489
+    },
+    {
+      "phrase": "ozon место",
+      "count": 1488
+    },
+    {
+      "phrase": "ozon data",
+      "count": 1487
+    },
+    {
+      "phrase": "ozon aliexpress",
+      "count": 1485
+    },
+    {
+      "phrase": "заработок на ozon",
+      "count": 1483
+    },
+    {
+      "phrase": "как оплатить на ozon",
+      "count": 1483
+    },
+    {
+      "phrase": "форма ozon",
+      "count": 1482
+    },
+    {
+      "phrase": "заказ товаров на ozon",
+      "count": 1477
+    },
+    {
+      "phrase": "ozon собирать",
+      "count": 1475
+    },
+    {
+      "phrase": "ozon ios",
+      "count": 1473
+    },
+    {
+      "phrase": "ozon seller вход",
+      "count": 1471
+    },
+    {
+      "phrase": "url ozon",
+      "count": 1469
+    },
+    {
+      "phrase": "производителя ozon",
+      "count": 1466
+    },
+    {
+      "phrase": "ozon садовый",
+      "count": 1462
+    },
+    {
+      "phrase": "ozon партнерская",
+      "count": 1461
+    },
+    {
+      "phrase": "ozon ru войти",
+      "count": 1460
+    },
+    {
+      "phrase": "платье на ozon",
+      "count": 1459
+    },
+    {
+      "phrase": "https turbo ozon ru",
+      "count": 1457
+    },
+    {
+      "phrase": "ozon мыло",
+      "count": 1455
+    },
+    {
+      "phrase": "ozon 2000",
+      "count": 1455
+    },
+    {
+      "phrase": "ozon redmi",
+      "count": 1454
+    },
+    {
+      "phrase": "ozon ru product 16",
+      "count": 1452
+    },
+    {
+      "phrase": "банкоматы ozon без комиссии",
+      "count": 1449
+    },
+    {
+      "phrase": "ozon снять деньги",
+      "count": 1449
+    },
+    {
+      "phrase": "здравствуйте ozon",
+      "count": 1449
+    },
+    {
+      "phrase": "ozon каталог сайт",
+      "count": 1448
+    },
+    {
+      "phrase": "смартфон ozon ru",
+      "count": 1448
+    },
+    {
+      "phrase": "ozon карта рассрочка",
+      "count": 1446
+    },
+    {
+      "phrase": "apple ozon",
+      "count": 1443
+    },
+    {
+      "phrase": "ozon заказ отменен",
+      "count": 1437
+    },
+    {
+      "phrase": "ozon ru app",
+      "count": 1436
+    },
+    {
+      "phrase": "крем на ozon",
+      "count": 1436
+    },
+    {
+      "phrase": "ozon офис",
+      "count": 1429
+    },
+    {
+      "phrase": "как вернуть товар на ozon",
+      "count": 1427
+    },
+    {
+      "phrase": "ozon компенсация",
+      "count": 1425
+    },
+    {
+      "phrase": "канал ozon",
+      "count": 1425
+    },
+    {
+      "phrase": "iphone на ozon",
+      "count": 1422
+    },
+    {
+      "phrase": "режим работы согласно режиму работы ozon",
+      "count": 1421
+    },
+    {
+      "phrase": "поста ozon",
+      "count": 1420
+    },
+    {
+      "phrase": "искать на ozon",
+      "count": 1419
+    },
+    {
+      "phrase": "оплата через ozon",
+      "count": 1416
+    },
+    {
+      "phrase": "магазин ozon ru товар",
+      "count": 1416
+    },
+    {
+      "phrase": "ближайший пункт выдачи ozon",
+      "count": 1413
+    },
+    {
+      "phrase": "оформить карту ozon банка",
+      "count": 1411
+    },
+    {
+      "phrase": "правила возврата ozon",
+      "count": 1410
+    },
+    {
+      "phrase": "ozon главное",
+      "count": 1410
+    },
+    {
+      "phrase": "перевод на ozon банк",
+      "count": 1409
+    },
+    {
+      "phrase": "ozon постамат",
+      "count": 1408
+    },
+    {
+      "phrase": "постаматов ozon",
+      "count": 1408
+    },
+    {
+      "phrase": "ozon onelink",
+      "count": 1403
+    },
+    {
+      "phrase": "ozon shop",
+      "count": 1400
+    },
+    {
+      "phrase": "ozon shopping",
+      "count": 1400
+    },
+    {
+      "phrase": "ozon u",
+      "count": 1399
+    },
+    {
+      "phrase": "ozon k",
+      "count": 1397
+    },
+    {
+      "phrase": "ozon ростов на дону",
+      "count": 1392
+    },
+    {
+      "phrase": "оборудование для ozon",
+      "count": 1392
+    },
+    {
+      "phrase": "ozon паспорт",
+      "count": 1389
+    },
+    {
+      "phrase": "ozon 2019",
+      "count": 1384
+    },
+    {
+      "phrase": "help ozon",
+      "count": 1384
+    },
+    {
+      "phrase": "до скольки работает ozon",
+      "count": 1383
+    },
+    {
+      "phrase": "заказ через ozon",
+      "count": 1382
+    },
+    {
+      "phrase": "ozon видеонаблюдение",
+      "count": 1380
+    },
+    {
+      "phrase": "https turbo pvz ozon",
+      "count": 1377
+    },
+    {
+      "phrase": "ozon корм",
+      "count": 1374
+    },
+    {
+      "phrase": "ozon organic",
+      "count": 1372
+    },
+    {
+      "phrase": "проверка подлинности ozon",
+      "count": 1369
+    },
+    {
+      "phrase": "какие товары на ozon",
+      "count": 1369
+    },
+    {
+      "phrase": "ozon победы",
+      "count": 1368
+    },
+    {
+      "phrase": "ozon ограничения",
+      "count": 1367
+    },
+    {
+      "phrase": "сортировочный центр ozon",
+      "count": 1367
+    },
+    {
+      "phrase": "ozon origin",
+      "count": 1366
+    },
+    {
+      "phrase": "ozon работа водителем",
+      "count": 1366
+    },
+    {
+      "phrase": "ozon честный знак",
+      "count": 1363
+    },
+    {
+      "phrase": "ozon стиральная",
+      "count": 1362
+    },
+    {
+      "phrase": "ozon опыт",
+      "count": 1361
+    },
+    {
+      "phrase": "ozon 42",
+      "count": 1357
+    },
+    {
+      "phrase": "кешбэк на ozon",
+      "count": 1354
+    },
+    {
+      "phrase": "ozon помещение",
+      "count": 1354
+    },
+    {
+      "phrase": "ozon 48",
+      "count": 1351
+    },
+    {
+      "phrase": "ozon travel отели",
+      "count": 1348
+    },
+    {
+      "phrase": "ozon подсветка",
+      "count": 1347
+    },
+    {
+      "phrase": "ozon поиск магазина",
+      "count": 1347
+    },
+    {
+      "phrase": "www ozon seller",
+      "count": 1344
+    },
+    {
+      "phrase": "poco ozon",
+      "count": 1344
+    },
+    {
+      "phrase": "ozon promo",
+      "count": 1342
+    },
+    {
+      "phrase": "ozon машинка",
+      "count": 1339
+    },
+    {
+      "phrase": "ozon перевозки",
+      "count": 1338
+    },
+    {
+      "phrase": "ozon китайский",
+      "count": 1338
+    },
+    {
+      "phrase": "ozon стек",
+      "count": 1336
+    },
+    {
+      "phrase": "rtx ozon",
+      "count": 1336
+    },
+    {
+      "phrase": "ozon двигатель",
+      "count": 1335
+    },
+    {
+      "phrase": "ozon официальный сайт каталог",
+      "count": 1335
+    },
+    {
+      "phrase": "покупка ozon банка",
+      "count": 1332
+    },
+    {
+      "phrase": "снять с карты ozon",
+      "count": 1330
+    },
+    {
+      "phrase": "ozon весы",
+      "count": 1327
+    },
+    {
+      "phrase": "ооо ozon компания",
+      "count": 1326
+    },
+    {
+      "phrase": "помощь в возврате товара на ozon",
+      "count": 1324
+    },
+    {
+      "phrase": "ооо ozon 2026",
+      "count": 1322
+    },
+    {
+      "phrase": "ozon 1 1 акция",
+      "count": 1320
+    },
+    {
+      "phrase": "вакансии на складе ozon",
+      "count": 1319
+    },
+    {
+      "phrase": "huawei ozon",
+      "count": 1316
+    },
+    {
+      "phrase": "ozon marketing",
+      "count": 1315
+    },
+    {
+      "phrase": "ozon market",
+      "count": 1314
+    },
+    {
+      "phrase": "www seller ozon ru",
+      "count": 1314
+    },
+    {
+      "phrase": "ozon схема",
+      "count": 1313
+    },
+    {
+      "phrase": "ozon ru поиск",
+      "count": 1312
+    },
+    {
+      "phrase": "w ozon",
+      "count": 1310
+    },
+    {
+      "phrase": "ozon ru подарки",
+      "count": 1309
+    },
+    {
+      "phrase": "как отправить посылку через ozon",
+      "count": 1306
+    },
+    {
+      "phrase": "собака ozon",
+      "count": 1304
+    },
+    {
+      "phrase": "finance ozon activate",
+      "count": 1304
+    },
+    {
+      "phrase": "ozon панель",
+      "count": 1304
+    },
+    {
+      "phrase": "ozon кошки",
+      "count": 1303
+    },
+    {
+      "phrase": "ozon ru телефоны",
+      "count": 1302
+    },
+    {
+      "phrase": "ozon турбо",
+      "count": 1301
+    },
+    {
+      "phrase": "оформление ozon банка",
+      "count": 1300
+    },
+    {
+      "phrase": "доставка ozon возвраты",
+      "count": 1298
+    },
+    {
+      "phrase": "поставка fbo ozon",
+      "count": 1298
+    },
+    {
+      "phrase": "аккумулятор для ozon",
+      "count": 1296
+    },
+    {
+      "phrase": "https turbo pvz ozon ru",
+      "count": 1295
+    },
+    {
+      "phrase": "плюсы ozon",
+      "count": 1294
+    },
+    {
+      "phrase": "ozon таблетки",
+      "count": 1293
+    },
+    {
+      "phrase": "ozon пятница",
+      "count": 1292
+    },
+    {
+      "phrase": "условия доставки ozon",
+      "count": 1287
+    },
+    {
+      "phrase": "каталог ozon интернет магазин официальный",
+      "count": 1286
+    },
+    {
+      "phrase": "smart ozon",
+      "count": 1286
+    },
+    {
+      "phrase": "ozon 37",
+      "count": 1283
+    },
+    {
+      "phrase": "ozon вб",
+      "count": 1280
+    },
+    {
+      "phrase": "ozon job смена",
+      "count": 1278
+    },
+    {
+      "phrase": "купить на ozon ru",
+      "count": 1275
+    },
+    {
+      "phrase": "www ozon ru cart",
+      "count": 1275
+    },
+    {
+      "phrase": "оформить кредитную карту ozon",
+      "count": 1274
+    },
+    {
+      "phrase": "ozon заблокировали",
+      "count": 1273
+    },
+    {
+      "phrase": "скидки на ozon fresh",
+      "count": 1272
+    },
+    {
+      "phrase": "платформа ozon",
+      "count": 1271
+    },
+    {
+      "phrase": "ozon 600",
+      "count": 1271
+    },
+    {
+      "phrase": "ym ozon что это",
+      "count": 1271
+    },
+    {
+      "phrase": "мониторинг ozon",
+      "count": 1269
+    },
+    {
+      "phrase": "ozon 360",
+      "count": 1269
+    },
+    {
+      "phrase": "группа компаний ozon",
+      "count": 1268
+    },
+    {
+      "phrase": "елка на ozon",
+      "count": 1266
+    },
+    {
+      "phrase": "ozon агрегатор",
+      "count": 1264
+    },
+    {
+      "phrase": "api ozon ru",
+      "count": 1263
+    },
+    {
+      "phrase": "ozon беру",
+      "count": 1262
+    },
+    {
+      "phrase": "ozon кошелек",
+      "count": 1260
+    },
+    {
+      "phrase": "как отключить ozon premium",
+      "count": 1259
+    },
+    {
+      "phrase": "монитор ozon",
+      "count": 1258
+    },
+    {
+      "phrase": "клавиатура ozon",
+      "count": 1257
+    },
+    {
+      "phrase": "фирма ozon",
+      "count": 1256
+    },
+    {
+      "phrase": "ozon нужен ли",
+      "count": 1252
+    },
+    {
+      "phrase": "штрих код ozon",
+      "count": 1251
+    },
+    {
+      "phrase": "ozon r",
+      "count": 1250
+    },
+    {
+      "phrase": "приложение бесплатно ozon",
+      "count": 1249
+    },
+    {
+      "phrase": "ozon открытие пвз",
+      "count": 1248
+    },
+    {
+      "phrase": "перчатки ozon",
+      "count": 1247
+    },
+    {
+      "phrase": "регистрация ип для пункта ozon",
+      "count": 1247
+    },
+    {
+      "phrase": "https www ozon ru t",
+      "count": 1246
+    },
+    {
+      "phrase": "ozon золотой",
+      "count": 1245
+    },
+    {
+      "phrase": "ozon onelink me",
+      "count": 1243
+    },
+    {
+      "phrase": "ozon black",
+      "count": 1243
+    },
+    {
+      "phrase": "скачать приложение ozon банка",
+      "count": 1242
+    },
+    {
+      "phrase": "наушники на ozon",
+      "count": 1241
+    },
+    {
+      "phrase": "приложение ozon телефоны",
+      "count": 1241
+    },
+    {
+      "phrase": "расходы ozon",
+      "count": 1240
+    },
+    {
+      "phrase": "юрист по спорам с ozon",
+      "count": 1240
+    },
+    {
+      "phrase": "ozon сбор",
+      "count": 1239
+    },
+    {
+      "phrase": "samsung galaxy ozon",
+      "count": 1238
+    },
+    {
+      "phrase": "ozon пожалуйста",
+      "count": 1238
+    },
+    {
+      "phrase": "ozon new",
+      "count": 1238
+    },
+    {
+      "phrase": "первый заказ ozon селект",
+      "count": 1237
+    },
+    {
+      "phrase": "найти ближайший ozon",
+      "count": 1237
+    },
+    {
+      "phrase": "магазин ozon официальный сайт каталог",
+      "count": 1236
+    },
+    {
+      "phrase": "точки ozon",
+      "count": 1235
+    },
+    {
+      "phrase": "https www ozon ru cart",
+      "count": 1234
+    },
+    {
+      "phrase": "ozon ru интернет магазин товаров",
+      "count": 1234
+    },
+    {
+      "phrase": "ozon акции цена",
+      "count": 1232
+    },
+    {
+      "phrase": "как использовать баллы ozon",
+      "count": 1230
+    },
+    {
+      "phrase": "регистрация ип для пункта выдачи ozon",
+      "count": 1229
+    },
+    {
+      "phrase": "характеристика ozon",
+      "count": 1226
+    },
+    {
+      "phrase": "оплата заказа на ozon",
+      "count": 1226
+    },
+    {
+      "phrase": "отзывы ozon москва",
+      "count": 1225
+    },
+    {
+      "phrase": "ozon пример",
+      "count": 1224
+    },
+    {
+      "phrase": "распродажа на ozon",
+      "count": 1222
+    },
+    {
+      "phrase": "ozon карта отзывы",
+      "count": 1222
+    },
+    {
+      "phrase": "https www ozon seller",
+      "count": 1222
+    },
+    {
+      "phrase": "ozon мили",
+      "count": 1219
+    },
+    {
+      "phrase": "интернет магазин ozon официальный сайт каталог",
+      "count": 1219
+    },
+    {
+      "phrase": "цена яндекс маркета на ozon",
+      "count": 1218
+    },
+    {
+      "phrase": "ozon ru личный кабинет вход",
+      "count": 1218
+    },
+    {
+      "phrase": "скидки на ozon со скидкой",
+      "count": 1217
+    },
+    {
+      "phrase": "ozon job отзывы",
+      "count": 1215
+    },
+    {
+      "phrase": "голубой ozon",
+      "count": 1208
+    },
+    {
+      "phrase": "работает ли ozon",
+      "count": 1207
+    },
+    {
+      "phrase": "ozon ru каталог товаров",
+      "count": 1206
+    },
+    {
+      "phrase": "ozon type c",
+      "count": 1204
+    },
+    {
+      "phrase": "меры поддержки по основанию wb ozon продавцы",
+      "count": 1204
+    },
+    {
+      "phrase": "специалист ozon",
+      "count": 1203
+    },
+    {
+      "phrase": "ozon 40 ru",
+      "count": 1203
+    },
+    {
+      "phrase": "ozon тренды pro",
+      "count": 1202
+    },
+    {
+      "phrase": "ozon пол",
+      "count": 1201
+    },
+    {
+      "phrase": "ozon банк онлайн",
+      "count": 1200
+    },
+    {
+      "phrase": "ozon черная пятница",
+      "count": 1200
+    },
+    {
+      "phrase": "ozon баланс средств",
+      "count": 1200
+    },
+    {
+      "phrase": "купить ozon с доставкой",
+      "count": 1199
+    },
+    {
+      "phrase": "https www ozon ru seller",
+      "count": 1199
+    },
+    {
+      "phrase": "программа лояльности ozon",
+      "count": 1198
+    },
+    {
+      "phrase": "ozon где склады",
+      "count": 1197
+    },
+    {
+      "phrase": "ozon check",
+      "count": 1193
+    },
+    {
+      "phrase": "ozon доставка приложение",
+      "count": 1189
+    },
+    {
+      "phrase": "цены в магазине ozon",
+      "count": 1189
+    },
+    {
+      "phrase": "ozon ml",
+      "count": 1187
+    },
+    {
+      "phrase": "перевести деньги на ozon",
+      "count": 1187
+    },
+    {
+      "phrase": "ozon блокировка",
+      "count": 1186
+    },
+    {
+      "phrase": "магазин ozon купить",
+      "count": 1186
+    },
+    {
+      "phrase": "ozon избранное",
+      "count": 1185
+    },
+    {
+      "phrase": "как перевести ozon",
+      "count": 1184
+    },
+    {
+      "phrase": "ozon краски",
+      "count": 1181
+    },
+    {
+      "phrase": "ozon киров",
+      "count": 1176
+    },
+    {
+      "phrase": "ozon центральная ул",
+      "count": 1175
+    },
+    {
+      "phrase": "docs ozon",
+      "count": 1174
+    },
+    {
+      "phrase": "ozon гагарина",
+      "count": 1171
+    },
+    {
+      "phrase": "pvz map ozon",
+      "count": 1171
+    },
+    {
+      "phrase": "ozon модуль",
+      "count": 1171
+    },
+    {
+      "phrase": "ozon красноярск",
+      "count": 1170
+    },
+    {
+      "phrase": "ozon ru n",
+      "count": 1169
+    },
+    {
+      "phrase": "ozon микрофон",
+      "count": 1168
+    },
+    {
+      "phrase": "промокод ozon на любой заказ",
+      "count": 1167
+    },
+    {
+      "phrase": "ozon start",
+      "count": 1164
+    },
+    {
+      "phrase": "lego ozon",
+      "count": 1162
+    },
+    {
+      "phrase": "seller ozon ru личный",
+      "count": 1160
+    },
+    {
+      "phrase": "ozon активация карты",
+      "count": 1157
+    },
+    {
+      "phrase": "скачать песню ozon",
+      "count": 1156
+    },
+    {
+      "phrase": "h ozon ru",
+      "count": 1156
+    },
+    {
+      "phrase": "отслеживание цен на ozon",
+      "count": 1155
+    },
+    {
+      "phrase": "www m ozon ru",
+      "count": 1150
+    },
+    {
+      "phrase": "ozon business",
+      "count": 1149
+    },
+    {
+      "phrase": "ozon ru web",
+      "count": 1148
+    },
+    {
+      "phrase": "ozon руки",
+      "count": 1148
+    },
+    {
+      "phrase": "ozon premium что дает",
+      "count": 1147
+    },
+    {
+      "phrase": "размещение ozon",
+      "count": 1147
+    },
+    {
+      "phrase": "продвижение карточек ozon",
+      "count": 1144
+    },
+    {
+      "phrase": "создание карточки для ozon",
+      "count": 1143
+    },
+    {
+      "phrase": "оформление возврата на ozon",
+      "count": 1142
+    },
+    {
+      "phrase": "ozon карта скидки",
+      "count": 1140
+    },
+    {
+      "phrase": "как оформить заказ на ozon",
+      "count": 1140
+    },
+    {
+      "phrase": "ozon дочерние компании",
+      "count": 1139
+    },
+    {
+      "phrase": "ozon шины",
+      "count": 1138
+    },
+    {
+      "phrase": "ozon карта лимиты",
+      "count": 1136
+    },
+    {
+      "phrase": "ozon банк реквизиты",
+      "count": 1135
+    },
+    {
+      "phrase": "help ozon ru",
+      "count": 1133
+    },
+    {
+      "phrase": "ozon реферальный",
+      "count": 1130
+    },
+    {
+      "phrase": "услуги по продвижению на ozon",
+      "count": 1128
+    },
+    {
+      "phrase": "ozon втб",
+      "count": 1127
+    },
+    {
+      "phrase": "регистрация продавца на ozon",
+      "count": 1127
+    },
+    {
+      "phrase": "ozon 46",
+      "count": 1123
+    },
+    {
+      "phrase": "ps5 ozon",
+      "count": 1122
+    },
+    {
+      "phrase": "акции и распродажи ozon",
+      "count": 1121
+    },
+    {
+      "phrase": "промокоды ozon декабрь 2026",
+      "count": 1120
+    },
+    {
+      "phrase": "core ozon",
+      "count": 1120
+    },
+    {
+      "phrase": "кроссовки на ozon",
+      "count": 1119
+    },
+    {
+      "phrase": "этикетки для ozon",
+      "count": 1119
+    },
+    {
+      "phrase": "промокоды ozon на косметику",
+      "count": 1119
+    },
+    {
+      "phrase": "преимущества ozon",
+      "count": 1116
+    },
+    {
+      "phrase": "ozon com ru",
+      "count": 1115
+    },
+    {
+      "phrase": "ozon ии",
+      "count": 1114
+    },
+    {
+      "phrase": "сеть ozon",
+      "count": 1112
+    },
+    {
+      "phrase": "запуск ozon",
+      "count": 1112
+    },
+    {
+      "phrase": "ozon налоговая",
+      "count": 1112
+    },
+    {
+      "phrase": "скачать ozon приложение бесплатно",
+      "count": 1111
+    },
+    {
+      "phrase": "ozon часы работы",
+      "count": 1110
+    },
+    {
+      "phrase": "как привязать ozon",
+      "count": 1109
+    },
+    {
+      "phrase": "как написать в ozon",
+      "count": 1109
+    },
+    {
+      "phrase": "ozon job поддержка",
+      "count": 1108
+    },
+    {
+      "phrase": "https www m ozon ru",
+      "count": 1108
+    },
+    {
+      "phrase": "приложение ozon посылка",
+      "count": 1107
+    },
+    {
+      "phrase": "https ozon onelink",
+      "count": 1106
+    },
+    {
+      "phrase": "маркетплейс товаров на ozon",
+      "count": 1106
+    },
+    {
+      "phrase": "ozon банк рассрочка",
+      "count": 1105
+    },
+    {
+      "phrase": "карта выдачи ozon",
+      "count": 1105
+    },
+    {
+      "phrase": "ozon отправление",
+      "count": 1104
+    },
+    {
+      "phrase": "ozon карту перевести",
+      "count": 1104
+    },
+    {
+      "phrase": "ozon z",
+      "count": 1104
+    },
+    {
+      "phrase": "купить через ozon",
+      "count": 1103
+    },
+    {
+      "phrase": "отзыв ozon ru",
+      "count": 1103
+    },
+    {
+      "phrase": "актуальные цены на ozon",
+      "count": 1102
+    },
+    {
+      "phrase": "staff ozon ru личный кабинет",
+      "count": 1102
+    },
+    {
+      "phrase": "ozon ru дом",
+      "count": 1101
+    },
+    {
+      "phrase": "мебель на ozon",
+      "count": 1097
+    },
+    {
+      "phrase": "магазин ozon ru каталог товаров",
+      "count": 1095
+    },
+    {
+      "phrase": "перевод с ozon на карту",
+      "count": 1093
+    },
+    {
+      "phrase": "купить промокод на ozon",
+      "count": 1093
+    },
+    {
+      "phrase": "ozon global www ozon ru",
+      "count": 1092
+    },
+    {
+      "phrase": "ozon ru открыть",
+      "count": 1092
+    },
+    {
+      "phrase": "ozon ru интернет магазин каталог товаров",
+      "count": 1092
+    },
+    {
+      "phrase": "включи ozon",
+      "count": 1090
+    },
+    {
+      "phrase": "ozon товары одежда",
+      "count": 1089
+    },
+    {
+      "phrase": "ozon омск",
+      "count": 1089
+    },
+    {
+      "phrase": "ozon производство",
+      "count": 1088
+    },
+    {
+      "phrase": "кухни на ozon",
+      "count": 1088
+    },
+    {
+      "phrase": "промокоды ozon на декабрь",
+      "count": 1088
+    },
+    {
+      "phrase": "источник ozon",
+      "count": 1087
+    },
+    {
+      "phrase": "ja8jc9a ozon",
+      "count": 1087
+    },
+    {
+      "phrase": "16 pro ozon",
+      "count": 1086
+    },
+    {
+      "phrase": "льготный период ozon",
+      "count": 1086
+    },
+    {
+      "phrase": "ozon турбо пвз",
+      "count": 1086
+    },
+    {
+      "phrase": "жалоба в роспотребнадзор на ozon",
+      "count": 1084
+    },
+    {
+      "phrase": "ozon московская область",
+      "count": 1084
+    },
+    {
+      "phrase": "ozon холдинг",
+      "count": 1083
+    },
+    {
+      "phrase": "ozon ru 18",
+      "count": 1083
+    },
+    {
+      "phrase": "ozon постельное",
+      "count": 1081
+    },
+    {
+      "phrase": "ozon окно",
+      "count": 1080
+    },
+    {
+      "phrase": "найти ближайший пункт ozon",
+      "count": 1079
+    },
+    {
+      "phrase": "ozon фармацевтика и ozon что общего",
+      "count": 1078
+    },
+    {
+      "phrase": "агрегаторы промокодов ozon",
+      "count": 1078
+    },
+    {
+      "phrase": "поиск цен на ozon",
+      "count": 1077
+    },
+    {
+      "phrase": "ozon ru ноутбуке",
+      "count": 1076
+    },
+    {
+      "phrase": "ozon ставка",
+      "count": 1074
+    },
+    {
+      "phrase": "ооо ozon холдинг",
+      "count": 1072
+    },
+    {
+      "phrase": "вознаграждение ozon",
+      "count": 1071
+    },
+    {
+      "phrase": "ozon браузер",
+      "count": 1071
+    },
+    {
+      "phrase": "ozon цветы",
+      "count": 1071
+    },
+    {
+      "phrase": "как в ozon сделать",
+      "count": 1070
+    },
+    {
+      "phrase": "ozon бесплатная доставка",
+      "count": 1070
+    },
+    {
+      "phrase": "возврат денег на ozon",
+      "count": 1069
+    },
+    {
+      "phrase": "main ozon",
+      "count": 1068
+    },
+    {
+      "phrase": "ozon последняя",
+      "count": 1068
+    },
+    {
+      "phrase": "ozon через яндекс",
+      "count": 1067
+    },
+    {
+      "phrase": "ozon 01",
+      "count": 1067
+    },
+    {
+      "phrase": "ozon seller работа",
+      "count": 1066
+    },
+    {
+      "phrase": "сбер ozon",
+      "count": 1066
+    },
+    {
+      "phrase": "права озон ozon",
+      "count": 1065
+    },
+    {
+      "phrase": "артикул товара на ozon",
+      "count": 1065
+    },
+    {
+      "phrase": "пароли ozon",
+      "count": 1064
+    },
+    {
+      "phrase": "ozon карта номер",
+      "count": 1061
+    },
+    {
+      "phrase": "ozon магазин распродажа",
+      "count": 1059
+    },
+    {
+      "phrase": "ozon страны",
+      "count": 1059
+    },
+    {
+      "phrase": "ozon se",
+      "count": 1058
+    },
+    {
+      "phrase": "ozon выбор",
+      "count": 1058
+    },
+    {
+      "phrase": "ozon доставка отзывы",
+      "count": 1057
+    },
+    {
+      "phrase": "ozon логотип",
+      "count": 1057
+    },
+    {
+      "phrase": "ozon garsas скачать",
+      "count": 1056
+    },
+    {
+      "phrase": "ozon колесо",
+      "count": 1055
+    },
+    {
+      "phrase": "ozon 4k",
+      "count": 1053
+    },
+    {
+      "phrase": "ozon вконтакте",
+      "count": 1053
+    },
+    {
+      "phrase": "ozon тюмень",
+      "count": 1051
+    },
+    {
+      "phrase": "bluetooth ozon ru",
+      "count": 1051
+    },
+    {
+      "phrase": "ozon ru номер",
+      "count": 1049
+    },
+    {
+      "phrase": "ozon ящик",
+      "count": 1048
+    },
+    {
+      "phrase": "ozon avito",
+      "count": 1046
+    },
+    {
+      "phrase": "ozon доставка курьером",
+      "count": 1046
+    },
+    {
+      "phrase": "ozon доставка для бизнеса",
+      "count": 1045
+    },
+    {
+      "phrase": "ozon сколько зарабатывают",
+      "count": 1045
+    },
+    {
+      "phrase": "ozon start ru",
+      "count": 1044
+    },
+    {
+      "phrase": "ozon каталог товаров официальный сайт",
+      "count": 1044
+    },
+    {
+      "phrase": "ozon 99",
+      "count": 1044
+    },
+    {
+      "phrase": "открыть карту ozon банка",
+      "count": 1044
+    },
+    {
+      "phrase": "самый дешевый на ozon",
+      "count": 1043
+    },
+    {
+      "phrase": "оформление карты ozon банка",
+      "count": 1042
+    },
+    {
+      "phrase": "ozon подделка",
+      "count": 1042
+    },
+    {
+      "phrase": "ozon ru xiaomi",
+      "count": 1041
+    },
+    {
+      "phrase": "ozon интернет магазин официальный каталог товаров",
+      "count": 1040
+    },
+    {
+      "phrase": "ozon seller личный вход",
+      "count": 1037
+    },
+    {
+      "phrase": "ozon ru личный кабинет войти",
+      "count": 1036
+    },
+    {
+      "phrase": "https www ozon ru search text",
+      "count": 1036
+    },
+    {
+      "phrase": "ozon айфоны",
+      "count": 1036
+    },
+    {
+      "phrase": "ozon пушкина",
+      "count": 1036
+    },
+    {
+      "phrase": "ozon playstation",
+      "count": 1034
+    },
+    {
+      "phrase": "ozon следующий",
+      "count": 1034
+    },
+    {
+      "phrase": "ozon chat",
+      "count": 1033
+    },
+    {
+      "phrase": "партнерские программы ozon",
+      "count": 1033
+    },
+    {
+      "phrase": "ozon банк снятие наличных",
+      "count": 1032
+    },
+    {
+      "phrase": "найти ближайший пункт выдачи ozon",
+      "count": 1029
+    },
+    {
+      "phrase": "шампунь ozon",
+      "count": 1028
+    },
+    {
+      "phrase": "39 ozon",
+      "count": 1025
+    },
+    {
+      "phrase": "ozon интернет заказ",
+      "count": 1025
+    },
+    {
+      "phrase": "ozon волгоград",
+      "count": 1023
+    },
+    {
+      "phrase": "www ozon сайт",
+      "count": 1022
+    },
+    {
+      "phrase": "приложение ozon для отслеживания заказа",
+      "count": 1022
+    },
+    {
+      "phrase": "https ozon fintech",
+      "count": 1021
+    },
+    {
+      "phrase": "ozon org",
+      "count": 1021
+    },
+    {
+      "phrase": "seller ozon ru личный кабинет",
+      "count": 1020
+    },
+    {
+      "phrase": "ozon крым",
+      "count": 1019
+    },
+    {
+      "phrase": "ozon карта цена",
+      "count": 1019
+    },
+    {
+      "phrase": "ozon ндс",
+      "count": 1019
+    },
+    {
+      "phrase": "ozon челябинск",
+      "count": 1018
+    },
+    {
+      "phrase": "https ozon ru fintech",
+      "count": 1018
+    },
+    {
+      "phrase": "ozon казань",
+      "count": 1017
+    },
+    {
+      "phrase": "сайт www ozon ru",
+      "count": 1017
+    },
+    {
+      "phrase": "ozon банк номер телефона",
+      "count": 1016
+    },
+    {
+      "phrase": "скачать ozon nuor",
+      "count": 1014
+    },
+    {
+      "phrase": "найти приложение ozon",
+      "count": 1014
+    },
+    {
+      "phrase": "ozon profit отзывы",
+      "count": 1013
+    },
+    {
+      "phrase": "ozon вк",
+      "count": 1012
+    },
+    {
+      "phrase": "карта пунктов выдачи ozon",
+      "count": 1011
+    },
+    {
+      "phrase": "ozon ru маркет",
+      "count": 1011
+    },
+    {
+      "phrase": "ozon y",
+      "count": 1011
+    },
+    {
+      "phrase": "юрист по возврату на ozon",
+      "count": 1009
+    },
+    {
+      "phrase": "ozon доставка пвз",
+      "count": 1009
+    },
+    {
+      "phrase": "снятие наличных с карты ozon",
+      "count": 1008
+    },
+    {
+      "phrase": "ozon бронирование",
+      "count": 1006
+    },
+    {
+      "phrase": "карта банкоматов ozon банка",
+      "count": 1006
+    },
+    {
+      "phrase": "гирлянда на ozon",
+      "count": 1006
+    },
+    {
+      "phrase": "компания ozon отзывы",
+      "count": 1006
+    },
+    {
+      "phrase": "числа ozon",
+      "count": 1005
+    },
+    {
+      "phrase": "ozon ryzen",
+      "count": 1003
+    },
+    {
+      "phrase": "мобильное приложение ozon",
+      "count": 1002
+    },
+    {
+      "phrase": "продажа ozon ru",
+      "count": 1001
+    },
+    {
+      "phrase": "промокоды ozon fresh на заказ",
+      "count": 999
+    },
+    {
+      "phrase": "обновления ozon",
+      "count": 998
+    },
+    {
+      "phrase": "ооо ozon банк",
+      "count": 998
+    },
+    {
+      "phrase": "ozon доставка в пункт выдачи",
+      "count": 996
+    },
+    {
+      "phrase": "wildberries ozon 3",
+      "count": 996
+    },
+    {
+      "phrase": "turbo pvz ozon orders",
+      "count": 996
+    },
+    {
+      "phrase": "ozon games",
+      "count": 996
+    },
+    {
+      "phrase": "ozon gaming",
+      "count": 996
+    },
+    {
+      "phrase": "условия кредитной карты ozon",
+      "count": 996
+    },
+    {
+      "phrase": "ozon уфа",
+      "count": 995
+    },
+    {
+      "phrase": "ozon fresh продукты",
+      "count": 994
+    },
+    {
+      "phrase": "ozon ru выбирайте",
+      "count": 994
+    },
+    {
+      "phrase": "ozon связь",
+      "count": 991
+    },
+    {
+      "phrase": "регистрация ип на ozon",
+      "count": 991
+    },
+    {
+      "phrase": "ozon поставщикам",
+      "count": 990
+    },
+    {
+      "phrase": "адреса складов ozon",
+      "count": 990
+    },
+    {
+      "phrase": "nuor garsas ozon скачать",
+      "count": 990
+    },
+    {
+      "phrase": "www ozon id",
+      "count": 988
+    },
+    {
+      "phrase": "ip ozon",
+      "count": 988
+    },
+    {
+      "phrase": "ozon октябрь",
+      "count": 988
+    },
+    {
+      "phrase": "тсд ozon",
+      "count": 988
+    },
+    {
+      "phrase": "работа в ozon job",
+      "count": 988
+    },
+    {
+      "phrase": "ozon cd",
+      "count": 987
+    },
+    {
+      "phrase": "ozon f",
+      "count": 986
+    },
+    {
+      "phrase": "ozon карта онлайн",
+      "count": 986
+    },
+    {
+      "phrase": "тарифы ozon для продавцов",
+      "count": 985
+    },
+    {
+      "phrase": "ozon hd",
+      "count": 984
+    },
+    {
+      "phrase": "магазин ozon официальный сайт каталог товаров",
+      "count": 984
+    },
+    {
+      "phrase": "ozon насос",
+      "count": 983
+    },
+    {
+      "phrase": "диски на ozon",
+      "count": 983
+    },
+    {
+      "phrase": "сайт ozon интернет магазин каталог товаров",
+      "count": 982
+    },
+    {
+      "phrase": "www ozon ru ozon id",
+      "count": 982
+    },
+    {
+      "phrase": "ozon хабаровск",
+      "count": 982
+    },
+    {
+      "phrase": "торговля на ozon",
+      "count": 982
+    },
+    {
+      "phrase": "ozon планы",
+      "count": 981
+    },
+    {
+      "phrase": "газель ozon",
+      "count": 980
+    },
+    {
+      "phrase": "www ozon ru официальный",
+      "count": 980
+    },
+    {
+      "phrase": "ozon инн",
+      "count": 980
+    },
+    {
+      "phrase": "ozon номер отслеживания",
+      "count": 979
+    },
+    {
+      "phrase": "украшения ozon",
+      "count": 979
+    },
+    {
+      "phrase": "коробка для посылки ozon",
+      "count": 979
+    },
+    {
+      "phrase": "o ozon",
+      "count": 979
+    },
+    {
+      "phrase": "ozon таможня",
+      "count": 978
+    },
+    {
+      "phrase": "ozon бокс",
+      "count": 978
+    },
+    {
+      "phrase": "ozon со скольки",
+      "count": 977
+    },
+    {
+      "phrase": "ozon интернет магазин официальный сайт каталог товаров",
+      "count": 977
+    },
+    {
+      "phrase": "ozon выигрыши",
+      "count": 976
+    },
+    {
+      "phrase": "промокод ozon fresh первый",
+      "count": 976
+    },
+    {
+      "phrase": "turbo ozon ru orders",
+      "count": 976
+    },
+    {
+      "phrase": "ozon квартиры",
+      "count": 975
+    },
+    {
+      "phrase": "ozon 24 ru",
+      "count": 974
+    },
+    {
+      "phrase": "как выйти из ozon",
+      "count": 974
+    },
+    {
+      "phrase": "код ozon ru",
+      "count": 973
+    },
+    {
+      "phrase": "ozon gta",
+      "count": 970
+    },
+    {
+      "phrase": "ozon 54",
+      "count": 970
+    },
+    {
+      "phrase": "ozon select первый заказ",
+      "count": 969
+    },
+    {
+      "phrase": "работа курьером в ozon",
+      "count": 968
+    },
+    {
+      "phrase": "ozon рыбалка",
+      "count": 964
+    },
+    {
+      "phrase": "подключение к ozon",
+      "count": 964
+    },
+    {
+      "phrase": "ozon зон зон",
+      "count": 964
+    },
+    {
+      "phrase": "https ozon onelink me",
+      "count": 963
+    },
+    {
+      "phrase": "ozon вакансии удаленно",
+      "count": 962
+    },
+    {
+      "phrase": "ozon открыть пвз",
+      "count": 960
+    },
+    {
+      "phrase": "мне нужен ozon",
+      "count": 958
+    },
+    {
+      "phrase": "ozon экспресс",
+      "count": 957
+    },
+    {
+      "phrase": "лампы на ozon",
+      "count": 956
+    },
+    {
+      "phrase": "ozon аксессуары",
+      "count": 954
+    },
+    {
+      "phrase": "скидки на ozon 2026",
+      "count": 954
+    },
+    {
+      "phrase": "склады ozon fresh",
+      "count": 951
+    },
+    {
+      "phrase": "возврат ozon отзывы",
+      "count": 950
+    },
+    {
+      "phrase": "выкупы ozon",
+      "count": 949
+    },
+    {
+      "phrase": "контакты поддержки ozon",
+      "count": 947
+    },
+    {
+      "phrase": "ozon управление заказами",
+      "count": 946
+    },
+    {
+      "phrase": "скидки на ozon селект",
+      "count": 946
+    },
+    {
+      "phrase": "ozon замок",
+      "count": 945
+    },
+    {
+      "phrase": "ozon система управления",
+      "count": 944
+    },
+    {
+      "phrase": "купить набор на ozon",
+      "count": 943
+    },
+    {
+      "phrase": "https www ozon id",
+      "count": 943
+    },
+    {
+      "phrase": "услуги доставки ozon",
+      "count": 941
+    },
+    {
+      "phrase": "turbo pvz ozon ru orders",
+      "count": 940
+    },
+    {
+      "phrase": "api seller ozon ru",
+      "count": 940
+    },
+    {
+      "phrase": "ozon ярославль",
+      "count": 939
+    },
+    {
+      "phrase": "https www ozon ru ozon id",
+      "count": 939
+    },
+    {
+      "phrase": "ozon ленинградская",
+      "count": 938
+    },
+    {
+      "phrase": "базы ozon",
+      "count": 937
+    },
+    {
+      "phrase": "получение ozon карты",
+      "count": 937
+    },
+    {
+      "phrase": "https www ozon ru cart share",
+      "count": 937
+    },
+    {
+      "phrase": "как отследить посылку ozon",
+      "count": 935
+    },
+    {
+      "phrase": "ozon банк доставка",
+      "count": 935
+    },
+    {
+      "phrase": "ozon fresh вакансии",
+      "count": 933
+    },
+    {
+      "phrase": "ozon личный кабинет по номеру телефона",
+      "count": 933
+    },
+    {
+      "phrase": "адрес ozon ru",
+      "count": 931
+    },
+    {
+      "phrase": "ozon курьер вакансии",
+      "count": 931
+    },
+    {
+      "phrase": "постоплата на ozon",
+      "count": 930
+    },
+    {
+      "phrase": "ozon класс",
+      "count": 930
+    },
+    {
+      "phrase": "ozon wifi",
+      "count": 927
+    },
+    {
+      "phrase": "яндекс ozon ru маркет",
+      "count": 927
+    },
+    {
+      "phrase": "ozon интернет банк",
+      "count": 926
+    },
+    {
+      "phrase": "ozon банк звезды",
+      "count": 925
+    },
+    {
+      "phrase": "ozon tv",
+      "count": 924
+    },
+    {
+      "phrase": "духи на ozon",
+      "count": 923
+    },
+    {
+      "phrase": "ozon н",
+      "count": 923
+    },
+    {
+      "phrase": "amd ozon",
+      "count": 923
+    },
+    {
+      "phrase": "ozon доставка отслеживание",
+      "count": 922
+    },
+    {
+      "phrase": "бумага ozon",
+      "count": 922
+    },
+    {
+      "phrase": "доставка fbo ozon",
+      "count": 921
+    },
+    {
+      "phrase": "docs ozon ru",
+      "count": 921
+    },
+    {
+      "phrase": "адаптер ozon",
+      "count": 921
+    },
+    {
+      "phrase": "со склада ozon",
+      "count": 920
+    },
+    {
+      "phrase": "ozon объявления",
+      "count": 920
+    },
+    {
+      "phrase": "ozon air",
+      "count": 919
+    },
+    {
+      "phrase": "ozon банк расчетный счет",
+      "count": 918
+    },
+    {
+      "phrase": "новогодние подарки ozon",
+      "count": 918
+    },
+    {
+      "phrase": "www ozon ru product komplekt",
+      "count": 917
+    },
+    {
+      "phrase": "проверка акций ozon",
+      "count": 917
+    },
+    {
+      "phrase": "usb c ozon",
+      "count": 915
+    },
+    {
+      "phrase": "женщина ozon",
+      "count": 915
+    },
+    {
+      "phrase": "как заработать на ozon",
+      "count": 913
+    },
+    {
+      "phrase": "ozon работа удаленно",
+      "count": 913
+    },
+    {
+      "phrase": "ооо ozon отзывы",
+      "count": 913
+    },
+    {
+      "phrase": "кредит в ozon банке",
+      "count": 913
+    },
+    {
+      "phrase": "ozon юбилейный",
+      "count": 912
+    },
+    {
+      "phrase": "ozon капсулы",
+      "count": 912
+    },
+    {
+      "phrase": "бухгалтер ozon",
+      "count": 911
+    },
+    {
+      "phrase": "ozon ai",
+      "count": 911
+    },
+    {
+      "phrase": "ozon пункты выдачи график",
+      "count": 911
+    },
+    {
+      "phrase": "xbox ozon",
+      "count": 909
+    },
+    {
+      "phrase": "шаблоны карточек для ozon",
+      "count": 908
+    },
+    {
+      "phrase": "ванная ozon",
+      "count": 908
+    },
+    {
+      "phrase": "ozon для мальчиков",
+      "count": 908
+    },
+    {
+      "phrase": "ozon по телефону войти",
+      "count": 907
+    },
+    {
+      "phrase": "ozon ru скидки",
+      "count": 906
+    },
+    {
+      "phrase": "ozon магазин москва",
+      "count": 905
+    },
+    {
+      "phrase": "фулфилмент центр ozon",
+      "count": 905
+    },
+    {
+      "phrase": "сопровождение ozon",
+      "count": 903
+    },
+    {
+      "phrase": "деталь ozon",
+      "count": 902
+    },
+    {
+      "phrase": "ozon е",
+      "count": 901
+    },
+    {
+      "phrase": "ozon express",
+      "count": 901
+    },
+    {
+      "phrase": "ozon доставка адреса",
+      "count": 900
+    },
+    {
+      "phrase": "ozon северный",
+      "count": 900
+    },
+    {
+      "phrase": "ozon рост",
+      "count": 900
+    },
+    {
+      "phrase": "ozon банк уровень счета",
+      "count": 898
+    },
+    {
+      "phrase": "как проверить заказ на ozon",
+      "count": 897
+    },
+    {
+      "phrase": "ozon не открывается",
+      "count": 896
+    },
+    {
+      "phrase": "url www ozon ru",
+      "count": 893
+    },
+    {
+      "phrase": "ozon можно ли вернуть",
+      "count": 891
+    },
+    {
+      "phrase": "url https www ozon ru",
+      "count": 891
+    },
+    {
+      "phrase": "ozon маркс",
+      "count": 891
+    },
+    {
+      "phrase": "ozon справка",
+      "count": 891
+    },
+    {
+      "phrase": "ozon банк процент",
+      "count": 890
+    },
+    {
+      "phrase": "банкоматы ozon банка без комиссии",
+      "count": 890
+    },
+    {
+      "phrase": "ozon ru игрушки",
+      "count": 890
+    },
+    {
+      "phrase": "ozon пермь",
+      "count": 890
+    },
+    {
+      "phrase": "ozon ru видео",
+      "count": 890
+    },
+    {
+      "phrase": "юрист по возврату товара на ozon",
+      "count": 889
+    },
+    {
+      "phrase": "ozon банк сбп",
+      "count": 889
+    },
+    {
+      "phrase": "ozon 1000 рублей",
+      "count": 889
+    },
+    {
+      "phrase": "ssd 512 ozon",
+      "count": 888
+    },
+    {
+      "phrase": "ozon арена",
+      "count": 888
+    },
+    {
+      "phrase": "цены на ozon на маркетплейсах",
+      "count": 887
+    },
+    {
+      "phrase": "доставка на склад ozon",
+      "count": 886
+    },
+    {
+      "phrase": "ozon карта способы оплаты",
+      "count": 886
+    },
+    {
+      "phrase": "ozon арест",
+      "count": 885
+    },
+    {
+      "phrase": "сайт продажи ozon",
+      "count": 885
+    },
+    {
+      "phrase": "заходи на ozon",
+      "count": 884
+    },
+    {
+      "phrase": "ozon график работы пунктов",
+      "count": 882
+    },
+    {
+      "phrase": "ozon bosch",
+      "count": 881
+    },
+    {
+      "phrase": "создание карточки товара на ozon",
+      "count": 880
+    },
+    {
+      "phrase": "ozon fresh промокод на первый заказ",
+      "count": 878
+    },
+    {
+      "phrase": "установка ozon",
+      "count": 878
+    },
+    {
+      "phrase": "привязка карты к ozon",
+      "count": 878
+    },
+    {
+      "phrase": "активация сертификатов ozon",
+      "count": 877
+    },
+    {
+      "phrase": "планшет на ozon",
+      "count": 877
+    },
+    {
+      "phrase": "ozon track tracking ozon ru",
+      "count": 876
+    },
+    {
+      "phrase": "track ozon ru",
+      "count": 876
+    },
+    {
+      "phrase": "tracking ozon ru",
+      "count": 876
+    },
+    {
+      "phrase": "ozon сортировка",
+      "count": 875
+    },
+    {
+      "phrase": "ozon госуслуги",
+      "count": 875
+    },
+    {
+      "phrase": "ozon 800",
+      "count": 874
+    },
+    {
+      "phrase": "ozon саратов",
+      "count": 874
+    },
+    {
+      "phrase": "ozon карта мир",
+      "count": 874
+    },
+    {
+      "phrase": "условия акции ozon",
+      "count": 872
+    },
+    {
+      "phrase": "ozon свет",
+      "count": 872
+    },
+    {
+      "phrase": "ozon кешбэк баллы",
+      "count": 872
+    },
+    {
+      "phrase": "ozon partners",
+      "count": 871
+    },
+    {
+      "phrase": "ozon лекарства",
+      "count": 871
+    },
+    {
+      "phrase": "отправка заказа ozon",
+      "count": 871
+    },
+    {
+      "phrase": "наличие в наличии на ozon",
+      "count": 868
+    },
+    {
+      "phrase": "ozon время работы",
+      "count": 868
+    },
+    {
+      "phrase": "ozon войти по номеру",
+      "count": 865
+    },
+    {
+      "phrase": "ozon id банк",
+      "count": 863
+    },
+    {
+      "phrase": "ozon маршал",
+      "count": 863
+    },
+    {
+      "phrase": "go ozon",
+      "count": 863
+    },
+    {
+      "phrase": "ozon код заказа",
+      "count": 862
+    },
+    {
+      "phrase": "войти в кабинет ozon",
+      "count": 860
+    },
+    {
+      "phrase": "ozon комсомольская",
+      "count": 860
+    },
+    {
+      "phrase": "формат ozon",
+      "count": 859
+    },
+    {
+      "phrase": "ozon ремонт",
+      "count": 859
+    },
+    {
+      "phrase": "ozon долги",
+      "count": 858
+    },
+    {
+      "phrase": "пункты ozon банк",
+      "count": 856
+    },
+    {
+      "phrase": "чай на ozon",
+      "count": 856
+    },
+    {
+      "phrase": "поставь ozon",
+      "count": 856
+    },
+    {
+      "phrase": "ozon обороты",
+      "count": 856
+    },
+    {
+      "phrase": "basic ozon",
+      "count": 855
+    },
+    {
+      "phrase": "промокоды на одежду ozon",
+      "count": 855
+    },
+    {
+      "phrase": "ozon войти в личный",
+      "count": 854
+    },
+    {
+      "phrase": "электронные сертификаты ozon",
+      "count": 854
+    },
+    {
+      "phrase": "www ozon ru h",
+      "count": 853
+    },
+    {
+      "phrase": "посуда ozon",
+      "count": 852
+    },
+    {
+      "phrase": "инструменты на ozon",
+      "count": 852
+    },
+    {
+      "phrase": "ozon посмотреть товары",
+      "count": 852
+    },
+    {
+      "phrase": "tms ozon",
+      "count": 851
+    },
+    {
+      "phrase": "ozon банк получите",
+      "count": 849
+    },
+    {
+      "phrase": "ozon автоматизация",
+      "count": 849
+    },
+    {
+      "phrase": "эдо для ozon",
+      "count": 848
+    },
+    {
+      "phrase": "ozon dvd",
+      "count": 848
+    },
+    {
+      "phrase": "ozon highlight",
+      "count": 846
+    },
+    {
+      "phrase": "ozon александров",
+      "count": 846
+    },
+    {
+      "phrase": "оплата заказа ozon картой",
+      "count": 845
+    },
+    {
+      "phrase": "проверка карточки ozon",
+      "count": 845
+    },
+    {
+      "phrase": "платежный стикер ozon",
+      "count": 843
+    },
+    {
+      "phrase": "ozon ru product 50",
+      "count": 843
+    },
+    {
+      "phrase": "ozon бот",
+      "count": 843
+    },
+    {
+      "phrase": "закрытие ozon",
+      "count": 842
+    },
+    {
+      "phrase": "пункт ozon приложение",
+      "count": 841
+    },
+    {
+      "phrase": "ozon фотографии",
+      "count": 840
+    },
+    {
+      "phrase": "ozon 5000",
+      "count": 840
+    },
+    {
+      "phrase": "ozon пункт склада",
+      "count": 839
+    },
+    {
+      "phrase": "ozon price",
+      "count": 839
+    },
+    {
+      "phrase": "ozon быстрая доставка",
+      "count": 839
+    },
+    {
+      "phrase": "подборки ozon",
+      "count": 838
+    },
+    {
+      "phrase": "ozon catalogs",
+      "count": 838
+    },
+    {
+      "phrase": "как получить баллы ozon",
+      "count": 836
+    },
+    {
+      "phrase": "ozon code",
+      "count": 836
+    },
+    {
+      "phrase": "ozon onelink me snmz",
+      "count": 836
+    },
+    {
+      "phrase": "ozon md",
+      "count": 835
+    },
+    {
+      "phrase": "ozon ru приложение",
+      "count": 835
+    },
+    {
+      "phrase": "билеты на ozon travel",
+      "count": 833
+    },
+    {
+      "phrase": "пробный период ozon",
+      "count": 833
+    },
+    {
+      "phrase": "заказать ozon банк",
+      "count": 833
+    },
+    {
+      "phrase": "bank ozon ru",
+      "count": 833
+    },
+    {
+      "phrase": "ozon мышь",
+      "count": 832
+    },
+    {
+      "phrase": "ozon 3000",
+      "count": 831
+    },
+    {
+      "phrase": "ozon ru почта",
+      "count": 830
+    },
+    {
+      "phrase": "график работы выдачи ozon",
+      "count": 830
+    },
+    {
+      "phrase": "ozon карла маркса",
+      "count": 829
+    },
+    {
+      "phrase": "ozon seller аналитика",
+      "count": 826
+    },
+    {
+      "phrase": "график работы пункта выдачи ozon",
+      "count": 826
+    },
+    {
+      "phrase": "ozon батарейки",
+      "count": 825
+    },
+    {
+      "phrase": "ozon watch",
+      "count": 824
+    },
+    {
+      "phrase": "ozon теле",
+      "count": 823
+    },
+    {
+      "phrase": "ozon ru москва",
+      "count": 822
+    },
+    {
+      "phrase": "ozon казахстан",
+      "count": 822
+    },
+    {
+      "phrase": "ozon ru игра",
+      "count": 822
+    },
+    {
+      "phrase": "ozon ps",
+      "count": 821
+    },
+    {
+      "phrase": "коляска ozon",
+      "count": 821
+    },
+    {
+      "phrase": "ozon 1а",
+      "count": 820
+    },
+    {
+      "phrase": "система управления заказами ozon",
+      "count": 820
+    },
+    {
+      "phrase": "ozon банк клиент",
+      "count": 820
+    },
+    {
+      "phrase": "ozon картины",
+      "count": 818
+    },
+    {
+      "phrase": "как связаться с поддержкой ozon",
+      "count": 818
+    },
+    {
+      "phrase": "аналитика wildberries и ozon",
+      "count": 818
+    },
+    {
+      "phrase": "оплата товаров на ozon",
+      "count": 816
+    },
+    {
+      "phrase": "ozon ru highlight",
+      "count": 816
+    },
+    {
+      "phrase": "ozon светлый",
+      "count": 815
+    },
+    {
+      "phrase": "ozon ru fintech activate cart",
+      "count": 814
+    },
+    {
+      "phrase": "брюки на ozon",
+      "count": 813
+    },
+    {
+      "phrase": "магнитная ozon",
+      "count": 812
+    },
+    {
+      "phrase": "стикер ozon банка",
+      "count": 812
+    },
+    {
+      "phrase": "скидки на одежду ozon",
+      "count": 812
+    },
+    {
+      "phrase": "товары ozon fresh",
+      "count": 811
+    },
+    {
+      "phrase": "ozon склад отзывы",
+      "count": 810
+    },
+    {
+      "phrase": "услуги ozon банка",
+      "count": 808
+    },
+    {
+      "phrase": "ozon ru промокод",
+      "count": 807
+    },
+    {
+      "phrase": "ozon банк вход",
+      "count": 807
+    },
+    {
+      "phrase": "ozon результаты",
+      "count": 806
+    },
+    {
+      "phrase": "рюкзак ozon",
+      "count": 806
+    },
+    {
+      "phrase": "job ozon ru",
+      "count": 806
+    },
+    {
+      "phrase": "ozon площадь",
+      "count": 805
+    },
+    {
+      "phrase": "ozon ru работа",
+      "count": 805
+    },
+    {
+      "phrase": "ozon 49",
+      "count": 805
+    },
+    {
+      "phrase": "наклейки на ozon",
+      "count": 803
+    },
+    {
+      "phrase": "покупки через ozon",
+      "count": 802
+    },
+    {
+      "phrase": "mixit ozon",
+      "count": 802
+    },
+    {
+      "phrase": "ozon прогноз",
+      "count": 802
+    },
+    {
+      "phrase": "настройка карточек ozon",
+      "count": 802
+    },
+    {
+      "phrase": "e ozon ru",
+      "count": 802
+    },
+    {
+      "phrase": "ozon личный кабинет войти по номеру",
+      "count": 801
+    },
+    {
+      "phrase": "проверка цен на ozon",
+      "count": 801
+    },
+    {
+      "phrase": "ozon уборка",
+      "count": 801
+    },
+    {
+      "phrase": "ozon ru 1000",
+      "count": 801
+    },
+    {
+      "phrase": "support ozon",
+      "count": 800
+    },
+    {
+      "phrase": "ручка на ozon",
+      "count": 800
+    },
+    {
+      "phrase": "как начать продавать на ozon",
+      "count": 799
+    },
+    {
+      "phrase": "realme ozon",
+      "count": 799
+    },
+    {
+      "phrase": "описание для ozon",
+      "count": 799
+    },
+    {
+      "phrase": "каталог цен ozon",
+      "count": 799
+    },
+    {
+      "phrase": "заявки на возврат ozon",
+      "count": 798
+    },
+    {
+      "phrase": "ozon горячий номер",
+      "count": 797
+    },
+    {
+      "phrase": "проблемы с ozon",
+      "count": 796
+    },
+    {
+      "phrase": "открытие счета в ozon",
+      "count": 796
+    },
+    {
+      "phrase": "ozon select промокод на первый",
+      "count": 796
+    },
+    {
+      "phrase": "ozon ru product 20",
+      "count": 796
+    },
+    {
+      "phrase": "какая комиссия ozon",
+      "count": 795
+    },
+    {
+      "phrase": "ozon контейнер",
+      "count": 795
+    },
+    {
+      "phrase": "нож на ozon",
+      "count": 795
+    },
+    {
+      "phrase": "оборудование для пункта ozon",
+      "count": 795
+    },
+    {
+      "phrase": "199 ozon",
+      "count": 795
+    },
+    {
+      "phrase": "баланс ozon карты",
+      "count": 794
+    },
+    {
+      "phrase": "кофе на ozon",
+      "count": 792
+    },
+    {
+      "phrase": "номер поддержки ozon",
+      "count": 792
+    },
+    {
+      "phrase": "se ozon ru",
+      "count": 791
+    },
+    {
+      "phrase": "eac ozon",
+      "count": 791
+    },
+    {
+      "phrase": "джинсы на ozon",
+      "count": 791
+    },
+    {
+      "phrase": "как оплатить ozon картой",
+      "count": 790
+    },
+    {
+      "phrase": "ozon job обучение",
+      "count": 790
+    },
+    {
+      "phrase": "ozon 51",
+      "count": 785
+    },
+    {
+      "phrase": "org ozon ru",
+      "count": 785
+    },
+    {
+      "phrase": "ozon еда",
+      "count": 779
+    },
+    {
+      "phrase": "отправка fbo ozon",
+      "count": 779
+    },
+    {
+      "phrase": "ozon склад работать",
+      "count": 778
+    },
+    {
+      "phrase": "ozon q",
+      "count": 778
+    },
+    {
+      "phrase": "ozon ru наушник",
+      "count": 777
+    },
+    {
+      "phrase": "ozon ru наушники",
+      "count": 777
+    },
+    {
+      "phrase": "установить приложение ozon",
+      "count": 777
+    },
+    {
+      "phrase": "ozon seller заказы",
+      "count": 777
+    },
+    {
+      "phrase": "ozon site",
+      "count": 776
+    },
+    {
+      "phrase": "ozon селект промокод на первый",
+      "count": 776
+    },
+    {
+      "phrase": "карта ozon finance",
+      "count": 775
+    },
+    {
+      "phrase": "промокод ozon новые",
+      "count": 775
+    },
+    {
+      "phrase": "ozon moskva",
+      "count": 774
+    },
+    {
+      "phrase": "ozon promo ru",
+      "count": 774
+    },
+    {
+      "phrase": "ozon ru россия",
+      "count": 773
+    },
+    {
+      "phrase": "ozon ситилинк",
+      "count": 773
+    },
+    {
+      "phrase": "ozon номер линии",
+      "count": 772
+    },
+    {
+      "phrase": "ozon ozon отличия",
+      "count": 772
+    },
+    {
+      "phrase": "ozon русском языке",
+      "count": 772
+    },
+    {
+      "phrase": "возвраты fbo ozon",
+      "count": 771
+    },
+    {
+      "phrase": "max max ru ozon",
+      "count": 771
+    },
+    {
+      "phrase": "ozon работа вакансии",
+      "count": 771
+    },
+    {
+      "phrase": "шапка на ozon",
+      "count": 768
+    },
+    {
+      "phrase": "как использовать промокод на ozon",
+      "count": 768
+    },
+    {
+      "phrase": "ozon войти по номеру телефона",
+      "count": 768
+    },
+    {
+      "phrase": "диван на ozon",
+      "count": 767
+    },
+    {
+      "phrase": "колонки на ozon",
+      "count": 766
+    },
+    {
+      "phrase": "ozon товары одежда билеты",
+      "count": 766
+    },
+    {
+      "phrase": "шторы на ozon",
+      "count": 766
+    },
+    {
+      "phrase": "ozon первомайская",
+      "count": 765
+    },
+    {
+      "phrase": "номер горячей линии ozon",
+      "count": 765
+    },
+    {
+      "phrase": "https ozon onelink me snmz",
+      "count": 765
+    },
+    {
+      "phrase": "электронная почта ozon",
+      "count": 764
+    },
+    {
+      "phrase": "ozon солнечная",
+      "count": 764
+    },
+    {
+      "phrase": "принтер для ozon",
+      "count": 764
+    },
+    {
+      "phrase": "сказать ozon",
+      "count": 762
+    },
+    {
+      "phrase": "ozon ru новосибирск",
+      "count": 761
+    },
+    {
+      "phrase": "кофемашина ozon",
+      "count": 760
+    },
+    {
+      "phrase": "wildberries ozon dns",
+      "count": 760
+    },
+    {
+      "phrase": "1с wildberries ozon",
+      "count": 758
+    },
+    {
+      "phrase": "ozon ru подробнее",
+      "count": 758
+    },
+    {
+      "phrase": "ozon сим",
+      "count": 757
+    },
+    {
+      "phrase": "как вернуть деньги на ozon",
+      "count": 757
+    },
+    {
+      "phrase": "упд ozon",
+      "count": 755
+    },
+    {
+      "phrase": "ozon новосибирск магазин",
+      "count": 755
+    },
+    {
+      "phrase": "обслуживание карты ozon",
+      "count": 754
+    },
+    {
+      "phrase": "подушки на ozon",
+      "count": 754
+    },
+    {
+      "phrase": "ozon ru модели",
+      "count": 753
+    },
+    {
+      "phrase": "weissgauff ozon",
+      "count": 752
+    },
+    {
+      "phrase": "таможенное оформление ozon",
+      "count": 752
+    },
+    {
+      "phrase": "оборудование для пункта выдачи ozon",
+      "count": 752
+    },
+    {
+      "phrase": "ozon seller вход в личный кабинет",
+      "count": 752
+    },
+    {
+      "phrase": "матрас на ozon",
+      "count": 751
+    },
+    {
+      "phrase": "ozon товары из китая",
+      "count": 751
+    },
+    {
+      "phrase": "фигурки на ozon",
+      "count": 750
+    },
+    {
+      "phrase": "ozon ru доставка",
+      "count": 749
+    },
+    {
+      "phrase": "ozon message",
+      "count": 749
+    },
+    {
+      "phrase": "ozon select промокод на первый заказ",
+      "count": 748
+    },
+    {
+      "phrase": "ozon рассрочка условия",
+      "count": 748
+    },
+    {
+      "phrase": "ozon скачать на андроид",
+      "count": 748
+    },
+    {
+      "phrase": "ozon в пути",
+      "count": 747
+    },
+    {
+      "phrase": "заказать через ozon",
+      "count": 747
+    },
+    {
+      "phrase": "ozon батареи",
+      "count": 746
+    },
+    {
+      "phrase": "ozon музыка",
+      "count": 746
+    },
+    {
+      "phrase": "ozon карта льготный период",
+      "count": 745
+    },
+    {
+      "phrase": "ozon банк отзывы дебетовые карты",
+      "count": 744
+    },
+    {
+      "phrase": "ozon деревья",
+      "count": 744
+    },
+    {
+      "phrase": "что означает ozon",
+      "count": 743
+    },
+    {
+      "phrase": "открыть магазин на ozon",
+      "count": 743
+    },
+    {
+      "phrase": "ozon nvidia",
+      "count": 742
+    },
+    {
+      "phrase": "проверка статуса ozon",
+      "count": 742
+    },
+    {
+      "phrase": "www ozon ru официальный сайт",
+      "count": 739
+    },
+    {
+      "phrase": "ozon провод",
+      "count": 738
+    },
+    {
+      "phrase": "ozon новосибирск интернет",
+      "count": 738
+    },
+    {
+      "phrase": "ozon трек отслеживание",
+      "count": 737
+    },
+    {
+      "phrase": "ozon ru телевизоры",
+      "count": 736
+    },
+    {
+      "phrase": "ozon сдэк",
+      "count": 736
+    },
+    {
+      "phrase": "ozon career",
+      "count": 736
+    },
+    {
+      "phrase": "w ozon ru",
+      "count": 736
+    },
+    {
+      "phrase": "ozon 53",
+      "count": 735
+    },
+    {
+      "phrase": "личный кабинет ozon войти по номеру телефона",
+      "count": 735
+    },
+    {
+      "phrase": "ozon ежедневный доход",
+      "count": 735
+    },
+    {
+      "phrase": "открой ozon товары",
+      "count": 734
+    },
+    {
+      "phrase": "ozon kz",
+      "count": 734
+    },
+    {
+      "phrase": "ozon ru автомобили",
+      "count": 733
+    },
+    {
+      "phrase": "ozon новосибирск интернет магазин",
+      "count": 733
+    },
+    {
+      "phrase": "ozon ru пылесосы",
+      "count": 733
+    },
+    {
+      "phrase": "ozon ru интернет магазин новосибирск",
+      "count": 731
+    },
+    {
+      "phrase": "ozon ru скачать",
+      "count": 731
+    },
+    {
+      "phrase": "зарплаты в ozon",
+      "count": 731
+    },
+    {
+      "phrase": "ozon рамка",
+      "count": 730
+    },
+    {
+      "phrase": "ozon интернет магазин wildberries",
+      "count": 730
+    },
+    {
+      "phrase": "продажи ozon и wildberries",
+      "count": 729
+    },
+    {
+      "phrase": "конфеты на ozon",
+      "count": 728
+    },
+    {
+      "phrase": "www ozon ru highlight",
+      "count": 728
+    },
+    {
+      "phrase": "сотрудник пункта ozon",
+      "count": 727
+    },
+    {
+      "phrase": "статистика ozon",
+      "count": 727
+    },
+    {
+      "phrase": "хранение товаров ozon",
+      "count": 727
+    },
+    {
+      "phrase": "ozon стена",
+      "count": 727
+    },
+    {
+      "phrase": "карточка ozon ru",
+      "count": 726
+    },
+    {
+      "phrase": "фулфилмент для ozon",
+      "count": 725
+    },
+    {
+      "phrase": "ozon ул мира",
+      "count": 725
+    },
+    {
+      "phrase": "ozon поезд",
+      "count": 725
+    },
+    {
+      "phrase": "как найти товар на ozon",
+      "count": 724
+    },
+    {
+      "phrase": "ozon ru new",
+      "count": 723
+    },
+    {
+      "phrase": "яндекс интернет ozon",
+      "count": 723
+    },
+    {
+      "phrase": "ozon банк телефон горячей",
+      "count": 723
+    },
+    {
+      "phrase": "зайти на ozon",
+      "count": 723
+    },
+    {
+      "phrase": "фары ozon",
+      "count": 721
+    },
+    {
+      "phrase": "ozon посылка по номеру",
+      "count": 721
+    },
+    {
+      "phrase": "ozon play",
+      "count": 721
+    },
+    {
+      "phrase": "ozon душ",
+      "count": 720
+    },
+    {
+      "phrase": "ozon твое",
+      "count": 720
+    },
+    {
+      "phrase": "ozon селект промокод на первый заказ",
+      "count": 719
+    },
+    {
+      "phrase": "сотрудник пвз ozon",
+      "count": 719
+    },
+    {
+      "phrase": "ozon путешествия",
+      "count": 719
+    },
+    {
+      "phrase": "тарифы ozon банка",
+      "count": 719
+    },
+    {
+      "phrase": "ozon моментах",
+      "count": 718
+    },
+    {
+      "phrase": "ozon банк деньги на карту",
+      "count": 718
+    },
+    {
+      "phrase": "розыгрыши призов ozon",
+      "count": 717
+    },
+    {
+      "phrase": "пункты ozon на карте",
+      "count": 717
+    },
+    {
+      "phrase": "ozon fresh работа курьером",
+      "count": 717
+    },
+    {
+      "phrase": "ozon rus",
+      "count": 717
+    },
+    {
+      "phrase": "фото товара на ozon",
+      "count": 716
+    },
+    {
+      "phrase": "обучение на складе ozon",
+      "count": 716
+    },
+    {
+      "phrase": "ozon труба",
+      "count": 716
+    },
+    {
+      "phrase": "расчет стоимости ozon",
+      "count": 715
+    },
+    {
+      "phrase": "https ozon bank",
+      "count": 715
+    },
+    {
+      "phrase": "ozon ru vk",
+      "count": 714
+    },
+    {
+      "phrase": "lk ozon",
+      "count": 714
+    },
+    {
+      "phrase": "ozon white",
+      "count": 714
+    },
+    {
+      "phrase": "конкурент ozon",
+      "count": 713
+    },
+    {
+      "phrase": "ozon тверь",
+      "count": 712
+    },
+    {
+      "phrase": "аналитика акций ozon",
+      "count": 711
+    },
+    {
+      "phrase": "ozon brand",
+      "count": 711
+    },
+    {
+      "phrase": "ozon branding",
+      "count": 711
+    },
+    {
+      "phrase": "инфографика для ozon",
+      "count": 711
+    },
+    {
+      "phrase": "ozon сделка",
+      "count": 711
+    },
+    {
+      "phrase": "ozon yandex market",
+      "count": 711
+    },
+    {
+      "phrase": "интеграция wildberries с ozon",
+      "count": 710
+    },
+    {
+      "phrase": "ozon аптека",
+      "count": 710
+    },
+    {
+      "phrase": "кольца на ozon",
+      "count": 710
+    },
+    {
+      "phrase": "скидка ozon select",
+      "count": 709
+    },
+    {
+      "phrase": "светильники на ozon",
+      "count": 709
+    },
+    {
+      "phrase": "магазин ozon доставка",
+      "count": 709
+    },
+    {
+      "phrase": "ozon карта другого банка",
+      "count": 709
+    },
+    {
+      "phrase": "ozon трек номер отслеживания",
+      "count": 709
+    },
+    {
+      "phrase": "составление претензии в ozon",
+      "count": 708
+    },
+    {
+      "phrase": "загрузить ozon",
+      "count": 708
+    },
+    {
+      "phrase": "ozon карта кешбэк",
+      "count": 708
+    },
+    {
+      "phrase": "ozon для взрослых",
+      "count": 706
+    },
+    {
+      "phrase": "ozon кабинет сотрудника",
+      "count": 706
+    },
+    {
+      "phrase": "программа лояльности ozon банка",
+      "count": 706
+    },
+    {
+      "phrase": "продавцы ozon и wildberries",
+      "count": 705
+    },
+    {
+      "phrase": "ozon продукция",
+      "count": 705
+    },
+    {
+      "phrase": "ozon техподдержка",
+      "count": 705
+    },
+    {
+      "phrase": "пункт возврата ozon",
+      "count": 705
+    },
+    {
+      "phrase": "аппараты ozon",
+      "count": 705
+    },
+    {
+      "phrase": "ozon карта проценты",
+      "count": 704
+    },
+    {
+      "phrase": "отзывы ozon 18",
+      "count": 704
+    },
+    {
+      "phrase": "ozon с 1 декабря",
+      "count": 704
+    },
+    {
+      "phrase": "ozon пластик",
+      "count": 703
+    },
+    {
+      "phrase": "товары с баллами ozon",
+      "count": 702
+    },
+    {
+      "phrase": "роботы на ozon",
+      "count": 702
+    },
+    {
+      "phrase": "ozon управляющий",
+      "count": 701
+    },
+    {
+      "phrase": "сотрудник выдачи ozon",
+      "count": 701
+    },
+    {
+      "phrase": "ozon 20 2",
+      "count": 700
+    },
+    {
+      "phrase": "ozon ru интернет магазин каталог официальный",
+      "count": 700
+    },
+    {
+      "phrase": "ozon переходник",
+      "count": 699
+    },
+    {
+      "phrase": "ozon поддержка клиентов",
+      "count": 699
+    },
+    {
+      "phrase": "ozon банк телефон горячей линии",
+      "count": 698
+    },
+    {
+      "phrase": "ozon review",
+      "count": 698
+    },
+    {
+      "phrase": "ozon ru веб",
+      "count": 697
+    },
+    {
+      "phrase": "ozon кабинет продавца",
+      "count": 697
+    },
+    {
+      "phrase": "пробный период ozon premium",
+      "count": 696
+    },
+    {
+      "phrase": "ozon код получения",
+      "count": 696
+    },
+    {
+      "phrase": "коврик на ozon",
+      "count": 694
+    },
+    {
+      "phrase": "ноутбук ozon 16 гб",
+      "count": 694
+    },
+    {
+      "phrase": "ozon личный кабинет сотрудникам",
+      "count": 693
+    },
+    {
+      "phrase": "ozon интернет магазин москве",
+      "count": 693
+    },
+    {
+      "phrase": "ozon иркутск",
+      "count": 693
+    },
+    {
+      "phrase": "ozon point",
+      "count": 692
+    },
+    {
+      "phrase": "вишлист на ozon",
+      "count": 692
+    },
+    {
+      "phrase": "декларация ozon",
+      "count": 692
+    },
+    {
+      "phrase": "скидка на заказ ozon fresh",
+      "count": 690
+    },
+    {
+      "phrase": "промокоды ozon на маркетплейсах",
+      "count": 690
+    },
+    {
+      "phrase": "ozon ru официальный сайт каталог",
+      "count": 690
+    },
+    {
+      "phrase": "часы ozon ru",
+      "count": 690
+    },
+    {
+      "phrase": "ozon telegram",
+      "count": 690
+    },
+    {
+      "phrase": "marketing ozon ru",
+      "count": 690
+    },
+    {
+      "phrase": "ozon автобусы",
+      "count": 690
+    },
+    {
+      "phrase": "акции ozon 2026",
+      "count": 689
+    },
+    {
+      "phrase": "ozon market ru",
+      "count": 689
+    },
+    {
+      "phrase": "ozon tech вакансии",
+      "count": 689
+    },
+    {
+      "phrase": "интеграция ozon с маркетплейсами",
+      "count": 688
+    },
+    {
+      "phrase": "шкафы на ozon",
+      "count": 688
+    },
+    {
+      "phrase": "кресло на ozon",
+      "count": 688
+    },
+    {
+      "phrase": "ozon сочи",
+      "count": 688
+    },
+    {
+      "phrase": "map ozon ru",
+      "count": 688
+    },
+    {
+      "phrase": "pvz ozon личный",
+      "count": 687
+    },
+    {
+      "phrase": "ozon сколько складов",
+      "count": 687
+    },
+    {
+      "phrase": "акции ozon банка",
+      "count": 686
+    },
+    {
+      "phrase": "заказать карту ozon банка",
+      "count": 686
+    },
+    {
+      "phrase": "ozon пункты выдачи города",
+      "count": 686
+    },
+    {
+      "phrase": "ozon id вход",
+      "count": 685
+    },
+    {
+      "phrase": "ozon 1 микрорайон",
+      "count": 685
+    },
+    {
+      "phrase": "www ozon ru личный",
+      "count": 685
+    },
+    {
+      "phrase": "vois ozon",
+      "count": 685
+    },
+    {
+      "phrase": "ozon gta 6",
+      "count": 685
+    },
+    {
+      "phrase": "https ozon ru org",
+      "count": 684
+    },
+    {
+      "phrase": "акции ozon сегодня",
+      "count": 684
+    },
+    {
+      "phrase": "ozon новым пользователям",
+      "count": 684
+    },
+    {
+      "phrase": "ozon резинки",
+      "count": 683
+    },
+    {
+      "phrase": "ozon ru нижний",
+      "count": 683
+    },
+    {
+      "phrase": "ozon activate активировать",
+      "count": 683
+    },
+    {
+      "phrase": "ozon для мужчин",
+      "count": 682
+    },
+    {
+      "phrase": "ozon travel бронирование",
+      "count": 681
+    },
+    {
+      "phrase": "ozon пункт вакансии",
+      "count": 681
+    },
+    {
+      "phrase": "ozon гпх",
+      "count": 681
+    },
+    {
+      "phrase": "ozon bank карта",
+      "count": 681
+    },
+    {
+      "phrase": "ozon вкус",
+      "count": 680
+    },
+    {
+      "phrase": "ozon водитель вакансии",
+      "count": 680
+    },
+    {
+      "phrase": "https api seller ozon ru",
+      "count": 679
+    },
+    {
+      "phrase": "чат ozon банка",
+      "count": 679
+    },
+    {
+      "phrase": "ozon fresh приложение",
+      "count": 678
+    },
+    {
+      "phrase": "ozon тв",
+      "count": 678
+    },
+    {
+      "phrase": "ozon реферальная программа",
+      "count": 677
+    },
+    {
+      "phrase": "ozon lg",
+      "count": 677
+    },
+    {
+      "phrase": "таблица ozon",
+      "count": 676
+    },
+    {
+      "phrase": "ozon рф",
+      "count": 676
+    },
+    {
+      "phrase": "ozon пистолеты",
+      "count": 676
+    },
+    {
+      "phrase": "seo ozon",
+      "count": 676
+    },
+    {
+      "phrase": "ozon моторное",
+      "count": 675
+    },
+    {
+      "phrase": "ozon банк помощь",
+      "count": 675
+    },
+    {
+      "phrase": "ozon ru z",
+      "count": 674
+    },
+    {
+      "phrase": "ozon девушка",
+      "count": 674
+    },
+    {
+      "phrase": "ozon details",
+      "count": 674
+    },
+    {
+      "phrase": "положить деньги на ozon",
+      "count": 674
+    },
+    {
+      "phrase": "ozon строитель",
+      "count": 673
+    },
+    {
+      "phrase": "сайт ozon ru интернет магазин каталог",
+      "count": 673
+    },
+    {
+      "phrase": "ozon мои заказы личный",
+      "count": 672
+    },
+    {
+      "phrase": "ozon зима",
+      "count": 672
+    },
+    {
+      "phrase": "ozon товары из за рубежа",
+      "count": 672
+    },
+    {
+      "phrase": "ozon банк для ип",
+      "count": 671
+    },
+    {
+      "phrase": "ozon люстры",
+      "count": 671
+    },
+    {
+      "phrase": "ozon владивосток",
+      "count": 671
+    },
+    {
+      "phrase": "календарь на ozon",
+      "count": 671
+    },
+    {
+      "phrase": "магазин dns ozon",
+      "count": 671
+    },
+    {
+      "phrase": "ozon недоступен",
+      "count": 670
+    },
+    {
+      "phrase": "ozon ru акция",
+      "count": 670
+    },
+    {
+      "phrase": "ozon кот",
+      "count": 669
+    },
+    {
+      "phrase": "ozon ru интернет магазин официальный сайт каталог",
+      "count": 669
+    },
+    {
+      "phrase": "позвонить в ozon",
+      "count": 668
+    },
+    {
+      "phrase": "amd ryzen ozon",
+      "count": 667
+    },
+    {
+      "phrase": "ozon 2024",
+      "count": 667
+    },
+    {
+      "phrase": "ozon ru fintech aktivate card",
+      "count": 666
+    },
+    {
+      "phrase": "ozon доставка работа",
+      "count": 666
+    },
+    {
+      "phrase": "бонусы ozon банка",
+      "count": 666
+    },
+    {
+      "phrase": "ozon карта пвз",
+      "count": 666
+    },
+    {
+      "phrase": "ozon asus",
+      "count": 665
+    },
+    {
+      "phrase": "ozon pvz личный кабинет",
+      "count": 665
+    },
+    {
+      "phrase": "ozon январь",
+      "count": 664
+    },
+    {
+      "phrase": "клиента из приложения ozon",
+      "count": 663
+    },
+    {
+      "phrase": "открытие счета в ozon банке",
+      "count": 663
+    },
+    {
+      "phrase": "расчет комиссии ozon",
+      "count": 663
+    },
+    {
+      "phrase": "бонусы ozon морковск",
+      "count": 663
+    },
+    {
+      "phrase": "ozon vendor",
+      "count": 662
+    },
+    {
+      "phrase": "ozon online",
+      "count": 662
+    },
+    {
+      "phrase": "ozon финансы",
+      "count": 661
+    },
+    {
+      "phrase": "оценка ozon",
+      "count": 660
+    },
+    {
+      "phrase": "ozon автор",
+      "count": 660
+    },
+    {
+      "phrase": "ozon уцененные",
+      "count": 660
+    },
+    {
+      "phrase": "ozon торговая",
+      "count": 659
+    },
+    {
+      "phrase": "ozon молодежная",
+      "count": 658
+    },
+    {
+      "phrase": "претензия на возврат ozon",
+      "count": 657
+    },
+    {
+      "phrase": "код товара на ozon",
+      "count": 657
+    },
+    {
+      "phrase": "сравнить цены на ozon",
+      "count": 656
+    },
+    {
+      "phrase": "озон www ozon ru",
+      "count": 656
+    },
+    {
+      "phrase": "https www ozon ru найти",
+      "count": 654
+    },
+    {
+      "phrase": "горький ozon",
+      "count": 654
+    },
+    {
+      "phrase": "маркетплейс ozon ru",
+      "count": 654
+    },
+    {
+      "phrase": "ozon dost",
+      "count": 653
+    },
+    {
+      "phrase": "ozon макс",
+      "count": 653
+    },
+    {
+      "phrase": "карта ozon какой банк",
+      "count": 652
+    },
+    {
+      "phrase": "летний ozon",
+      "count": 652
+    },
+    {
+      "phrase": "ozon job договор",
+      "count": 652
+    },
+    {
+      "phrase": "ozon проекты",
+      "count": 652
+    },
+    {
+      "phrase": "ozon где находится склад",
+      "count": 652
+    },
+    {
+      "phrase": "ozon королев",
+      "count": 652
+    },
+    {
+      "phrase": "ozon королева",
+      "count": 652
+    },
+    {
+      "phrase": "ozon безопасность",
+      "count": 652
+    },
+    {
+      "phrase": "ozon купоны на скидку",
+      "count": 651
+    },
+    {
+      "phrase": "ozon личный кабинет мои заказы",
+      "count": 651
+    },
+    {
+      "phrase": "ozon б у",
+      "count": 651
+    },
+    {
+      "phrase": "12 pro ozon",
+      "count": 651
+    },
+    {
+      "phrase": "ozon россия москва",
+      "count": 650
+    },
+    {
+      "phrase": "прямые ссылки на ozon",
+      "count": 650
+    },
+    {
+      "phrase": "https bank ozon ru",
+      "count": 649
+    }
+  ]
+}

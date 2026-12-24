@@ -1,0 +1,59 @@
+{
+  "seed": "маркировка медизделий",
+  "slug": "маркировка-медизделий",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-17T17:55:07.745Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 9,
+  "phrases": [
+    {
+      "phrase": "маркировка медизделий",
+      "count": 328
+    },
+    {
+      "phrase": "маркировка медизделий честный знак",
+      "count": 44
+    },
+    {
+      "phrase": "маркировка медизделий 2026",
+      "count": 28
+    },
+    {
+      "phrase": "медизделия подлежащие маркировке",
+      "count": 26
+    },
+    {
+      "phrase": "обязательная маркировка медизделий",
+      "count": 26
+    },
+    {
+      "phrase": "консультация по маркировке медизделий",
+      "count": 13
+    },
+    {
+      "phrase": "маркировка медизделий с 1 сентября 2026",
+      "count": 11
+    },
+    {
+      "phrase": "оборудование для маркировки медизделий",
+      "count": 7
+    },
+    {
+      "phrase": "маркировка медизделий вход",
+      "count": 7
+    }
+  ]
+}

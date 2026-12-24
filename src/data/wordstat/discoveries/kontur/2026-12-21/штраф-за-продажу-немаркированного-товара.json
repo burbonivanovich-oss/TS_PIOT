@@ -1,0 +1,39 @@
+{
+  "seed": "штраф за продажу немаркированного товара",
+  "slug": "штраф-за-продажу-немаркированного-товара",
+  "category": "problem",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-21T21:44:29.601Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 4,
+  "phrases": [
+    {
+      "phrase": "штраф за продажу немаркированного товара",
+      "count": 438
+    },
+    {
+      "phrase": "какой штраф за продажу немаркированного товара",
+      "count": 88
+    },
+    {
+      "phrase": "штраф для ип за продажу немаркированного товара",
+      "count": 87
+    },
+    {
+      "phrase": "штраф за продажу немаркированного товара без маркировки",
+      "count": 9
+    }
+  ]
+}

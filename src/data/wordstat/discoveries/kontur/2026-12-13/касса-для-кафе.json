@@ -1,0 +1,55 @@
+{
+  "seed": "касса для кафе",
+  "slug": "касса-для-кафе",
+  "category": "audience",
+  "cluster": "horeca",
+  "fetchedAt": "2026-12-13T05:17:17.808Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 8,
+  "phrases": [
+    {
+      "phrase": "касса для кафе",
+      "count": 562
+    },
+    {
+      "phrase": "онлайн касса для кафе",
+      "count": 86
+    },
+    {
+      "phrase": "касса для кафе и ресторанов",
+      "count": 45
+    },
+    {
+      "phrase": "программа для кассы кафе",
+      "count": 36
+    },
+    {
+      "phrase": "касса самообслуживания для кафе",
+      "count": 30
+    },
+    {
+      "phrase": "какую кассу выбрать для кафе",
+      "count": 24
+    },
+    {
+      "phrase": "купить онлайн кассу для кафе",
+      "count": 13
+    },
+    {
+      "phrase": "монитор касса для кафе",
+      "count": 8
+    }
+  ]
+}

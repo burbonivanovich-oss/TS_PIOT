@@ -1,0 +1,87 @@
+{
+  "seed": "оплата чаевых",
+  "slug": "оплата-чаевых",
+  "category": "audience",
+  "cluster": "ekvairing",
+  "fetchedAt": "2026-12-21T21:44:47.729Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 16,
+  "phrases": [
+    {
+      "phrase": "оплата чаевых",
+      "count": 974
+    },
+    {
+      "phrase": "оплата чаевых картой",
+      "count": 157
+    },
+    {
+      "phrase": "озон оплата чаевые",
+      "count": 117
+    },
+    {
+      "phrase": "сервисы оплаты чаевых",
+      "count": 55
+    },
+    {
+      "phrase": "оплата счета и чаевых",
+      "count": 51
+    },
+    {
+      "phrase": "как оставлять чаевые при оплате",
+      "count": 46
+    },
+    {
+      "phrase": "как оставляют чаевые при оплате картой",
+      "count": 41
+    },
+    {
+      "phrase": "оплата чаевых по qr",
+      "count": 33
+    },
+    {
+      "phrase": "чаевые в ресторане при оплате картой",
+      "count": 28
+    },
+    {
+      "phrase": "оплата по qr коду чаевые",
+      "count": 26
+    },
+    {
+      "phrase": "как убрать оплату чаевых в озоне",
+      "count": 15
+    },
+    {
+      "phrase": "приложение для оплаты чаевых",
+      "count": 14
+    },
+    {
+      "phrase": "как отказаться от оплаты чаевых на озоне",
+      "count": 11
+    },
+    {
+      "phrase": "как отключить оплату чаевых на озоне",
+      "count": 7
+    },
+    {
+      "phrase": "как в озон банке отключить оплату чаевых",
+      "count": 7
+    },
+    {
+      "phrase": "как отменить оплату чаевых на озон",
+      "count": 4
+    }
+  ]
+}

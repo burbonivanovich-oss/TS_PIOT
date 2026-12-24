@@ -1,0 +1,235 @@
+{
+  "seed": "ОФД Я",
+  "slug": "офд-я",
+  "category": "system",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-14T20:15:58.010Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 53,
+  "phrases": [
+    {
+      "phrase": "офд я",
+      "count": 4900
+    },
+    {
+      "phrase": "офд я личный",
+      "count": 1344
+    },
+    {
+      "phrase": "офд я кабинет офд",
+      "count": 1341
+    },
+    {
+      "phrase": "офд я личный кабинет",
+      "count": 1323
+    },
+    {
+      "phrase": "офд я вход",
+      "count": 920
+    },
+    {
+      "phrase": "чеки офд я",
+      "count": 655
+    },
+    {
+      "phrase": "офд я вход в личный",
+      "count": 575
+    },
+    {
+      "phrase": "офд я вход в личный кабинет",
+      "count": 568
+    },
+    {
+      "phrase": "офд я пришел чек",
+      "count": 400
+    },
+    {
+      "phrase": "офд я приходят чеки",
+      "count": 399
+    },
+    {
+      "phrase": "я платформа офд",
+      "count": 205
+    },
+    {
+      "phrase": "касса офд я",
+      "count": 135
+    },
+    {
+      "phrase": "офд я ярус",
+      "count": 126
+    },
+    {
+      "phrase": "ооо офд я",
+      "count": 116
+    },
+    {
+      "phrase": "офд я настройки",
+      "count": 98
+    },
+    {
+      "phrase": "ооо ярус офд я",
+      "count": 97
+    },
+    {
+      "phrase": "офд я что это пришло",
+      "count": 92
+    },
+    {
+      "phrase": "офд я данные",
+      "count": 85
+    },
+    {
+      "phrase": "офд я ярус личный кабинет",
+      "count": 75
+    },
+    {
+      "phrase": "какой у меня офд",
+      "count": 68
+    },
+    {
+      "phrase": "офд я ооо ярус личный кабинет",
+      "count": 65
+    },
+    {
+      "phrase": "офд я ru",
+      "count": 65
+    },
+    {
+      "phrase": "офд я личный кабинет логин",
+      "count": 60
+    },
+    {
+      "phrase": "офд я личный кабинет вход по логину",
+      "count": 58
+    },
+    {
+      "phrase": "оператор офд я",
+      "count": 51
+    },
+    {
+      "phrase": "код офд я",
+      "count": 49
+    },
+    {
+      "phrase": "офд я ofd",
+      "count": 48
+    },
+    {
+      "phrase": "лк офд я",
+      "count": 41
+    },
+    {
+      "phrase": "офд я ofd ya ru",
+      "count": 41
+    },
+    {
+      "phrase": "офд я платформа личный кабинет",
+      "count": 40
+    },
+    {
+      "phrase": "как узнать какой у меня офд",
+      "count": 38
+    },
+    {
+      "phrase": "офд я ру",
+      "count": 37
+    },
+    {
+      "phrase": "сообщение офд я что это",
+      "count": 37
+    },
+    {
+      "phrase": "офд я что это пришло сообщение",
+      "count": 35
+    },
+    {
+      "phrase": "офд я купить",
+      "count": 31
+    },
+    {
+      "phrase": "офд я отзывы",
+      "count": 30
+    },
+    {
+      "phrase": "1 офд я",
+      "count": 29
+    },
+    {
+      "phrase": "офд я настройки ккт",
+      "count": 26
+    },
+    {
+      "phrase": "офд я личный кабинет клиента",
+      "count": 25
+    },
+    {
+      "phrase": "офд я рус",
+      "count": 25
+    },
+    {
+      "phrase": "сайт офд я",
+      "count": 23
+    },
+    {
+      "phrase": "код активации офд я",
+      "count": 22
+    },
+    {
+      "phrase": "кассовый чек офд я",
+      "count": 22
+    },
+    {
+      "phrase": "офд я оператор фискальных данных",
+      "count": 21
+    },
+    {
+      "phrase": "офд я проверить чек",
+      "count": 17
+    },
+    {
+      "phrase": "офд я личный кабинет войти",
+      "count": 17
+    },
+    {
+      "phrase": "проверка чека офд я",
+      "count": 11
+    },
+    {
+      "phrase": "как узнать какой у меня оператор офд",
+      "count": 9
+    },
+    {
+      "phrase": "офд я техподдержка",
+      "count": 8
+    },
+    {
+      "phrase": "офд я не работает",
+      "count": 7
+    },
+    {
+      "phrase": "офд я техподдержка телефон",
+      "count": 7
+    },
+    {
+      "phrase": "ооо ярус офд я официальный сайт",
+      "count": 6
+    },
+    {
+      "phrase": "офд я контакты",
+      "count": 5
+    }
+  ]
+}

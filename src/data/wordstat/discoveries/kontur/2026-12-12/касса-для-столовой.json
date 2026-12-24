@@ -1,0 +1,31 @@
+{
+  "seed": "касса для столовой",
+  "slug": "касса-для-столовой",
+  "category": "audience",
+  "cluster": "horeca",
+  "fetchedAt": "2026-12-12T06:37:45.250Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 2,
+  "phrases": [
+    {
+      "phrase": "касса для столовых",
+      "count": 85
+    },
+    {
+      "phrase": "касса для столовой общепита",
+      "count": 6
+    }
+  ]
+}

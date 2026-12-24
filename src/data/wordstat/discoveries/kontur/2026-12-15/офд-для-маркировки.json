@@ -1,0 +1,35 @@
+{
+  "seed": "ОФД для маркировки",
+  "slug": "офд-для-маркировки",
+  "category": "audience",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-15T10:02:48.316Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 3,
+  "phrases": [
+    {
+      "phrase": "офд для маркировки",
+      "count": 154
+    },
+    {
+      "phrase": "офд для маркировки честный знак",
+      "count": 37
+    },
+    {
+      "phrase": "офд для маркировки товаров",
+      "count": 26
+    }
+  ]
+}
