@@ -1,0 +1,65 @@
+{
+  "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
+  "claims": [
+    {
+      "id": "c1",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/b57ec74ce66c7a42202cfb47175a12ea4722bc99/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 630,
+      "line": 11,
+      "context": "электронная форма обязательна. **Крупные по численности.** [Налоговый кодекс](https://www.consultant.ru/document/cons_doc_LAW_19671/b57ec74ce66c7a42202cfb47175a12ea4722bc99/) обязывает сдавать декларации в электронной форме через оператора электронного",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c2",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_122855/daa8e03f934e0977a8b9fb670c5a4c880badea09/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1315,
+      "line": 15,
+      "context": "о общий порог. **Бухгалтерская отчётность ООО.** [Закон о бухгалтерском учёте](https://www.consultant.ru/document/cons_doc_LAW_122855/daa8e03f934e0977a8b9fb670c5a4c880badea09/) требует представлять годовую бухгалтерскую отчётность в виде электронного доку",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c3",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/b57ec74ce66c7a42202cfb47175a12ea4722bc99/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1927,
+      "line": 21,
+      "context": "тронную отчетность Способы сдачи перечислены в [статье о налоговой декларации](https://www.consultant.ru/document/cons_doc_LAW_19671/b57ec74ce66c7a42202cfb47175a12ea4722bc99/): лично или через представителя, почтой с описью вложения, в электронной форме",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c4",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_112701/e051fd84282463756121b8992b8fa4df155f2886/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3213,
+      "line": 37,
+      "context": "ого, кто подписывает. **Руководитель ООО.** По [закону об электронной подписи](https://www.consultant.ru/document/cons_doc_LAW_112701/e051fd84282463756121b8992b8fa4df155f2886/) квалифицированный сертификат юридического лица выдаёт удостоверяющий центр орг",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c5",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_112701/e051fd84282463756121b8992b8fa4df155f2886/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3892,
+      "line": 41,
+      "context": "сывает отчёт своей личной КЭП. По [той же статье закона об электронной подписи](https://www.consultant.ru/document/cons_doc_LAW_112701/e051fd84282463756121b8992b8fa4df155f2886/) представитель юрлица подписывает документ своей квалифицированной подписью, и",
+      "expected_source": "consultant.ru"
+    }
+  ]
+}

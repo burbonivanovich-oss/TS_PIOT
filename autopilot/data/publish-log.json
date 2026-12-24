@@ -39,6 +39,11 @@
       "2026-06-24-snyatie-kkt-s-ucheta",
       "2026-06-30-pereregistraciya-kkt",
       "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya"
+    ],
+    "2026-10-29": [
+      "2026-05-01-ofd-dlya-ts-piot",
+      "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+      "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem"
     ]
   },
   "kinds": {
@@ -81,6 +86,11 @@
       "2026-06-24-snyatie-kkt-s-ucheta": "rewrite",
       "2026-06-30-pereregistraciya-kkt": "rewrite",
       "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya": "new"
+    },
+    "2026-10-29": {
+      "2026-05-01-ofd-dlya-ts-piot": "rewrite",
+      "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna": "new",
+      "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem": "new"
     }
   }
 }

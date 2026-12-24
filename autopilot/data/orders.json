@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-10-19T17:06:26.880Z",
-  "date": "2026-10-19",
-  "runId": "2026-10-19-ba9e7865",
+  "generatedAt": "2026-10-29T09:12:38.597Z",
+  "date": "2026-10-29",
+  "runId": "2026-10-29-7d3ca2d2",
   "capacity": {
     "month": "2026-10",
     "done": 15,
     "monthlyTarget": 55,
     "totalDone": 29,
     "totalTarget": 69,
-    "expectedByToday": 34,
-    "debt": 19,
+    "expectedByToday": 51,
+    "debt": 36,
     "todayTarget": 4,
     "inFlight": 3,
     "freeSlots": 1,
@@ -21,8 +21,8 @@
         "done": 15,
         "active": 3,
         "carriedAccepted": 0,
-        "expectedByToday": 34,
-        "debt": 19,
+        "expectedByToday": 51,
+        "debt": 36,
         "remaining": 37
       },
       "rewrite": {
@@ -30,7 +30,7 @@
         "done": 14,
         "active": 0,
         "carriedAccepted": 0,
-        "expectedByToday": 9,
+        "expectedByToday": 13,
         "debt": 0,
         "remaining": 0
       }
@@ -42,9 +42,9 @@
     "urgentRewriteSlots": 0,
     "buffer": {
       "limit": 14,
-      "waiting": 8,
-      "reserved": 11,
-      "free": 3,
+      "waiting": 5,
+      "reserved": 8,
+      "free": 6,
       "paused": false
     }
   },

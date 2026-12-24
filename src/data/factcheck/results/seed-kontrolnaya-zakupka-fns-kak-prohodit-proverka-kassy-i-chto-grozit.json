@@ -1,0 +1,312 @@
+{
+  "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+  "checkedAt": "2026-10-29T09:24:22.121Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Все внешние ссылки и суммы штрафов; ст. 67 закона № 248-ФЗ и ст. 14.5 КоАП.",
+  "npa": [
+    {
+      "kind": "fz",
+      "number": "248",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "scope": "Статья 67, части 1–13"
+    },
+    {
+      "kind": "koap",
+      "number": "14.5",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "scope": "Части 2, 3, 4, 6 и примечание"
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Суммы ч. 2, 3, 4, 6 ст. 14.5 КоАП и порядок ст. 67 закона № 248-ФЗ сверены со свежими снимками КонсультантПлюс."
+  },
+  "results": [
+    {
+      "id": "c7",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 596,
+      "line": 9,
+      "context": "он о государственном контроле. По [статье 67 закона о государственном контроле](https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/) это контрольное мероприятие, в ходе которого инспектор создаёт ситуацию для сд",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 67 закона № 248-ФЗ получена свежим снимком (HTTP 200): определение, дистанционная закупка, без уведомления, свидетели, объявление, возврат, ч. 12 и ч. 13."
+    },
+    {
+      "id": "c8",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1329,
+      "line": 13,
+      "context": "ения, если что-то бросится в глаза. Есть и [дистанционная контрольная закупка](https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/) — через почту, интернет или телефон. Для интернет-магазинов и доставки это обы",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 67 закона № 248-ФЗ получена свежим снимком (HTTP 200): определение, дистанционная закупка, без уведомления, свидетели, объявление, возврат, ч. 12 и ч. 13."
+    },
+    {
+      "id": "c9",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1704,
+      "line": 17,
+      "context": "акупка: по шагам 1. **Покупка без предупреждения.** [Статья 67 того же закона](https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/) прямо говорит, что контрольная закупка проводится без предварительного уведомл",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 67 закона № 248-ФЗ получена свежим снимком (HTTP 200): определение, дистанционная закупка, без уведомления, свидетели, объявление, возврат, ч. 12 и ч. 13."
+    },
+    {
+      "id": "c10",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2470,
+      "line": 21,
+      "context": "ется продавцу, если он не потерял свойства. 5. **Акт.** По [части 13 статьи 67](https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/) акт по итогам закупки составляют в течение пяти рабочих дней со дня её окончан",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 67 закона № 248-ФЗ получена свежим снимком (HTTP 200): определение, дистанционная закупка, без уведомления, свидетели, объявление, возврат, ч. 12 и ч. 13."
+    },
+    {
+      "id": "c11",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3157,
+      "line": 29,
+      "context": "овести опрос сотрудников. Главное для бизнеса правило — в [части 12 статьи 67](https://www.consultant.ru/document/cons_doc_LAW_358750/ed246d5f6a4b7f206088e8c766a339d1d96e82a5/): при нарушении в ходе контроля за применением ККТ инспектор вправе сразу начат",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 67 закона № 248-ФЗ получена свежим снимком (HTTP 200): определение, дистанционная закупка, без уведомления, свидетели, объявление, возврат, ч. 12 и ч. 13."
+    },
+    {
+      "id": "c12",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4078,
+      "line": 42,
+      "context": "а кассовые нарушения Штрафы за кассовые нарушения собраны в [статье 14.5 КоАП](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/). Ниже — то, что чаще всего находят при контрольной закупке. **Расчёт без касс",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c13",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4283,
+      "line": 44,
+      "context": "аходят при контрольной закупке. **Расчёт без кассы.** По [части 2 этой статьи](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/) должностным лицам грозит штраф от четверти до половины суммы расчёта без кассы",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c1",
+      "type": "MONEY",
+      "raw": "10 000 рублей",
+      "groups": [
+        "10 000"
+      ],
+      "offset": 4472,
+      "line": 44,
+      "context": "лицам грозит штраф от четверти до половины суммы расчёта без кассы, но не менее 10 000 рублей. По [той же части 2](https://www.consultant.ru/document/cons_doc_LAW_34661/3824",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 (минимум для должностных лиц), ч. 4 (верхняя граница для юрлиц) и ч. 6 (юрлица) ст. 14.5 КоАП — 10 000 руб."
+    },
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4507,
+      "line": 44,
+      "context": "оловины суммы расчёта без кассы, но не менее 10 000 рублей. По [той же части 2](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/) организации платят от трёх четвертей до полной суммы расчёта, но не менее 30 0",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c2",
+      "type": "MONEY",
+      "raw": "30 000 рублей",
+      "groups": [
+        "30 000"
+      ],
+      "offset": 4678,
+      "line": 44,
+      "context": "439/) организации платят от трёх четвертей до полной суммы расчёта, но не менее 30 000 рублей. ИП в этих случаях отвечают как должностные лица. **Повторный расчёт без кассы",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 ст. 14.5 КоАП: для юрлиц не менее тридцати тысяч рублей."
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4802,
+      "line": 46,
+      "context": "к должностные лица. **Повторный расчёт без кассы на крупную сумму.** [Часть 3](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/) применяется, если сумма расчётов без кассы составила 1 000 000 рублей и более:",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c3",
+      "type": "MONEY",
+      "raw": "1 000 000 рублей",
+      "groups": [
+        "1 000 000"
+      ],
+      "offset": 4952,
+      "line": 46,
+      "context": "f12895b0ee20f3bbae92f439/) применяется, если сумма расчётов без кассы составила 1 000 000 рублей и более: должностным лицам грозит дисквалификация, а ИП и организациям — приост",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 3 ст. 14.5 КоАП: порог один миллион рублей и более при повторном нарушении."
+    },
+    {
+      "id": "c16",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5231,
+      "line": 48,
+      "context": "к, касса не по адресу регистрации, нарушение условий применения — это [часть 4](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/): предупреждение или штраф от полутора тысяч до трёх тысяч рублей для должностн",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c4",
+      "type": "MONEY",
+      "raw": "10 000 рублей",
+      "groups": [
+        "10 000"
+      ],
+      "offset": 5427,
+      "line": 48,
+      "context": "штраф от полутора тысяч до трёх тысяч рублей для должностных лиц и от 5 000 до 10 000 рублей для организаций. **Чек не выдали.** Если покупателю не направили электронный ч",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 (минимум для должностных лиц), ч. 4 (верхняя граница для юрлиц) и ч. 6 (юрлица) ст. 14.5 КоАП — 10 000 руб."
+    },
+    {
+      "id": "c17",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5585,
+      "line": 50,
+      "context": "и электронный чек или не дали бумажный по его требованию, применяется [часть 6](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/): предупреждение или штраф 2 000 рублей для должностного лица и 10 000 рублей д",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    },
+    {
+      "id": "c5",
+      "type": "MONEY",
+      "raw": "2 000 рублей",
+      "groups": [
+        "2 000"
+      ],
+      "offset": 5708,
+      "line": 50,
+      "context": "_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/): предупреждение или штраф 2 000 рублей для должностного лица и 10 000 рублей для организации. Полный разбор составов,",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 6 ст. 14.5 КоАП: должностному лицу 2 000 руб."
+    },
+    {
+      "id": "c6",
+      "type": "MONEY",
+      "raw": "10 000 рублей",
+      "groups": [
+        "10 000"
+      ],
+      "offset": 5745,
+      "line": 50,
+      "context": "20f3bbae92f439/): предупреждение или штраф 2 000 рублей для должностного лица и 10 000 рублей для организации. Полный разбор составов, в том числе для маркированных товаров",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 (минимум для должностных лиц), ч. 4 (верхняя граница для юрлиц) и ч. 6 (юрлица) ст. 14.5 КоАП — 10 000 руб."
+    },
+    {
+      "id": "c18",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6094,
+      "line": 58,
+      "context": "лько до того, как налоговая узнала о нарушении. [Примечание к статье 14.5 КоАП](https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/) освобождает от ответственности по частям 2, 4 и 6, если лицо само сообщило о н",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 14.5 КоАП получена свежим снимком (HTTP 200), суммы ч. 2, 3, 4, 6 и примечание совпадают с текстом."
+    }
+  ]
+}

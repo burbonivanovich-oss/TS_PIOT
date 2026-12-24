@@ -202,6 +202,27 @@
       "sha256": "6ce9789fcb20e0d56e90cfbd66be8926d69c4410a85661c83ae90f3ea88845e0",
       "runId": "2026-10-05-be55c9a4",
       "at": "2026-10-05T13:48:59.657Z"
+    },
+    "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe": {
+      "kind": "new",
+      "attempt": "2026-10-14T09:54:03.399Z/0/2",
+      "sha256": "a5fdb6ab85e4d70e70e81be3fb74f275a49c2a883cec286e1d110bb542c0e69d",
+      "runId": "2026-10-29-7d3ca2d2",
+      "at": "2026-10-29T09:20:53.405Z"
+    },
+    "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit": {
+      "kind": "new",
+      "attempt": "2026-10-14T09:54:03.418Z/0/2",
+      "sha256": "ee162149bfb7bf17d69e6d7bd050c05d5a29f2823709d62bee9f034c1e409da2",
+      "runId": "2026-10-29-7d3ca2d2",
+      "at": "2026-10-29T09:25:11.208Z"
+    },
+    "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit": {
+      "kind": "new",
+      "attempt": "2026-10-14T09:54:03.440Z/0/2",
+      "sha256": "42869d68863ffe04765b47fe3416286a4c029ada677a020f5f15cbc79a246a48",
+      "runId": "2026-10-29-7d3ca2d2",
+      "at": "2026-10-29T09:28:26.200Z"
     }
   }
 }

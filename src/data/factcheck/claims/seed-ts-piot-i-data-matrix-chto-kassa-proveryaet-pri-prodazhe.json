@@ -1,0 +1,251 @@
+{
+  "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
+  "claims": [
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://zpp.rospotrebnadzor.ru/news/federal/575519",
+      "groups": [
+        "zpp.rospotrebnadzor.ru"
+      ],
+      "offset": 954,
+      "line": 11,
+      "context": "), а здесь речь о том, что именно проверяется. По [сообщению Роспотребнадзора](https://zpp.rospotrebnadzor.ru/news/federal/575519), с 28 декабря 2025 года вступило в силу обязательное требование об использован",
+      "expected_source": "zpp.rospotrebnadzor.ru"
+    },
+    {
+      "id": "c2",
+      "type": "DATE_TEXT",
+      "raw": "28 декабря 2025 года",
+      "groups": [
+        "28",
+        "2025"
+      ],
+      "offset": 1009,
+      "line": 11,
+      "context": "бщению Роспотребнадзора](https://zpp.rospotrebnadzor.ru/news/federal/575519), с 28 декабря 2025 года вступило в силу обязательное требование об использовании ТС ПИоТ при розничной"
+    },
+    {
+      "id": "c7",
+      "type": "DATE_YEAR",
+      "raw": "2025 года",
+      "groups": [
+        "2025"
+      ],
+      "offset": 1020,
+      "line": 11,
+      "context": "отребнадзора](https://zpp.rospotrebnadzor.ru/news/federal/575519), с 28 декабря 2025 года вступило в силу обязательное требование об использовании ТС ПИоТ при розничной"
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2721,
+      "line": 29,
+      "context": "касса задаёт системе маркировки [Правила, утверждённые постановлением № 1944](https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/), делят проверку на два режима. При проверке онлайн продавец проверяет код марк",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c16",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3297,
+      "line": 31,
+      "context": "мера пиво и слабоалкогольные напитки. Для них [перечень к постановлению № 1944](https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/) запрещает продажу, если: 1. сведений о маркировке экземпляра нет в системе; 2",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c17",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3780,
+      "line": 40,
+      "context": "твует структуре и формату средства идентификации. По [тому же разделу перечня](https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/) запрет по первым шести случаям для пива в кегах действует с 1 апреля 2024 года",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c3",
+      "type": "DATE_TEXT",
+      "raw": "1 апреля 2024 года",
+      "groups": [
+        "1",
+        "2024"
+      ],
+      "offset": 3938,
+      "line": 40,
+      "context": "ef0d1e75689432bc5/) запрет по первым шести случаям для пива в кегах действует с 1 апреля 2024 года, а для пива в потребительской упаковке — с 1 ноября 2024 года. Седьмой случай д"
+    },
+    {
+      "id": "c8",
+      "type": "DATE_YEAR",
+      "raw": "2024 года",
+      "groups": [
+        "2024"
+      ],
+      "offset": 3947,
+      "line": 40,
+      "context": "89432bc5/) запрет по первым шести случаям для пива в кегах действует с 1 апреля 2024 года, а для пива в потребительской упаковке — с 1 ноября 2024 года. Седьмой случай д"
+    },
+    {
+      "id": "c4",
+      "type": "DATE_TEXT",
+      "raw": "1 ноября 2024 года",
+      "groups": [
+        "1",
+        "2024"
+      ],
+      "offset": 4000,
+      "line": 40,
+      "context": "кегах действует с 1 апреля 2024 года, а для пива в потребительской упаковке — с 1 ноября 2024 года. Седьмой случай добавлен позже: [перечень](https://www.consultant.ru/document/c"
+    },
+    {
+      "id": "c9",
+      "type": "DATE_YEAR",
+      "raw": "2024 года",
+      "groups": [
+        "2024"
+      ],
+      "offset": 4009,
+      "line": 40,
+      "context": "ствует с 1 апреля 2024 года, а для пива в потребительской упаковке — с 1 ноября 2024 года. Седьмой случай добавлен позже: [перечень](https://www.consultant.ru/document/c"
+    },
+    {
+      "id": "c18",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4062,
+      "line": 40,
+      "context": "ской упаковке — с 1 ноября 2024 года. Седьмой случай добавлен позже: [перечень](https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/) с 1 апреля 2026 года запрещает продажу пива и слабоалкогольных напитков, введё",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c5",
+      "type": "DATE_TEXT",
+      "raw": "1 апреля 2026 года",
+      "groups": [
+        "1",
+        "2026"
+      ],
+      "offset": 4162,
+      "line": 40,
+      "context": "nt.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/) с 1 апреля 2026 года запрещает продажу пива и слабоалкогольных напитков, введённых в оборот с 1 сент"
+    },
+    {
+      "id": "c10",
+      "type": "DATE_YEAR",
+      "raw": "2026 года",
+      "groups": [
+        "2026"
+      ],
+      "offset": 4171,
+      "line": 40,
+      "context": "ument/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/) с 1 апреля 2026 года запрещает продажу пива и слабоалкогольных напитков, введённых в оборот с 1 сент"
+    },
+    {
+      "id": "c6",
+      "type": "DATE_TEXT",
+      "raw": "1 сентября 2025 года",
+      "groups": [
+        "1",
+        "2025"
+      ],
+      "offset": 4254,
+      "line": 40,
+      "context": "6 года запрещает продажу пива и слабоалкогольных напитков, введённых в оборот с 1 сентября 2025 года, если сертификат или декларация о соответствии прекратили действие или признаны"
+    },
+    {
+      "id": "c11",
+      "type": "DATE_YEAR",
+      "raw": "2025 года",
+      "groups": [
+        "2025"
+      ],
+      "offset": 4265,
+      "line": 40,
+      "context": "ещает продажу пива и слабоалкогольных напитков, введённых в оборот с 1 сентября 2025 года, если сертификат или декларация о соответствии прекратили действие или признаны"
+    },
+    {
+      "id": "c12",
+      "type": "NPA_PUNKT",
+      "raw": "Пункт 3",
+      "groups": [
+        "3"
+      ],
+      "offset": 6000,
+      "line": 65,
+      "context": "щику. <CpaCallout id=\"ts-piot-provider\" /> ## Когда проверка не обязательна [Пункт 3 Правил к постановлению № 1944](https://www.consultant.ru/document/cons_doc_LAW_"
+    },
+    {
+      "id": "c19",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6039,
+      "line": 65,
+      "context": "\" /> ## Когда проверка не обязательна [Пункт 3 Правил к постановлению № 1944](https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/) перечисляет случаи, на которые запрет не распространяется. Главные из них: -",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c13",
+      "type": "NPA_PUNKT",
+      "raw": "пункту 7",
+      "groups": [
+        "7"
+      ],
+      "offset": 6625,
+      "line": 73,
+      "context": "е из оборота подаются при отгрузке со склада. Отдельная оговорка про сбои. По [пункту 7 Правил](https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2e"
+    },
+    {
+      "id": "c20",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6642,
+      "line": 73,
+      "context": "ются при отгрузке со склада. Отдельная оговорка про сбои. По [пункту 7 Правил](https://www.consultant.ru/document/cons_doc_LAW_462894/91bec0bd78577f2ec16ab425b469bf336d695670/) запрет не действует в период аварийной ситуации в системе мониторинга и 3 дней",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c21",
+      "type": "LINK",
+      "raw": "https://zpp.rospotrebnadzor.ru/news/federal/575519",
+      "groups": [
+        "zpp.rospotrebnadzor.ru"
+      ],
+      "offset": 7178,
+      "line": 77,
+      "context": "программы. Пропуск не означает, что всё в порядке. По [данным Роспотребнадзора](https://zpp.rospotrebnadzor.ru/news/federal/575519), начиная с 01.07.2026 система маркировки фиксирует отклонения в кассовых чеках",
+      "expected_source": "zpp.rospotrebnadzor.ru"
+    },
+    {
+      "id": "c1",
+      "type": "DATE_DMY",
+      "raw": "01.07.2026",
+      "groups": [
+        "01",
+        "07",
+        "2026"
+      ],
+      "offset": 7241,
+      "line": 77,
+      "context": "оспотребнадзора](https://zpp.rospotrebnadzor.ru/news/federal/575519), начиная с 01.07.2026 система маркировки фиксирует отклонения в кассовых чеках при отсутствии проверк"
+    }
+  ]
+}

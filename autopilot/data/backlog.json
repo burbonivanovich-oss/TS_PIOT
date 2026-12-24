@@ -340,7 +340,7 @@
       "format": "news",
       "segment": "none",
       "score": 63.7,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-08-10",
       "dedupe": {
         "verdict": "warn",
@@ -355,7 +355,7 @@
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
       "priorityScore": 63.7,
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-10-29"
     },
     {
       "slug": "seed-kto-podpisyvaet-etrn-polnomochiya-voditelya-sotrudnika-sklada-i-rukovoditelya",
@@ -414,14 +414,14 @@
         "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D1%8D%D1%82%D1%80%D0%BD"
       },
       "priorityScore": 30,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-10-04",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-04"
+      "updatedAt": "2026-10-29"
     },
     {
       "slug": "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
@@ -487,6 +487,616 @@
       "updatedAt": "2026-10-05"
     },
     {
+      "slug": "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+      "title": "Маркировка молочной продукции: как выбрать — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать маркировка молочной продукции",
+        "маркировка молочной продукции сравнение"
+      ],
+      "entity": "маркировка молочной продукции",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "none",
+      "score": 57.3,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 57.3,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «маркировка молочной продукции» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
+      "title": "Маркировка воды: как выбрать селлеру на маркетплейсе — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать маркировка воды",
+        "маркировка воды сравнение",
+        "маркировка воды  селлеру на маркетплейсе"
+      ],
+      "entity": "маркировка воды",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "marketplace",
+      "score": 51.6,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 51.6,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «маркировка воды» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+      "title": "Маркировка молочной продукции: сколько стоит и из чего складывается цена",
+      "keywords": [
+        "маркировка молочной продукции стоимость",
+        "сколько стоит маркировка молочной продукции"
+      ],
+      "entity": "маркировка молочной продукции",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "none",
+      "score": 50.9,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 50.9,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «маркировка молочной продукции» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c",
+      "title": "Маркировка воды: сколько стоит селлеру на маркетплейсе и из чего складывается цена",
+      "keywords": [
+        "маркировка воды стоимость",
+        "сколько стоит маркировка воды",
+        "маркировка воды  селлеру на маркетплейсе"
+      ],
+      "entity": "маркировка воды",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "marketplace",
+      "score": 45.8,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 45.8,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «маркировка воды» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki",
+      "title": "Маркировка одежды: как выбрать аптеке — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать маркировка одежды",
+        "маркировка одежды сравнение",
+        "маркировка одежды  аптеке"
+      ],
+      "entity": "маркировка одежды",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "pharmacy",
+      "score": 45.8,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 45.8,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «маркировка одежды» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-elektronnaya-transportnaya-nakladnaya-skolko-stoit-i-iz-chego-skladyvaetsya-cen",
+      "title": "Электронная транспортная накладная: сколько стоит и из чего складывается цена",
+      "keywords": [
+        "электронная транспортная накладная стоимость",
+        "сколько стоит электронная транспортная накладная"
+      ],
+      "entity": "электронная транспортная накладная",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "none",
+      "score": 32,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
+        ]
+      },
+      "demand": {
+        "status": "collected",
+        "phrase": "сколько стоит электронная транспортная накладная",
+        "count": 56,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F+%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D0%B0%D1%8F+%D0%BD%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 42.5,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «электронная транспортная накладная» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-obuvi-kak-vybrat-optoviku-kriterii-i-tipichnye-oshibki",
+      "title": "Маркировка обуви: как выбрать оптовику — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать маркировка обуви",
+        "маркировка обуви сравнение",
+        "маркировка обуви  оптовику"
+      ],
+      "entity": "маркировка обуви",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "wholesale",
+      "score": 34.4,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 34.4,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «маркировка обуви» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-razreshitelnyy-rezhim-kak-vybrat-obschepitu-kriterii-i-tipichnye-oshibki",
+      "title": "Разрешительный режим: как выбрать общепиту — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать разрешительный режим",
+        "разрешительный режим сравнение",
+        "разрешительный режим  общепиту"
+      ],
+      "entity": "разрешительный режим",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "horeca",
+      "score": 28.8,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 28.8,
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «разрешительный режим» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-vody-kak-vybrat-sfere-uslug-kriterii-i-tipichnye-oshibki",
+      "title": "Маркировка воды: как выбрать сфере услуг — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать маркировка воды",
+        "маркировка воды сравнение",
+        "маркировка воды  сфере услуг"
+      ],
+      "entity": "маркировка воды",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "services",
+      "score": 34.4,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка воды: как выбрать селлеру на маркетплейсе — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 34.4,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «маркировка воды» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-elektronnaya-transportnaya-nakladnaya-kak-vybrat-roznice-kriterii-i-tipichnye-o",
+      "title": "Электронная транспортная накладная: как выбрать рознице — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать электронная транспортная накладная",
+        "электронная транспортная накладная сравнение",
+        "электронная транспортная накладная  рознице"
+      ],
+      "entity": "электронная транспортная накладная",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "retail",
+      "score": 32.4,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Электронная подпись: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-elektronnaya-podpis-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-elektronnaya-podpis-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-fiskalnyy-nakopitel-kak-vybrat-roznice-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 32.4,
+      "deferredAt": "2026-10-14",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «электронная транспортная накладная» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-markirovka-odezhdy-skolko-stoit-sfere-uslug-i-iz-chego-skladyvaetsya-cena",
+      "title": "Маркировка одежды: сколько стоит сфере услуг и из чего складывается цена",
+      "keywords": [
+        "маркировка одежды стоимость",
+        "сколько стоит маркировка одежды",
+        "маркировка одежды  сфере услуг"
+      ],
+      "entity": "маркировка одежды",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "services",
+      "score": 30.6,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c",
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 30.6,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «маркировка одежды» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-razreshitelnyy-rezhim-skolko-stoit-optoviku-i-iz-chego-skladyvaetsya-cena",
+      "title": "Разрешительный режим: сколько стоит оптовику и из чего складывается цена",
+      "keywords": [
+        "разрешительный режим стоимость",
+        "сколько стоит разрешительный режим",
+        "разрешительный режим  оптовику"
+      ],
+      "entity": "разрешительный режим",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "wholesale",
+      "score": 19.2,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 19.2,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «разрешительный режим» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-administrativnaya-otvetstvennost-kak-vybrat-kriterii-i-tipichnye-oshibki",
+      "title": "Административная-ответственность: как выбрать — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать административная-ответственность",
+        "административная-ответственность сравнение"
+      ],
+      "entity": "административная-ответственность",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "none",
+      "score": 12,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 12,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «административная-ответственность» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-roznichnaya-torgovlya-kak-vybrat-kriterii-i-tipichnye-oshibki",
+      "title": "Розничная-торговля: как выбрать — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать розничная-торговля",
+        "розничная-торговля сравнение"
+      ],
+      "entity": "розничная-торговля",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "none",
+      "score": 12,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 12,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «розничная-торговля» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-administrativnaya-otvetstvennost-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+      "title": "Административная-ответственность: сколько стоит и из чего складывается цена",
+      "keywords": [
+        "административная-ответственность стоимость",
+        "сколько стоит административная-ответственность"
+      ],
+      "entity": "административная-ответственность",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "none",
+      "score": 10.7,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 10.7,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «административная-ответственность» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-onlayn-torgovlya-skolko-stoit-roznice-i-iz-chego-skladyvaetsya-cena",
+      "title": "Онлайн-торговля: сколько стоит рознице и из чего складывается цена",
+      "keywords": [
+        "онлайн-торговля стоимость",
+        "сколько стоит онлайн-торговля",
+        "онлайн-торговля  рознице"
+      ],
+      "entity": "онлайн-торговля",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "retail",
+      "score": 9.6,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 9.6,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «онлайн-торговля» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-veterinarnye-dokumenty-skolko-stoit-obschepitu-i-iz-chego-skladyvaetsya-cena",
+      "title": "Ветеринарные документы: сколько стоит общепиту и из чего складывается цена",
+      "keywords": [
+        "ветеринарные документы стоимость",
+        "сколько стоит ветеринарные документы",
+        "ветеринарные документы  общепиту"
+      ],
+      "entity": "ветеринарные документы",
+      "intent": "cost",
+      "format": "reference",
+      "segment": "horeca",
+      "score": 8.5,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 8.5,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «cost» не применяется к сущности «ветеринарные документы» (seeds.json)"
+    },
+    {
+      "slug": "2026-08-10-data-matrix-kak-vybrat-kriterii-i-tipichnye-oshibki",
+      "title": "Data-matrix: как выбрать — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать data-matrix",
+        "data-matrix сравнение"
+      ],
+      "entity": "data-matrix",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "none",
+      "score": 6,
+      "status": "dropped",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 6,
+      "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced",
+      "droppedAt": "2026-10-29",
+      "dropReason": "намерение «choose» не применяется к сущности «data-matrix» (seeds.json)"
+    },
+    {
       "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
       "title": "ТС ПИоТ и Data Matrix: что касса проверяет при продаже",
       "entity": "тс пиот",
@@ -513,14 +1123,14 @@
         }
       },
       "priorityScore": 69.8,
-      "status": "writing",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-14"
+      "updatedAt": "2026-10-29"
     },
     {
       "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
@@ -549,14 +1159,14 @@
         }
       },
       "priorityScore": 67.2,
-      "status": "writing",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-14",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-14"
+      "updatedAt": "2026-10-29"
     },
     {
       "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
@@ -584,14 +1194,14 @@
         }
       },
       "priorityScore": 64.6,
-      "status": "writing",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-14",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-14"
+      "updatedAt": "2026-10-29"
     },
     {
       "slug": "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy",
@@ -657,6 +1267,42 @@
       "priorityScore": 60.4,
       "status": "planned",
       "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "identifikator-edo-gde-nayti-i-kak-peredat-kontragentu",
+      "title": "Идентификатор ЭДО: где найти и как передать контрагенту",
+      "entity": "ЭДО",
+      "keywords": [
+        "идентификатор эдо",
+        "где идентификатор эдо",
+        "id эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "идентификатор эдо",
+        "count": 47042,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 60.2,
+      "status": "planned",
+      "createdAt": "2026-10-29",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
@@ -732,6 +1378,187 @@
         "verdict": "ok",
         "advice": "",
         "related": []
+      }
+    },
+    {
+      "slug": "upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument",
+      "title": "УПД в ЭДО: как отправить, подписать и исправить документ",
+      "entity": "ЭДО",
+      "keywords": [
+        "упд в эдо",
+        "формат упд в эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "упд в эдо",
+        "count": 31720,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 59.2,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "priglashenie-v-edo-kak-priglasit-kontragenta-i-prinyat",
+      "title": "Приглашение в ЭДО: как пригласить контрагента и принять приглашение",
+      "entity": "ЭДО",
+      "keywords": [
+        "приглашение в эдо",
+        "как отправить приглашение в эдо",
+        "эдо приглашение контрагенту"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "приглашение в эдо",
+        "count": 29954,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 59.1,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "tituly-etrn-kto-i-kogda-podpisyvaet-kazhdyy",
+      "title": "Титулы ЭТрН: кто и когда подписывает каждый",
+      "entity": "этрн",
+      "keywords": [
+        "титулы этрн"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "explainer",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "титулы этрн",
+        "count": 24691,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 59.1,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "zapolnenie-etrn-kak-oformit-nakladnuyu-bez-oshibok",
+      "title": "Заполнение ЭТрН: как оформить накладную без ошибок",
+      "entity": "этрн",
+      "keywords": [
+        "заполнение этрн",
+        "оформление этрн",
+        "ошибки в этрн"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "оформление этрн",
+        "count": 15914,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 57.9,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "edo-dlya-ip-kak-podklyuchit-i-skolko-stoit",
+      "title": "ЭДО для ИП: как подключить и сколько стоит",
+      "entity": "ЭДО",
+      "keywords": [
+        "эдо для ип",
+        "как подключить эдо для ип",
+        "сколько стоит эдо для ип"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "эдо для ип",
+        "count": 16210,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 57.5,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Лицензия на алкоголь: кому нужна, как получить и сколько стоит». Обязательна ссылка на /blog/2026-07-01-licenziya-na-alkogol/ и разведение целевых запросов.",
+        "related": [
+          "2026-07-01-licenziya-na-alkogol",
+          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
+          "seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya"
+        ]
       }
     },
     {
@@ -855,34 +1682,6 @@
       "priorityScore": 57.3
     },
     {
-      "slug": "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-      "title": "Маркировка молочной продукции: как выбрать — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать маркировка молочной продукции",
-        "маркировка молочной продукции сравнение"
-      ],
-      "entity": "маркировка молочной продукции",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "none",
-      "score": 57.3,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 57.3
-    },
-    {
       "slug": "2026-08-10-elektronnaya-transportnaya-nakladnaya-kak-podklyuchit-poshagovaya-instrukciya",
       "title": "Электронная транспортная накладная: как подключить — пошаговая инструкция",
       "keywords": [
@@ -907,7 +1706,7 @@
       "demand": {
         "status": "collected",
         "phrase": "электронная транспортная накладная инструкция",
-        "count": 623,
+        "count": 587,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -918,7 +1717,110 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 56.8
+      "priorityScore": 56.6
+    },
+    {
+      "slug": "dogovor-po-edo-kak-podpisat-elektronnoy-podpisyu",
+      "title": "Договор по ЭДО: как подписать электронной подписью",
+      "entity": "ЭДО",
+      "keywords": [
+        "договор по эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "договор по эдо",
+        "count": 9988,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 56.2,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "sostoyanie-gruza-v-etrn-kak-otsledit-status-nakladnoy",
+      "title": "Состояние груза в ЭТрН: как отследить статус накладной",
+      "entity": "этрн",
+      "keywords": [
+        "состояние в этрн",
+        "состояние груза в этрн"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "состояние в этрн",
+        "count": 8272,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 56.2,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "etrn-dlya-voditelya-kak-podpisat-nakladnuyu-pri-pogruzke-i",
+      "title": "ЭТрН для водителя: как подписать накладную при погрузке и сдаче груза",
+      "entity": "этрн",
+      "keywords": [
+        "этрн для водителя"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "этрн для водителя",
+        "count": 5706,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 55.2,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
     },
     {
       "slug": "seed-nuzhna-li-onlayn-kassa-ip-kto-obyazan-i-kto-osvobozhden",
@@ -995,6 +1897,40 @@
         }
       },
       "priorityScore": 54.1
+    },
+    {
+      "slug": "etrn-esli-gruzootpravitel-i-gruzopoluchatel-odno-lico",
+      "title": "ЭТрН, если грузоотправитель и грузополучатель одно лицо",
+      "entity": "этрн",
+      "keywords": [
+        "этрн если грузоотправитель и грузополучатель одно лицо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "этрн если грузоотправитель и грузополучатель одно лицо",
+        "count": 3102,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 53.7,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
     },
     {
       "slug": "seed-kassa-dlya-ip-na-uslugah-kogda-ona-obyazatelna",
@@ -1172,36 +2108,6 @@
       "priorityScore": 51.6
     },
     {
-      "slug": "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
-      "title": "Маркировка воды: как выбрать селлеру на маркетплейсе — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать маркировка воды",
-        "маркировка воды сравнение",
-        "маркировка воды  селлеру на маркетплейсе"
-      ],
-      "entity": "маркировка воды",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "marketplace",
-      "score": 51.6,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 51.6
-    },
-    {
       "slug": "2026-08-10-markirovka-odezhdy-shtrafy-i-otvetstvennost-v-2026-godu",
       "title": "Маркировка одежды: штрафы и ответственность в 2026 году",
       "keywords": [
@@ -1315,34 +2221,6 @@
           "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
           "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
           "2026-08-10-markirovka-odezhdy-kak-podklyuchit-poshagovaya-instrukciya-roznice"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 50.9
-    },
-    {
-      "slug": "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-      "title": "Маркировка молочной продукции: сколько стоит и из чего складывается цена",
-      "keywords": [
-        "маркировка молочной продукции стоимость",
-        "сколько стоит маркировка молочной продукции"
-      ],
-      "entity": "маркировка молочной продукции",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "none",
-      "score": 50.9,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
         ]
       },
       "demand": {
@@ -1487,67 +2365,6 @@
       "priorityScore": 46
     },
     {
-      "slug": "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c",
-      "title": "Маркировка воды: сколько стоит селлеру на маркетплейсе и из чего складывается цена",
-      "keywords": [
-        "маркировка воды стоимость",
-        "сколько стоит маркировка воды",
-        "маркировка воды  селлеру на маркетплейсе"
-      ],
-      "entity": "маркировка воды",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "marketplace",
-      "score": 45.8,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 45.8
-    },
-    {
-      "slug": "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki",
-      "title": "Маркировка одежды: как выбрать аптеке — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать маркировка одежды",
-        "маркировка одежды сравнение",
-        "маркировка одежды  аптеке"
-      ],
-      "entity": "маркировка одежды",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "pharmacy",
-      "score": 45.8,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 45.8
-    },
-    {
       "slug": "2026-08-10-markirovka-obuvi-shtrafy-i-otvetstvennost-v-2026-godu",
       "title": "Маркировка обуви: штрафы и ответственность в 2026 году",
       "keywords": [
@@ -1667,6 +2484,35 @@
       "priorityScore": 44.6
     },
     {
+      "slug": "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
+      "title": "Маркировка молочной продукции: чек-лист готовности бизнеса",
+      "keywords": [
+        "маркировка молочной продукции чек-лист",
+        "маркировка молочной продукции требования"
+      ],
+      "entity": "маркировка молочной продукции",
+      "intent": "checklist",
+      "format": "checklist",
+      "segment": "none",
+      "score": 44.6,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-gis-epd-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa",
+          "2026-05-01-markirovka-molochki-msb"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 44.6
+    },
+    {
       "slug": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya-sfere-uslug",
       "title": "ГИС ЭПД: как подключить — пошаговая инструкция сфере услуг",
       "keywords": [
@@ -1696,45 +2542,6 @@
       "priorityScore": 42.9
     },
     {
-      "slug": "2026-08-10-elektronnaya-transportnaya-nakladnaya-skolko-stoit-i-iz-chego-skladyvaetsya-cen",
-      "title": "Электронная транспортная накладная: сколько стоит и из чего складывается цена",
-      "keywords": [
-        "электронная транспортная накладная стоимость",
-        "сколько стоит электронная транспортная накладная"
-      ],
-      "entity": "электронная транспортная накладная",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "none",
-      "score": 32,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
-        ]
-      },
-      "demand": {
-        "status": "collected",
-        "phrase": "сколько стоит электронная транспортная накладная",
-        "count": 56,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F+%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D0%B0%D1%8F+%D0%BD%D0%B0%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 42.5
-    },
-    {
       "slug": "2026-08-10-markirovka-vody-chastye-oshibki-i-chem-oni-zakanchivayutsya",
       "title": "Маркировка воды: частые ошибки и чем они заканчиваются",
       "keywords": [
@@ -1755,6 +2562,36 @@
         "related": [
           "2026-08-10-markirovka-molochnoy-produkcii-chastye-oshibki-i-chem-oni-zakanchivayutsya",
           "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 40.1
+    },
+    {
+      "slug": "2026-08-10-markirovka-vody-chek-list-gotovnosti-biznesa",
+      "title": "Маркировка воды: чек-лист готовности бизнеса",
+      "keywords": [
+        "маркировка воды чек-лист",
+        "маркировка воды требования",
+        "маркировка воды  селлеру на маркетплейсе"
+      ],
+      "entity": "маркировка воды",
+      "intent": "checklist",
+      "format": "checklist",
+      "segment": "marketplace",
+      "score": 40.1,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
+          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa"
         ]
       },
       "demand": {
@@ -2304,37 +3141,6 @@
       "priorityScore": 34.4
     },
     {
-      "slug": "2026-08-10-markirovka-obuvi-kak-vybrat-optoviku-kriterii-i-tipichnye-oshibki",
-      "title": "Маркировка обуви: как выбрать оптовику — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать маркировка обуви",
-        "маркировка обуви сравнение",
-        "маркировка обуви  оптовику"
-      ],
-      "entity": "маркировка обуви",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "wholesale",
-      "score": 34.4,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 34.4
-    },
-    {
       "slug": "2026-08-10-markirovka-bad-chto-eto-i-zachem-nuzhno-roznice",
       "title": "маркировка БАД: что это и зачем нужно рознице",
       "keywords": [
@@ -2627,6 +3433,191 @@
       "priorityScore": 32
     },
     {
+      "slug": "oshibki-edo-pochemu-dokument-ne-doshel-i-chto-delat",
+      "title": "Ошибки ЭДО: почему документ не дошёл и что делать",
+      "entity": "ЭДО",
+      "keywords": [
+        "ошибки эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "explainer",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "ошибки эдо",
+        "count": 8587,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 55.8,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "rouming-edo-kak-obmenivatsya-dokumentami-s-drugim-operatorom",
+      "title": "Роуминг ЭДО: как обмениваться документами с другим оператором",
+      "entity": "ЭДО",
+      "keywords": [
+        "роуминг эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "explainer",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "роуминг эдо",
+        "count": 6909,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 55.2,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "schet-faktura-v-edo-kak-vystavit-i-kogda-nuzhna-otdelno-ot",
+      "title": "Счёт-фактура в ЭДО: как выставить и когда нужна отдельно от УПД",
+      "entity": "ЭДО",
+      "keywords": [
+        "счет фактура в эдо",
+        "счет фактура через эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "счет фактура в эдо",
+        "count": 4663,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 54.2,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "etrn-dlya-ekspeditora-poruchenie-ekspeditoru-i-raspiska",
+      "title": "ЭТрН для экспедитора: поручение экспедитору и расписка",
+      "entity": "этрн",
+      "keywords": [
+        "этрн для экспедиторов",
+        "поручение экспедитору в эдо",
+        "как оформить этрн экспедитору"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "поручение экспедитору в эдо",
+        "count": 2276,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 52.8,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "akt-sverki-v-edo-kak-otpravit-i-podpisat",
+      "title": "Акт сверки в ЭДО: как отправить и подписать",
+      "entity": "ЭДО",
+      "keywords": [
+        "акт сверки в эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
+      "demand": {
+        "status": "collected",
+        "phrase": "акт сверки в эдо",
+        "count": 2030,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 52,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «УПД в ЭДО: как отправить, подписать и исправить документ». Обязательна ссылка на /blog/upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument/ и разведение целевых запросов.",
+        "related": [
+          "upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument"
+        ]
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
       "slug": "2026-08-10-ens-shtrafy-i-otvetstvennost-v-2026-godu",
       "title": "Енс: штрафы и ответственность в 2026 году",
       "keywords": [
@@ -2638,7 +3629,7 @@
       "format": "reference",
       "segment": "none",
       "score": 12,
-      "status": "planned",
+      "status": "deferred",
       "createdAt": "2026-08-10",
       "dedupe": {
         "verdict": "warn",
@@ -2663,7 +3654,9 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 31.7
+      "priorityScore": 31.7,
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
     },
     {
       "slug": "2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-apteke",
@@ -2678,7 +3671,7 @@
       "format": "explainer",
       "segment": "pharmacy",
       "score": 30.6,
-      "status": "planned",
+      "status": "deferred",
       "createdAt": "2026-08-10",
       "dedupe": {
         "verdict": "warn",
@@ -2694,240 +3687,8 @@
         "count": null,
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
-      "priorityScore": 30.6
-    },
-    {
-      "slug": "seed-patent-dlya-ip-na-uslugi-kak-rasschitat-stoimost",
-      "title": "Патент для ИП на услуги: как рассчитать стоимость",
-      "entity": "патент",
-      "keywords": [
-        "калькулятор патента ип",
-        "стоимость патента для ип"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 6.7,
-      "demand": {
-        "status": "collected",
-        "phrase": "калькулятор патента ип",
-        "count": 7085,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82+%D0%98%D0%9F",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 29.8,
-      "status": "planned",
-      "createdAt": "2026-10-11",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      }
-    },
-    {
-      "slug": "2026-08-10-ozon-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": "Ozon: как подключить — пошаговая инструкция",
-      "keywords": [
-        "как подключить ozon",
-        "ozon инструкция"
-      ],
-      "entity": "ozon",
-      "intent": "howto",
-      "format": "howto",
-      "segment": "none",
-      "score": 10,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Подключение ТС ПИоТ к кассе: пошаговая инструкция 2026». Обязательна ссылка на /blog/2026-05-01-ts-piot-podklyuchenie-instrukciya/ и разведение целевых запросов.",
-        "related": [
-          "2026-05-01-ts-piot-podklyuchenie-instrukciya",
-          "2026-05-03-utm-egais-podklyuchenie",
-          "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya"
-        ]
-      },
-      "demand": {
-        "status": "collected",
-        "phrase": "ozon инструкция",
-        "count": 1615,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=Ozon",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 29.3
-    },
-    {
-      "slug": "2026-08-10-razreshitelnyy-rezhim-kak-vybrat-obschepitu-kriterii-i-tipichnye-oshibki",
-      "title": "Разрешительный режим: как выбрать общепиту — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать разрешительный режим",
-        "разрешительный режим сравнение",
-        "разрешительный режим  общепиту"
-      ],
-      "entity": "разрешительный режим",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "horeca",
-      "score": 28.8,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 28.8
-    },
-    {
-      "slug": "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
-      "title": "Маркировка молочной продукции: чек-лист готовности бизнеса",
-      "keywords": [
-        "маркировка молочной продукции чек-лист",
-        "маркировка молочной продукции требования"
-      ],
-      "entity": "маркировка молочной продукции",
-      "intent": "checklist",
-      "format": "checklist",
-      "segment": "none",
-      "score": 44.6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-gis-epd-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa",
-          "2026-05-01-markirovka-molochki-msb"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 44.6,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-markirovka-vody-chek-list-gotovnosti-biznesa",
-      "title": "Маркировка воды: чек-лист готовности бизнеса",
-      "keywords": [
-        "маркировка воды чек-лист",
-        "маркировка воды требования",
-        "маркировка воды  селлеру на маркетплейсе"
-      ],
-      "entity": "маркировка воды",
-      "intent": "checklist",
-      "format": "checklist",
-      "segment": "marketplace",
-      "score": 40.1,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
-          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 40.1,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-markirovka-vody-kak-vybrat-sfere-uslug-kriterii-i-tipichnye-oshibki",
-      "title": "Маркировка воды: как выбрать сфере услуг — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать маркировка воды",
-        "маркировка воды сравнение",
-        "маркировка воды  сфере услуг"
-      ],
-      "entity": "маркировка воды",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "services",
-      "score": 34.4,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка воды: как выбрать селлеру на маркетплейсе — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-odezhdy-kak-vybrat-apteke-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 34.4,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-elektronnaya-transportnaya-nakladnaya-kak-vybrat-roznice-kriterii-i-tipichnye-o",
-      "title": "Электронная транспортная накладная: как выбрать рознице — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать электронная транспортная накладная",
-        "электронная транспортная накладная сравнение",
-        "электронная транспортная накладная  рознице"
-      ],
-      "entity": "электронная транспортная накладная",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "retail",
-      "score": 32.4,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Электронная подпись: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-elektronnaya-podpis-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-elektronnaya-podpis-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-fiskalnyy-nakopitel-kak-vybrat-roznice-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 32.4,
-      "deferredAt": "2026-10-14",
+      "priorityScore": 30.6,
+      "deferredAt": "2026-10-29",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -3022,39 +3783,6 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "2026-08-10-markirovka-odezhdy-skolko-stoit-sfere-uslug-i-iz-chego-skladyvaetsya-cena",
-      "title": "Маркировка одежды: сколько стоит сфере услуг и из чего складывается цена",
-      "keywords": [
-        "маркировка одежды стоимость",
-        "сколько стоит маркировка одежды",
-        "маркировка одежды  сфере услуг"
-      ],
-      "entity": "маркировка одежды",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "services",
-      "score": 30.6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка молочной продукции: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c",
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 30.6,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
       "slug": "2026-08-10-markirovka-obuvi-chto-eto-i-zachem-nuzhno-apteke",
       "title": "Маркировка обуви: что это и зачем нужно аптеке",
       "keywords": [
@@ -3084,6 +3812,84 @@
       },
       "priorityScore": 30.6,
       "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "seed-patent-dlya-ip-na-uslugi-kak-rasschitat-stoimost",
+      "title": "Патент для ИП на услуги: как рассчитать стоимость",
+      "entity": "патент",
+      "keywords": [
+        "калькулятор патента ип",
+        "стоимость патента для ип"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 6.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "калькулятор патента ип",
+        "count": 7085,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82+%D0%98%D0%9F",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 29.8,
+      "status": "deferred",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "2026-08-10-ozon-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": "Ozon: как подключить — пошаговая инструкция",
+      "keywords": [
+        "как подключить ozon",
+        "ozon инструкция"
+      ],
+      "entity": "ozon",
+      "intent": "howto",
+      "format": "howto",
+      "segment": "none",
+      "score": 10,
+      "status": "deferred",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Подключение ТС ПИоТ к кассе: пошаговая инструкция 2026». Обязательна ссылка на /blog/2026-05-01-ts-piot-podklyuchenie-instrukciya/ и разведение целевых запросов.",
+        "related": [
+          "2026-05-01-ts-piot-podklyuchenie-instrukciya",
+          "2026-05-03-utm-egais-podklyuchenie",
+          "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya"
+        ]
+      },
+      "demand": {
+        "status": "collected",
+        "phrase": "ozon инструкция",
+        "count": 1615,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=Ozon",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 29.3,
+      "deferredAt": "2026-10-29",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -3236,7 +4042,7 @@
       "demand": {
         "status": "collected",
         "phrase": "этрн для грузоотправителя",
-        "count": 2247,
+        "count": 2237,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -4252,39 +5058,6 @@
       },
       "priorityScore": 19.2,
       "deferredAt": "2026-10-11",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-razreshitelnyy-rezhim-skolko-stoit-optoviku-i-iz-chego-skladyvaetsya-cena",
-      "title": "Разрешительный режим: сколько стоит оптовику и из чего складывается цена",
-      "keywords": [
-        "разрешительный режим стоимость",
-        "сколько стоит разрешительный режим",
-        "разрешительный режим  оптовику"
-      ],
-      "entity": "разрешительный режим",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "wholesale",
-      "score": 19.2,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 19.2,
-      "deferredAt": "2026-10-04",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -5467,38 +6240,6 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "2026-08-10-administrativnaya-otvetstvennost-kak-vybrat-kriterii-i-tipichnye-oshibki",
-      "title": "Административная-ответственность: как выбрать — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать административная-ответственность",
-        "административная-ответственность сравнение"
-      ],
-      "entity": "административная-ответственность",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "none",
-      "score": 12,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 12,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
       "slug": "2026-08-10-bar-shtrafy-i-otvetstvennost-v-2026-godu",
       "title": "Бар: штрафы и ответственность в 2026 году",
       "keywords": [
@@ -6139,38 +6880,6 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "2026-08-10-roznichnaya-torgovlya-kak-vybrat-kriterii-i-tipichnye-oshibki",
-      "title": "Розничная-торговля: как выбрать — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать розничная-торговля",
-        "розничная-торговля сравнение"
-      ],
-      "entity": "розничная-торговля",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "none",
-      "score": 12,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 12,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
       "slug": "2026-08-10-razreshitelnyy-rezhim-chastye-voprosy-optoviku-i-korotkie-otvety",
       "title": "Разрешительный режим: частые вопросы оптовику и короткие ответы",
       "keywords": [
@@ -6200,38 +6909,6 @@
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
       "priorityScore": 12,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-administrativnaya-otvetstvennost-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-      "title": "Административная-ответственность: сколько стоит и из чего складывается цена",
-      "keywords": [
-        "административная-ответственность стоимость",
-        "сколько стоит административная-ответственность"
-      ],
-      "entity": "административная-ответственность",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "none",
-      "score": 10.7,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 10.7,
       "deferredAt": "2026-10-04",
       "deferredReason": "buffer-rebalanced"
     },
@@ -6489,39 +7166,6 @@
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
       "priorityScore": 10,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-onlayn-torgovlya-skolko-stoit-roznice-i-iz-chego-skladyvaetsya-cena",
-      "title": "Онлайн-торговля: сколько стоит рознице и из чего складывается цена",
-      "keywords": [
-        "онлайн-торговля стоимость",
-        "сколько стоит онлайн-торговля",
-        "онлайн-торговля  рознице"
-      ],
-      "entity": "онлайн-торговля",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "retail",
-      "score": 9.6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 9.6,
       "deferredAt": "2026-10-04",
       "deferredReason": "buffer-rebalanced"
     },
@@ -6966,39 +7610,6 @@
           "2026-08-10-gis-epd-kogo-kasaetsya-razbor-po-vidam-deyatelnosti",
           "2026-08-10-markirovka-molochnoy-produkcii-kogo-kasaetsya-razbor-po-vidam-deyatelnosti",
           "2026-08-10-elektronnaya-podpis-kogo-kasaetsya-razbor-po-vidam-deyatelnosti"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 8.5,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-veterinarnye-dokumenty-skolko-stoit-obschepitu-i-iz-chego-skladyvaetsya-cena",
-      "title": "Ветеринарные документы: сколько стоит общепиту и из чего складывается цена",
-      "keywords": [
-        "ветеринарные документы стоимость",
-        "сколько стоит ветеринарные документы",
-        "ветеринарные документы  общепиту"
-      ],
-      "entity": "ветеринарные документы",
-      "intent": "cost",
-      "format": "reference",
-      "segment": "horeca",
-      "score": 8.5,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сколько стоит и из чего складывается цена». Обязательна ссылка на /blog/2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-molochnoy-produkcii-skolko-stoit-i-iz-chego-skladyvaetsya-cena",
-          "2026-08-10-markirovka-vody-skolko-stoit-selleru-na-marketpleyse-i-iz-chego-skladyvaetsya-c"
         ]
       },
       "demand": {
@@ -9222,38 +9833,6 @@
         "related": [
           "2026-08-10-data-matrix-sroki-2026-goda-i-chto-uspet-do-dedlayna",
           "2026-08-10-data-matrix-kak-podklyuchit-poshagovaya-instrukciya"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 6,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-data-matrix-kak-vybrat-kriterii-i-tipichnye-oshibki",
-      "title": "Data-matrix: как выбрать — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать data-matrix",
-        "data-matrix сравнение"
-      ],
-      "entity": "data-matrix",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "none",
-      "score": 6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
         ]
       },
       "demand": {

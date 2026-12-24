@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-10-19",
+  "generatedAt": "2026-10-29",
   "items": [
-    {
-      "slug": "2026-05-01-ofd-dlya-ts-piot",
-      "kind": "rewrite",
-      "score": 100,
-      "acceptedAt": "2026-10-04T14:20:58.629Z",
-      "stagedFile": "release-drafts/2026-05-01-ofd-dlya-ts-piot.mdx"
-    },
-    {
-      "slug": "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-10-04T18:59:41.825Z"
-    },
-    {
-      "slug": "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-10-04T20:12:38.821Z"
-    },
     {
       "slug": "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
       "kind": "new",
@@ -31,6 +12,24 @@
       "kind": "new",
       "score": 100,
       "acceptedAt": "2026-10-05T05:21:54.345Z"
+    },
+    {
+      "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-10-29T09:29:19.732Z"
+    },
+    {
+      "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-10-29T09:29:19.891Z"
+    },
+    {
+      "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-10-29T09:29:20.047Z"
     }
   ]
 }

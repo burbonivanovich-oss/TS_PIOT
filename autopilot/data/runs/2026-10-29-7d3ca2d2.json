@@ -1,0 +1,116 @@
+{
+  "runId": "2026-10-29-7d3ca2d2",
+  "date": "2026-10-29",
+  "kind": "day",
+  "createdAt": "2026-10-29T09:12:38.279Z",
+  "updatedAt": "2026-10-29T09:29:40.690Z",
+  "stages": {
+    "planned": {
+      "at": "2026-10-29T09:12:38.580Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 0,
+        "todayTarget": 4,
+        "debt": 36
+      }
+    },
+    "written": {
+      "at": "2026-10-29T09:28:26.227Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2026-10-29T09:29:40.663Z",
+      "publicationCapacity": {
+        "day": "2026-10-29",
+        "slotsRemaining": 6,
+        "needed": 42,
+        "impossible": true,
+        "shortfall": 36,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 13,
+            "remaining": 42
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 14,
+            "remaining": 0
+          }
+        }
+      },
+      "published": 3,
+      "acceptedWaiting": 5,
+      "results": [
+        {
+          "slug": "2026-05-01-ofd-dlya-ts-piot",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 6,
+        "orphansBefore": 16,
+        "orphansAfter": 16
+      }
+    },
+    "built": {
+      "at": "2026-10-29T09:29:40.661Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "ee81411428ad7fff1d5da2bc336905b145df79286c2726e82a954f95a28c5cfe",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2026-10-29T09:12:38.580Z"
+    },
+    {
+      "stage": "written",
+      "at": "2026-10-29T09:28:26.227Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2026-10-29T09:29:40.663Z"
+    },
+    {
+      "stage": "built",
+      "at": "2026-10-29T09:29:40.690Z"
+    }
+  ],
+  "meta": {}
+}

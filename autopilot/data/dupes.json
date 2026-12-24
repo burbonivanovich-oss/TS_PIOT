@@ -1,51 +1,26 @@
 {
-  "generatedAt": "2026-10-14",
+  "generatedAt": "2026-10-29",
   "pairs": [
     {
       "a": "2026-05-01-chto-takoe-fn",
       "b": "2026-05-03-srok-fn-15-36",
       "title": 0,
       "containment": 0.92,
-      "body": 0,
+      "body": 0.01,
       "verdict": "merge",
       "keep": "2026-05-01-chto-takoe-fn",
       "rewrite": "2026-05-03-srok-fn-15-36",
       "gateScore": {
         "2026-05-01-chto-takoe-fn": 100,
-        "2026-05-03-srok-fn-15-36": 82
+        "2026-05-03-srok-fn-15-36": 100
       },
       "inbound": {
         "2026-05-01-chto-takoe-fn": 16,
         "2026-05-03-srok-fn-15-36": 7
       },
-      "reason": "body 0, containment 0.92, title 0; gate 100/82, входящих 16/7, символов 11392/6593",
+      "reason": "body 0.01, containment 0.92, title 0; gate 100/100, входящих 16/7, символов 11392/12463",
       "weakAngle": [
         "месяц"
-      ],
-      "remediation": "pending"
-    },
-    {
-      "a": "2026-05-01-smart-terminal-vs-fiskalnyj-registrator",
-      "b": "2026-05-03-vidy-kkt",
-      "title": 0.07,
-      "containment": 0.77,
-      "body": 0.01,
-      "verdict": "merge",
-      "keep": "2026-05-03-vidy-kkt",
-      "rewrite": "2026-05-01-smart-terminal-vs-fiskalnyj-registrator",
-      "gateScore": {
-        "2026-05-01-smart-terminal-vs-fiskalnyj-registrator": 82,
-        "2026-05-03-vidy-kkt": 82
-      },
-      "inbound": {
-        "2026-05-01-smart-terminal-vs-fiskalnyj-registrator": 11,
-        "2026-05-03-vidy-kkt": 13
-      },
-      "reason": "body 0.01, containment 0.77, title 0.07; gate 82/82, входящих 11/13, символов 12079/6842",
-      "weakAngle": [
-        "фискальн",
-        "малог",
-        "бизнес"
       ],
       "remediation": "pending"
     },
@@ -63,19 +38,27 @@
         "2026-06-17-poexzemplyarnyj-uchet": 82
       },
       "inbound": {
-        "2026-05-03-markirovka-igrushek-2026": 1,
-        "2026-06-17-poexzemplyarnyj-uchet": 15
+        "2026-05-03-markirovka-igrushek-2026": 2,
+        "2026-06-17-poexzemplyarnyj-uchet": 14
       },
-      "reason": "body 0.01, containment 0.73, title 0.06; gate 100/82, входящих 1/15, символов 10947/9737",
+      "reason": "body 0.01, containment 0.73, title 0.06; gate 100/82, входящих 2/14, символов 10947/10088",
       "weakAngle": [
         "помарочн"
       ],
       "remediation": "pending"
     },
     {
+      "a": "2026-05-03-utm-egais-podklyuchenie",
+      "b": "2026-07-05-egais-registraciya-nachalo",
+      "title": 0.39,
+      "containment": 0.69,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
       "a": "2026-05-01-ofd-dlya-ts-piot",
       "b": "2026-05-03-chto-takoe-ofd",
-      "title": 0.13,
+      "title": 0.19,
       "containment": 0.68,
       "body": 0.01,
       "verdict": "watch"
@@ -85,46 +68,30 @@
       "b": "2026-05-03-kak-vybrat-ofd-2026",
       "title": 0,
       "containment": 0.68,
-      "body": 0.01,
+      "body": 0.02,
       "verdict": "watch"
     },
     {
       "a": "2026-05-03-chto-takoe-ofd",
       "b": "2026-06-27-smena-ofd-instrukciya",
-      "title": 0.17,
+      "title": 0.14,
+      "containment": 0.68,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
+      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.29,
       "containment": 0.68,
       "body": 0.01,
       "verdict": "watch"
     },
     {
-      "a": "2026-01-15-chto-takoe-ts-piot",
-      "b": "2026-05-25-ts-piot-bez-interneta",
-      "title": 0.11,
-      "containment": 0.67,
-      "body": 0.01,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-03-markirovka-avtozhidkostey-2026",
-      "b": "2026-05-03-markirovka-konservov-2026",
-      "title": 0.16,
-      "containment": 0.64,
-      "body": 0.04,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-03-personalnye-dannye-shtrafy-2025",
-      "b": "2026-09-17-152-fz-personalnye-dannye",
-      "title": 0.04,
-      "containment": 0.63,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
       "a": "2026-05-01-onlayn-buhgalteriya-2026",
-      "b": "2026-05-03-sravnenie-onlayn-buhov",
-      "title": 0.08,
-      "containment": 0.62,
+      "b": "2026-05-03-buh-dlya-ip-usn",
+      "title": 0.18,
+      "containment": 0.65,
       "body": 0.01,
       "verdict": "watch"
     },
@@ -153,17 +120,9 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
-      "b": "2026-05-03-utm-egais-podklyuchenie",
-      "title": 0.41,
-      "containment": 0.61,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
       "a": "2026-05-03-atol-27f-obzor",
       "b": "2026-05-03-atol-30f-obzor",
-      "title": 0.23,
+      "title": 0.22,
       "containment": 0.61,
       "body": 0.06,
       "verdict": "watch"
@@ -177,14 +136,6 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-03-utm-egais-podklyuchenie",
-      "b": "2026-07-05-egais-registraciya-nachalo",
-      "title": 0.41,
-      "containment": 0.6,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
       "a": "2026-05-31-chestny-znak-registraciya",
       "b": "2026-07-05-egais-registraciya-nachalo",
       "title": 0.23,
@@ -193,11 +144,11 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
-      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.24,
+      "a": "2026-05-01-egais-chto-eto",
+      "b": "2026-05-01-markirovka-piva-roznica",
+      "title": 0,
       "containment": 0.59,
-      "body": 0,
+      "body": 0.01,
       "verdict": "watch"
     },
     {
@@ -217,10 +168,26 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-03-utm-egais-podklyuchenie",
-      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.22,
+      "a": "2026-05-03-personalnye-dannye-shtrafy-2025",
+      "b": "2026-09-17-152-fz-personalnye-dannye",
+      "title": 0.05,
       "containment": 0.59,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-05-01-ofd-dlya-ts-piot",
+      "b": "2026-05-03-kak-vybrat-ofd-2026",
+      "title": 0.16,
+      "containment": 0.58,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
+      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.24,
+      "containment": 0.58,
       "body": 0,
       "verdict": "watch"
     },
@@ -228,40 +195,24 @@
       "a": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
       "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
       "title": 0.41,
-      "containment": 0.59,
+      "containment": 0.58,
       "body": 0.01,
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-ofd-dlya-ts-piot",
-      "b": "2026-05-03-kak-vybrat-ofd-2026",
-      "title": 0.5,
-      "containment": 0.58,
-      "body": 0,
+      "a": "2026-05-01-smart-terminal-vs-fiskalnyj-registrator",
+      "b": "2026-05-03-vidy-kkt",
+      "title": 0.35,
+      "containment": 0.57,
+      "body": 0.01,
       "verdict": "watch"
     },
     {
       "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
       "b": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.24,
-      "containment": 0.58,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-03-utm-egais-podklyuchenie",
-      "b": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.21,
-      "containment": 0.58,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-shtraf-za-markirovku",
-      "b": "2026-05-01-ts-piot-shtrafy",
-      "title": 0.2,
+      "title": 0.23,
       "containment": 0.57,
-      "body": 0.01,
+      "body": 0,
       "verdict": "watch"
     },
     {
@@ -269,39 +220,39 @@
       "b": "2026-05-21-samozanyatyj-na-wildberries",
       "title": 0.02,
       "containment": 0.57,
-      "body": 0,
+      "body": 0.01,
       "verdict": "watch"
     },
     {
       "a": "2026-05-21-samozanyatyj-na-wildberries",
       "b": "2026-07-02-samozanyatyj-ili-ip",
-      "title": 0.1,
+      "title": 0.11,
       "containment": 0.57,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
+      "b": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.22,
+      "containment": 0.57,
+      "body": 0.01,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-05-01-markirovka-molochki-msb",
+      "b": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.4,
+      "containment": 0.56,
       "body": 0,
       "verdict": "watch"
     },
     {
       "a": "2026-05-31-chestny-znak-registraciya",
       "b": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.22,
-      "containment": 0.57,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-uchyot-alkogolya-v-obschepite",
-      "b": "2026-06-09-egais-dlya-bara",
-      "title": 0.17,
+      "title": 0.21,
       "containment": 0.56,
       "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-egais-chto-eto",
-      "b": "2026-05-03-utm-egais-podklyuchenie",
-      "title": 0.15,
-      "containment": 0.55,
-      "body": 0.01,
       "verdict": "watch"
     },
     {
@@ -313,11 +264,11 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-ts-piot-shtrafy",
-      "b": "2026-08-10-gis-epd-shtrafy-i-otvetstvennost-v-2026-godu",
-      "title": 0.08,
-      "containment": 0.54,
-      "body": 0,
+      "a": "2026-05-01-shtraf-za-markirovku",
+      "b": "2026-05-01-ts-piot-shtrafy",
+      "title": 0.2,
+      "containment": 0.53,
+      "body": 0.01,
       "verdict": "watch"
     },
     {
@@ -337,22 +288,6 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-buh-dlya-marketplace",
-      "b": "2026-05-17-nalogi-s-wildberries-2026",
-      "title": 0.01,
-      "containment": 0.52,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-kak-vybrat-onlayn-kassu-2026",
-      "b": "2026-05-01-onlayn-buhgalteriya-2026",
-      "title": 0.37,
-      "containment": 0.52,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
       "a": "2026-05-01-registraciya-kkt-v-fns",
       "b": "2026-06-11-ts-piot-lichnyj-kabinet",
       "title": 0.12,
@@ -361,10 +296,26 @@
       "verdict": "watch"
     },
     {
+      "a": "2026-05-03-markirovka-avtozhidkostey-2026",
+      "b": "2026-05-03-markirovka-konservov-2026",
+      "title": 0.15,
+      "containment": 0.52,
+      "body": 0.04,
+      "verdict": "watch"
+    },
+    {
       "a": "2026-05-31-chestny-znak-registraciya",
       "b": "2026-06-11-ts-piot-lichnyj-kabinet",
       "title": 0.11,
       "containment": 0.52,
+      "body": 0.01,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
+      "b": "2026-05-03-utm-egais-podklyuchenie",
+      "title": 0.39,
+      "containment": 0.51,
       "body": 0,
       "verdict": "watch"
     },
@@ -372,7 +323,7 @@
       "a": "2026-05-03-registraciya-v-merkurii",
       "b": "2026-05-31-chestny-znak-registraciya",
       "title": 0.5,
-      "containment": 0.45,
+      "containment": 0.44,
       "body": 0,
       "verdict": "watch"
     },
