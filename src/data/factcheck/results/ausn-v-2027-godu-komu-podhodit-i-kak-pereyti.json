@@ -1,0 +1,229 @@
+{
+  "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+  "checkedAt": "2026-12-25T01:33:29.339Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Ч. 3 ст. 1 закона № 17-ФЗ; Ч. 2 ст. 1 закона № 17-ФЗ; Страница ФНС; Ч. 2 ст. 3 закона № 17-ФЗ; Ч. 7 ст. 18 закона № 17-ФЗ; Пп. 1 п. 1.2 ст. 430 НК РФ; Разъяснение ФНС; П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026; Ч. 6 ст. 2 закона № 17-ФЗ; Ч. 4 ст. 16 закона № 17-ФЗ.; Ст. 4 закона № 17-ФЗ; Обзор КонсультантПлюс от 23.12.2026 об уведомлении по УСН",
+  "npa": [
+    {
+      "kind": "fz",
+      "number": "17",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_410240/aca98490f5bbeb211d2982f9b8e724500c4c722f/",
+      "scope": "Ч. 3 ст. 1 закона № 17-ФЗ: пока идёт эксперимент, ставки не повышают и лимит дохода не снижают."
+    },
+    {
+      "kind": "nk",
+      "number": "430",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "scope": "Пп. 1 п. 1.2 ст. 430 НК РФ: фиксированный размер на 2027 год; 1% с превышения 300 000 рублей — пп. 2 того же пункта."
+    },
+    {
+      "kind": "nk",
+      "number": "145",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "scope": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026: порог освобождения от НДС на УСН."
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; свежие снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c59",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/aca98490f5bbeb211d2982f9b8e724500c4c722f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 572,
+      "line": 9,
+      "context": "тники Главные параметры на следующий год не ухудшатся. [Закон об эксперименте](https://www.consultant.ru/document/cons_doc_LAW_410240/aca98490f5bbeb211d2982f9b8e724500c4c722f/) прямо запрещает повышать ставки и снижать предельный доход, пока он идёт. | У",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 3 ст. 1 закона № 17-ФЗ: пока идёт эксперимент, ставки не повышают и лимит дохода не снижают."
+    },
+    {
+      "id": "c60",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn77/taxation/taxes/autotax_system/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 1139,
+      "line": 21,
+      "context": "ия по налогу | не сдаётся | Ставки и сроки приведены по [странице ФНС об АУСН](https://www.nalog.gov.ru/rn77/taxation/taxes/autotax_system/). Лимит 60 млн рублей проверяют дважды: за год до перехода и с начала текущего",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Страница ФНС: ставки 8% и 20%, минимальный налог 3%, период — месяц, уплата до 25-го числа, декларация не представляется."
+    },
+    {
+      "id": "c61",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/aca98490f5bbeb211d2982f9b8e724500c4c722f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1448,
+      "line": 23,
+      "context": "сроке жизни режима. По закону [эксперимент проводится до 31 декабря 2027 года](https://www.consultant.ru/document/cons_doc_LAW_410240/aca98490f5bbeb211d2982f9b8e724500c4c722f/) включительно. Продлят ли его, пока не решено, поэтому заранее держите в уме за",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 3 ст. 1 закона № 17-ФЗ: пока идёт эксперимент, ставки не повышают и лимит дохода не снижают."
+    },
+    {
+      "id": "c62",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1718,
+      "line": 27,
+      "context": ". ## Кому нельзя применять АУСН Проверьте себя по [перечню запретов в законе](https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/). Чаще всего малый бизнес спотыкается вот на чём: - **Другой налоговый режим.*",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 ст. 3 закона № 17-ФЗ: прочитан весь перечень; пункты 1, 8, 13, 19, 21, 23, 27, 28, 29, 31, 34, 35 использованы в списке."
+    },
+    {
+      "id": "c63",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/2b0b692126884b7f6d0b5fe89f8faca373865695/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3030,
+      "line": 43,
+      "context": "Н предприниматель не платит взносы за себя: [закон ставит их размер в 0 рублей](https://www.consultant.ru/document/cons_doc_LAW_410240/2b0b692126884b7f6d0b5fe89f8faca373865695/). На других режимах фиксированная часть за 2027 год составит [61 154 рубля](htt",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 7 ст. 18 закона № 17-ФЗ: взносы ИП за себя за период АУСН — 0 рублей и 0,0% с превышения."
+    },
+    {
+      "id": "c64",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3203,
+      "line": 43,
+      "context": "95/). На других режимах фиксированная часть за 2027 год составит [61 154 рубля](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/) плюс 1% с дохода больше 300 000 рублей. Зато на УСН «Доходы» взносы уменьшают",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ: фиксированный размер на 2027 год; 1% с превышения 300 000 рублей — пп. 2 того же пункта."
+    },
+    {
+      "id": "c65",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn25/news/activities_fts/16622417/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 4347,
+      "line": 57,
+      "context": "ботники не теряют: деньги Социальному фонду компенсирует бюджет, [поясняет ФНС](https://www.nalog.gov.ru/rn25/news/activities_fts/16622417/). Чем больше доля зарплаты в расходах, тем заметнее экономия. Поэтому режим ча",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Разъяснение ФНС: работники на АУСН не теряют больничные и детские пособия."
+    },
+    {
+      "id": "c66",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4755,
+      "line": 63,
+      "context": "таком доходе появляется НДС. Порог [20 млн рублей закреплён за 2025–2028 годы](https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/), снижение отложили. На АУСН [НДС с обычных продаж не платят](https://www.consu",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026: порог освобождения от НДС на УСН."
+    },
+    {
+      "id": "c67",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/b95cb9fec1c635e413e8e40c9bb7e951acd3bf97/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4913,
+      "line": 63,
+      "context": "72a1b091ea9bf05c/), снижение отложили. На АУСН [НДС с обычных продаж не платят](https://www.consultant.ru/document/cons_doc_LAW_410240/b95cb9fec1c635e413e8e40c9bb7e951acd3bf97/), исключения — ввоз товаров и случаи, когда вы налоговый агент. Пример: выручк",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 6 ст. 2 закона № 17-ФЗ: освобождение от НДС, исключения — ввоз и ст. 161 НК РФ."
+    },
+    {
+      "id": "c68",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/20736b30fea704f72a139c601655c0d9a65306e3/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6789,
+      "line": 87,
+      "context": "быточный. Расходы, которые относятся к прошлому режиму, [на АУСН учесть нельзя](https://www.consultant.ru/document/cons_doc_LAW_410240/20736b30fea704f72a139c601655c0d9a65306e3/). Поэтому крупную закупку перед переходом планируйте отдельно. Объект указываю",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 4 ст. 16 закона № 17-ФЗ."
+    },
+    {
+      "id": "c69",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/65dd0366c9a529d69b2aed3f8fa89cb0df699e0c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7160,
+      "line": 93,
+      "context": "висит от того, где вы сейчас. Он установлен [статьёй закона о порядке перехода](https://www.consultant.ru/document/cons_doc_LAW_410240/65dd0366c9a529d69b2aed3f8fa89cb0df699e0c/). | Кто переходит | С какой даты | Когда уведомить | |---|---|---| | ООО и ИП",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 4 закона № 17-ФЗ: ч. 1 (31 декабря), ч. 1.1 (УСН и НПД — любой месяц), ч. 2 (30 календарных дней для новых)."
+    },
+    {
+      "id": "c70",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33461/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7797,
+      "line": 101,
+      "context": "с на январь, но [официальных разъяснений нет, а суд однажды перенос не признал](https://www.consultant.ru/legalnews/33461/). Отправьте документ не позже 30 декабря. Если вы на УСН и не успели, ничего ст",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс от 23.12.2026 об уведомлении по УСН: перенос не разъяснён, АС Поволжского округа перенос не применил. В тексте указано, что это про похожее уведомление по УСН."
+    }
+  ]
+}

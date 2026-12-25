@@ -1,96 +1,16 @@
 {
   "days": {
-    "2026-10-04": [
-      "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
-      "2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-      "2026-05-01-kak-vybrat-onlayn-kassu-2026"
-    ],
-    "2026-10-05": [
-      "2026-05-03-etrn-2026",
-      "2026-07-06-shtrafy-za-kkt",
-      "2026-08-10-gis-epd-shtrafy-i-otvetstvennost-v-2026-godu"
-    ],
-    "2026-10-06": [
-      "2026-08-10-gis-epd-kogo-kasaetsya-razbor-po-vidam-deyatelnosti",
-      "seed-etrn-pri-samovyvoze-kak-razobrat-roli-pokupatelya-i-perevozchika",
-      "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena"
-    ],
-    "2026-10-07": [
-      "2026-05-03-markirovka-igrushek-2026",
-      "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-      "seed-etrn-dlya-perevozchika-podpisanie-voditelem-i-peredacha-svedeniy-o-perevozke"
-    ],
-    "2026-10-09": [
-      "2026-05-03-obyemno-sortovoy-vs-poexzemplyarnyj",
-      "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
-      "seed-kto-podpisyvaet-etrn-polnomochiya-voditelya-sotrudnika-sklada-i-rukovoditelya"
-    ],
-    "2026-10-11": [
-      "2026-05-01-kalendar-markirovki-2026",
-      "2026-05-25-140-fz-epd-perehod-msb",
-      "2026-05-01-chto-takoe-fn"
-    ],
-    "2026-10-14": [
-      "2026-05-03-srok-fn-15-36",
-      "2026-05-01-zamena-fn-poshagovo",
-      "2026-06-27-smena-ofd-instrukciya"
-    ],
-    "2026-10-19": [
-      "2026-06-24-snyatie-kkt-s-ucheta",
-      "2026-06-30-pereregistraciya-kkt",
-      "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya"
-    ],
-    "2026-10-29": [
-      "2026-05-01-ofd-dlya-ts-piot",
-      "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-      "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem"
+    "2026-12-25": [
+      "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
+      "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya",
+      "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe"
     ]
   },
   "kinds": {
-    "2026-10-04": {
-      "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya": "new",
-      "2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna": "new",
-      "2026-05-01-kak-vybrat-onlayn-kassu-2026": "rewrite"
-    },
-    "2026-10-05": {
-      "2026-05-03-etrn-2026": "rewrite",
-      "2026-07-06-shtrafy-za-kkt": "rewrite",
-      "2026-08-10-gis-epd-shtrafy-i-otvetstvennost-v-2026-godu": "new"
-    },
-    "2026-10-06": {
-      "2026-08-10-gis-epd-kogo-kasaetsya-razbor-po-vidam-deyatelnosti": "new",
-      "seed-etrn-pri-samovyvoze-kak-razobrat-roli-pokupatelya-i-perevozchika": "new",
-      "2026-08-10-gis-epd-skolko-stoit-i-iz-chego-skladyvaetsya-cena": "new"
-    },
-    "2026-10-07": {
-      "2026-05-03-markirovka-igrushek-2026": "rewrite",
-      "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki": "new",
-      "seed-etrn-dlya-perevozchika-podpisanie-voditelem-i-peredacha-svedeniy-o-perevozke": "new"
-    },
-    "2026-10-09": {
-      "2026-05-03-obyemno-sortovoy-vs-poexzemplyarnyj": "rewrite",
-      "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya": "new",
-      "seed-kto-podpisyvaet-etrn-polnomochiya-voditelya-sotrudnika-sklada-i-rukovoditelya": "new"
-    },
-    "2026-10-11": {
-      "2026-05-01-kalendar-markirovki-2026": "rewrite",
-      "2026-05-25-140-fz-epd-perehod-msb": "rewrite",
-      "2026-05-01-chto-takoe-fn": "rewrite"
-    },
-    "2026-10-14": {
-      "2026-05-03-srok-fn-15-36": "rewrite",
-      "2026-05-01-zamena-fn-poshagovo": "rewrite",
-      "2026-06-27-smena-ofd-instrukciya": "rewrite"
-    },
-    "2026-10-19": {
-      "2026-06-24-snyatie-kkt-s-ucheta": "rewrite",
-      "2026-06-30-pereregistraciya-kkt": "rewrite",
-      "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya": "new"
-    },
-    "2026-10-29": {
-      "2026-05-01-ofd-dlya-ts-piot": "rewrite",
-      "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna": "new",
-      "seed-mchd-dlya-etrn-kak-proverit-polnomochiya-sotrudnika-pered-podpisaniem": "new"
+    "2026-12-25": {
+      "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie": "new",
+      "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya": "new",
+      "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe": "new"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-29",
+  "generatedAt": "2026-12-24",
   "pairs": [
     {
       "a": "2026-05-01-chto-takoe-fn",
@@ -39,9 +39,9 @@
       },
       "inbound": {
         "2026-05-03-markirovka-igrushek-2026": 2,
-        "2026-06-17-poexzemplyarnyj-uchet": 14
+        "2026-06-17-poexzemplyarnyj-uchet": 17
       },
-      "reason": "body 0.01, containment 0.73, title 0.06; gate 100/82, входящих 2/14, символов 10947/10088",
+      "reason": "body 0.01, containment 0.73, title 0.06; gate 100/82, входящих 2/17, символов 10947/10088",
       "weakAngle": [
         "помарочн"
       ],
@@ -58,7 +58,7 @@
     {
       "a": "2026-05-01-ofd-dlya-ts-piot",
       "b": "2026-05-03-chto-takoe-ofd",
-      "title": 0.19,
+      "title": 0.14,
       "containment": 0.68,
       "body": 0.01,
       "verdict": "watch"
@@ -82,7 +82,7 @@
     {
       "a": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
       "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.29,
+      "title": 0.3,
       "containment": 0.68,
       "body": 0.01,
       "verdict": "watch"
@@ -152,6 +152,14 @@
       "verdict": "watch"
     },
     {
+      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
+      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.24,
+      "containment": 0.59,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
       "a": "2026-05-03-kak-vybrat-ofd-2026",
       "b": "2026-05-17-ip-ili-ooo-chto-vybrat-2026",
       "title": 0.02,
@@ -162,7 +170,7 @@
     {
       "a": "2026-05-03-mspos-f20-obzor",
       "b": "2026-05-03-mspos-t-d3-mini-obzor",
-      "title": 0.22,
+      "title": 0.23,
       "containment": 0.59,
       "body": 0.04,
       "verdict": "watch"
@@ -176,26 +184,10 @@
       "verdict": "watch"
     },
     {
-      "a": "2026-05-01-ofd-dlya-ts-piot",
-      "b": "2026-05-03-kak-vybrat-ofd-2026",
-      "title": 0.16,
-      "containment": 0.58,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-ts-piot-podklyuchenie-instrukciya",
-      "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.24,
-      "containment": 0.58,
-      "body": 0,
-      "verdict": "watch"
-    },
-    {
       "a": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
       "b": "2026-08-10-markirovka-vody-kak-podklyuchit-poshagovaya-instrukciya",
       "title": 0.41,
-      "containment": 0.58,
+      "containment": 0.59,
       "body": 0.01,
       "verdict": "watch"
     },
@@ -234,17 +226,9 @@
     {
       "a": "2026-08-10-gis-epd-kak-podklyuchit-poshagovaya-instrukciya",
       "b": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.22,
+      "title": 0.23,
       "containment": 0.57,
       "body": 0.01,
-      "verdict": "watch"
-    },
-    {
-      "a": "2026-05-01-markirovka-molochki-msb",
-      "b": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
-      "title": 0.4,
-      "containment": 0.56,
-      "body": 0,
       "verdict": "watch"
     },
     {
@@ -260,6 +244,22 @@
       "b": "2026-06-17-poexzemplyarnyj-uchet",
       "title": 0.29,
       "containment": 0.55,
+      "body": 0.01,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-05-01-markirovka-molochki-msb",
+      "b": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
+      "title": 0.38,
+      "containment": 0.54,
+      "body": 0,
+      "verdict": "watch"
+    },
+    {
+      "a": "2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya",
+      "b": "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+      "title": 0.35,
+      "containment": 0.54,
       "body": 0.01,
       "verdict": "watch"
     },

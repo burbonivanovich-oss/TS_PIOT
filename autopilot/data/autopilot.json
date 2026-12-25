@@ -1,11 +1,11 @@
 {
   "version": 1,
   "startedAt": "2026-08-10",
-  "month": "2026-10",
+  "month": "2026-12",
   "counters": {
-    "new": 18,
-    "rewrite": 14,
-    "published": 27,
+    "new": 4,
+    "rewrite": 2,
+    "published": 3,
     "blockedDupes": 0,
     "quarantined": 0,
     "infraReleases": 0
@@ -13,6 +13,15 @@
   "inFlight": [],
   "quarantine": [],
   "history": [
+    {
+      "month": "2026-10",
+      "new": 18,
+      "rewrite": 14,
+      "published": 27,
+      "blockedDupes": 0,
+      "quarantined": 0,
+      "infraReleases": 0
+    },
     {
       "month": "2026-08",
       "new": 0,
@@ -22,7 +31,7 @@
       "quarantined": 0
     }
   ],
-  "lastRunAt": "2026-10-29T09:29:40.735Z",
+  "lastRunAt": "2026-12-25T01:34:57.724Z",
   "lastMigration": {
     "at": "2026-09-13T19:07:00.147Z",
     "actions": 6,

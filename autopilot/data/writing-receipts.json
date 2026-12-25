@@ -223,6 +223,27 @@
       "sha256": "42869d68863ffe04765b47fe3416286a4c029ada677a020f5f15cbc79a246a48",
       "runId": "2026-10-29-7d3ca2d2",
       "at": "2026-10-29T09:28:26.200Z"
+    },
+    "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti": {
+      "kind": "new",
+      "attempt": "2026-12-24T21:38:57.854Z/0/0",
+      "sha256": "8268181dedd12472963fa31019e414b207585383c81f1194bfe886ddf6f8b37a",
+      "runId": "2026-12-24-ce4db272",
+      "at": "2026-12-25T01:33:35.925Z"
+    },
+    "2026-05-01-onlayn-buhgalteriya-2026": {
+      "kind": "rewrite",
+      "attempt": "2026-12-24T21:38:57.875Z/0/0",
+      "sha256": "daf177e2849d50bfd63106e9ffc1488f95578a8169878dfb3bd84e25ed526dc5",
+      "runId": "2026-12-24-ce4db272",
+      "at": "2026-12-25T01:33:36.048Z"
+    },
+    "2026-05-03-buh-dlya-ip-usn": {
+      "kind": "rewrite",
+      "attempt": "2026-12-24T21:38:57.875Z/0/0",
+      "sha256": "e980ed118eeb6959bbcb61a0c20738cdaf2fe9ec827b41984753ae9c0c661169",
+      "runId": "2026-12-24-ce4db272",
+      "at": "2026-12-25T01:33:36.155Z"
     }
   }
 }

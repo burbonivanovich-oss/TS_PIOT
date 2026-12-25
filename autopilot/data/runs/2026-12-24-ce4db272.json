@@ -1,0 +1,116 @@
+{
+  "runId": "2026-12-24-ce4db272",
+  "date": "2026-12-24",
+  "kind": "day",
+  "createdAt": "2026-12-24T21:38:57.557Z",
+  "updatedAt": "2026-12-25T01:34:57.670Z",
+  "stages": {
+    "planned": {
+      "at": "2026-12-24T21:38:57.893Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 3,
+        "todayTarget": 4,
+        "debt": 43
+      }
+    },
+    "written": {
+      "at": "2026-12-25T01:33:36.171Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2026-12-25T01:34:57.637Z",
+      "publicationCapacity": {
+        "day": "2026-12-25",
+        "slotsRemaining": 18,
+        "needed": 66,
+        "impossible": true,
+        "shortfall": 48,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 3,
+            "remaining": 52
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 0,
+            "remaining": 14
+          }
+        }
+      },
+      "published": 3,
+      "acceptedWaiting": 5,
+      "results": [
+        {
+          "slug": "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "2026-05-01-onlayn-buhgalteriya-2026",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "2026-05-03-buh-dlya-ip-usn",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 0,
+        "orphansBefore": 19,
+        "orphansAfter": 19
+      }
+    },
+    "built": {
+      "at": "2026-12-25T01:34:57.636Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "aa878300c006093b5a95bc0caeab22903694490e763afe63c76a8b2e0c90f36d",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2026-12-24T21:38:57.893Z"
+    },
+    {
+      "stage": "written",
+      "at": "2026-12-25T01:33:36.171Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2026-12-25T01:34:57.637Z"
+    },
+    {
+      "stage": "built",
+      "at": "2026-12-25T01:34:57.670Z"
+    }
+  ],
+  "meta": {}
+}

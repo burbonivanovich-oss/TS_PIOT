@@ -445,14 +445,14 @@
         "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D1%8D%D1%82%D1%80%D0%BD"
       },
       "priorityScore": 29.3,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-10-04",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-05"
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya",
@@ -466,7 +466,7 @@
       "format": "explainer",
       "segment": "none",
       "score": 50.1,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-08-10",
       "dedupe": {
         "verdict": "ok",
@@ -484,7 +484,7 @@
         "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%B3%D0%B8%D1%81%20%D1%8D%D0%BF%D0%B4"
       },
       "priorityScore": 62.2,
-      "updatedAt": "2026-10-05"
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
@@ -1123,14 +1123,14 @@
         }
       },
       "priorityScore": 69.8,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
@@ -1230,13 +1230,14 @@
         }
       },
       "priorityScore": 101.8,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",

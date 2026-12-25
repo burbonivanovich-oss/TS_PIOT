@@ -1,116 +1,117 @@
 {
   "slug": "2026-05-01-onlayn-buhgalteriya-2026",
-  "checkedAt": "2026-05-19T00:00:00.000Z",
-  "checkedBy": "claude-opus-4-7+websearch",
-  "method": "manual-with-websearch",
-  "summary": {
-    "totalClaims": 16,
-    "checked": 8,
-    "match": 8,
-    "mismatch": 0,
-    "uncertain": 0,
-    "missing": 0,
-    "overallStatus": "verified-no-critical",
-    "criticalIssues": 0,
-    "note": "Статья — обзор рынка онлайн-бухгалтерий. Цены и функционал сервисов класс B (рыночные данные). Контур.Эльба «от 270 ₽ (Эконом) до 1 660 ₽ (Супер Премиум)» — соответствует актуальной странице тарифов (Эконом 272 ₽/мес, Супер Премиум 1 661 ₽/мес). Моё дело, 1С:Фреш, Тинькофф Бухгалтерия, СБИС — корректные позиционирования и базовые тарифы. Порог НДС 60 млн ₽ для УСН — точно по 176-ФЗ от 12.07.2024. Технические описания ЭДО, УПД, ГИС МТ корректны. НПА с конкретными номерами в статье не упоминаются — снижает риск ошибки. Юр. сущности (СФР, ФНС, Росстат, ЕНП, ЕНС) — корректные."
-  },
-  "claims": [
+  "checkedAt": "2026-12-25T01:33:30.025Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "П. 1 ст. 346.16 НК РФ; П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026.; Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ.; Тот же обзор, раздел о взносах.; Пп. 8 п. 1 ст. 23 НК РФ.",
+  "npa": [
     {
-      "id": "c1-elba-prices",
-      "type": "MONEY",
-      "raw": "Контур.Эльба от 270 ₽ («Эконом») до 1 660 ₽ («Супер Премиум»)",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.92,
-      "expectedValue": "Эконом 272 ₽/мес (3 264 ₽/год), Супер Премиум 1 661 ₽/мес (19 932 ₽/год). Цифры в статье округлены, отражают актуальный тарифный план.",
-      "sources": [
-        "https://kontur.ru/elba/price"
-      ]
+      "kind": "nk",
+      "number": "346.16",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/2428f19fbea7040de2388dd179c39e787cc0d07d/",
+      "scope": "П. 1 ст. 346.16 НК РФ: перечень расходов на УСН."
     },
     {
-      "id": "c2-moedelo-prices",
-      "type": "MONEY",
-      "raw": "Моё дело от 1 500 ₽ до 3 500 ₽",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.75,
-      "expectedValue": "Рыночные тарифы Моё дело начинаются примерно с 1 500–1 700 ₽/мес для ИП на УСН без сотрудников и доходят до 4 000+ ₽ для расширенных тарифов. Диапазон допустим (класс B).",
-      "sources": []
+      "kind": "nk",
+      "number": "145",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "scope": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026."
     },
     {
-      "id": "c3-1c-fresh-prices",
-      "type": "MONEY",
-      "raw": "1С:Фреш от 700 ₽",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.75,
-      "expectedValue": "1С:Фреш стартует от ~700–800 ₽/мес за базовое подключение к 1С:Бухгалтерия 8. Допустимо.",
-      "sources": []
-    },
-    {
-      "id": "c4-usn-nds-60mln",
-      "type": "MONEY",
-      "raw": "ИП и ООО на УСН с доходом свыше 60 млн ₽ — обязаны платить НДС",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.98,
-      "expectedValue": "ФЗ № 176-ФЗ от 12.07.2024: при превышении 60 млн ₽ за предыдущий год — обязанность по НДС с 01.01 следующего года.",
-      "sources": [
-        "https://media.nalog.ru/html/sites/www.new.nalog.ru/files/media/metodichka.pdf",
-        "https://www.glavbukh.ru/art/391050-kak-na-usn-poluchit-osvobojdenie-ot-nds"
-      ]
-    },
-    {
-      "id": "c5-edo-upd",
-      "type": "TECHNICAL",
-      "raw": "УПД с кодами маркировки через ЭДО для маркированных товаров",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.95,
-      "expectedValue": "УПД с кодами Data Matrix — обязательное требование при работе с маркированной продукцией. Передача через операторов ЭДО (Контур.Диадок, СБИС, Такском) — стандарт.",
-      "sources": [
-        "https://честныйзнак.рф/"
-      ]
-    },
-    {
-      "id": "c6-gis-mt",
-      "type": "TECHNICAL",
-      "raw": "ГИС МТ («Честный знак») — государственная информационная система мониторинга товаров",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.98,
-      "expectedValue": "Название корректно. Оператор — ЦРПТ.",
-      "sources": [
-        "https://честныйзнак.рф/"
-      ]
-    },
-    {
-      "id": "c7-sfr",
-      "type": "TECHNICAL",
-      "raw": "СФР — Социальный фонд России",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.98,
-      "expectedValue": "СФР — официальное название с 01.01.2023 (объединение ПФР и ФСС). Сдают ЕФС-1.",
-      "sources": [
-        "https://sfr.gov.ru/"
-      ]
-    },
-    {
-      "id": "c8-kudir",
-      "type": "TECHNICAL",
-      "raw": "КУДиР для УСН + срок хранения документов 3 года",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.95,
-      "expectedValue": "КУДиР — обязательный регистр для УСН (Приказ Минфина № 135н). Срок хранения первички — 5 лет по 402-ФЗ; ФНС может запросить за 3 года глубины проверки. В статье указано «3 года» как срок возможного запроса — допустимо.",
-      "sources": []
+      "kind": "nk",
+      "number": "23",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/",
+      "scope": "Пп. 8 п. 1 ст. 23 НК РФ."
     }
   ],
-  "recommendations": [
-    "Не применено: статья корректна. Цены в class B (рыночные), диапазоны допустимы.",
-    "Можно (опционально): добавить ссылку на источник тарифов Контур.Эльба для верифицируемости.",
-    "Можно (по желанию): срок хранения первички — 5 лет по 402-ФЗ; в статье упомянуто 3 года как глубина запроса ФНС — это разные сроки, можно уточнить."
-  ],
-  "nextReview": "2026-08-09"
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; свежие снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c11",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/2428f19fbea7040de2388dd179c39e787cc0d07d/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1460,
+      "line": 36,
+      "context": "оды минус расходы» | Учёт расходов по [закрытому перечню из Налогового кодекса](https://www.consultant.ru/document/cons_doc_LAW_28165/2428f19fbea7040de2388dd179c39e787cc0d07d/) и документы к ним | | Патент | Учёт доходов для контроля лимита, взносы, сроки",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 346.16 НК РФ: перечень расходов на УСН."
+    },
+    {
+      "id": "c12",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2689,
+      "line": 52,
+      "context": "1. **Порог НДС.** Для упрощёнки он остаётся [20 млн рублей за 2025–2028 годы](https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/), раньше планировали снизить. Убедитесь, что сервис не предупреждает вас о НДС",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026."
+    },
+    {
+      "id": "c13",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33384/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2924,
+      "line": 53,
+      "context": "упреждает вас о НДС по старой цифре 15 млн. 2. **НДФЛ.** [С 1 января 2027 года](https://www.consultant.ru/legalnews/33384/) единую шкалу от 13 до 22% применяют к большинству доходов физлиц. Это важно, е",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ."
+    },
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33384/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3134,
+      "line": 54,
+      "context": "ите зарплату или дивиденды. 3. **Взносы на травматизм.** [С 1 января 2027 года](https://www.consultant.ru/legalnews/33384/) ими занимается налоговая. Платёжки и отчёты в программе должны измениться. По",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ."
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6538,
+      "line": 101,
+      "context": "периода. - **Не сохраняют архив.** Налоговые документы [нужно хранить пять лет](https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/), и обязанность лежит на вас, а не на сервисе. Раз в квартал скачивайте книгу у",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 8 п. 1 ст. 23 НК РФ."
+    }
+  ]
 }

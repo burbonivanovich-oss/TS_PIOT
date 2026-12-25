@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-10-29",
+  "generatedAt": "2026-12-25",
   "items": [
-    {
-      "slug": "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-10-05T05:01:14.003Z"
-    },
-    {
-      "slug": "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-10-05T05:21:54.345Z"
-    },
-    {
-      "slug": "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-10-29T09:29:19.732Z"
-    },
     {
       "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
       "kind": "new",
@@ -30,6 +12,26 @@
       "kind": "new",
       "score": 100,
       "acceptedAt": "2026-10-29T09:29:20.047Z"
+    },
+    {
+      "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-12-25T01:34:37.763Z"
+    },
+    {
+      "slug": "2026-05-01-onlayn-buhgalteriya-2026",
+      "kind": "rewrite",
+      "score": 100,
+      "acceptedAt": "2026-12-25T01:34:37.970Z",
+      "stagedFile": "release-drafts/2026-05-01-onlayn-buhgalteriya-2026.mdx"
+    },
+    {
+      "slug": "2026-05-03-buh-dlya-ip-usn",
+      "kind": "rewrite",
+      "score": 100,
+      "acceptedAt": "2026-12-25T01:34:38.171Z",
+      "stagedFile": "release-drafts/2026-05-03-buh-dlya-ip-usn.mdx"
     }
   ]
 }

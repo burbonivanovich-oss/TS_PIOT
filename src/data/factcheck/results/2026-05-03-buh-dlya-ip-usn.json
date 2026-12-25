@@ -1,35 +1,255 @@
 {
   "slug": "2026-05-03-buh-dlya-ip-usn",
-  "checkedAt": "2026-05-19T12:00:00.000Z",
-  "checkedBy": "claude-opus-4-7+websearch",
-  "method": "manual-with-websearch",
+  "checkedAt": "2026-12-25T01:33:29.691Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Ст. 346.24 НК РФ, действует для ИП и организаций на УСН.; П. 7 ст. 346.21 НК РФ; годовой налог ИП — не позднее 28 апреля.; П. 1 ст. 346.23 НК РФ; организации — 25 марта.; П. 9 ст. 58 НК РФ; изменения с 01.04.2027 отмечены в research.; Пп. 1 п. 1.2 ст. 430 НК РФ, взносы ИП за себя.; П. 2 ст. 432 НК РФ; Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ.; Тот же обзор, раздел о взносах; касается расчётных периодов с 2027 года.; П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026.; Пп. 8 п. 1 ст. 23 НК РФ.; П. 1 ст. 119 НК РФ. Размер не назван",
+  "npa": [
+    {
+      "kind": "nk",
+      "number": "346.24",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/c162be057d180c36b4db06e71ad376bd0a160898/",
+      "scope": "Ст. 346.24 НК РФ, действует для ИП и организаций на УСН."
+    },
+    {
+      "kind": "nk",
+      "number": "346.21",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/",
+      "scope": "П. 7 ст. 346.21 НК РФ; годовой налог ИП — не позднее 28 апреля."
+    },
+    {
+      "kind": "nk",
+      "number": "346.23",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/051edffc72ec0bb6fb9c14a883b2ec4de75cfe8c/",
+      "scope": "П. 1 ст. 346.23 НК РФ; организации — 25 марта."
+    },
+    {
+      "kind": "nk",
+      "number": "58",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/16beab15150ef95aab09458473185ea218811e56/",
+      "scope": "П. 9 ст. 58 НК РФ; изменения с 01.04.2027 отмечены в research."
+    },
+    {
+      "kind": "nk",
+      "number": "430",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "scope": "Пп. 1 п. 1.2 ст. 430 НК РФ, взносы ИП за себя."
+    },
+    {
+      "kind": "nk",
+      "number": "432",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/",
+      "scope": "П. 2 ст. 432 НК РФ: фиксированная часть — 28 декабря, 1% — 1 июля следующего года."
+    },
+    {
+      "kind": "nk",
+      "number": "145",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "scope": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026."
+    },
+    {
+      "kind": "nk",
+      "number": "23",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/",
+      "scope": "Пп. 8 п. 1 ст. 23 НК РФ."
+    },
+    {
+      "kind": "nk",
+      "number": "119",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/d9beb5691273fac122dfc8c6257fedd2b31116ca/",
+      "scope": "П. 1 ст. 119 НК РФ. Размер не назван: с 01.01.2027 норма меняется."
+    }
+  ],
   "summary": {
-    "totalClaims": 22,
-    "checked": 22,
-    "match": 18,
-    "mismatch": 4,
-    "uncertain": 0,
-    "missing": 0,
-    "overallStatus": "fixed-with-critical-corrections",
-    "criticalIssues": 3,
-    "note": "Три критические правки: (1) порог НДС на УСН 60 млн → 20 млн с 01.01.2026 (ФЗ 425-ФЗ от 28.11.2025); (2) диапазон 60–450 млн → 20–490,5 млн; (3) прогрессивная шкала НДФЛ — пятиступенчатая (13/15/18/20/22), вступила в силу 01.01.2025, не 'с 2024'."
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; свежие снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
   },
-  "claims": [
-    { "id": "c-vat-threshold", "raw": "С 2025 года ИП на УСН платит НДС при доходах свыше 60 млн", "status": "mismatch", "severity": "critical", "confidence": 0.98, "expectedValue": "С 01.01.2026 порог снижен до 20 млн ₽ (ФЗ 425-ФЗ от 28.11.2025)", "action": "rewrite", "applied": true },
-    { "id": "c-vat-range", "raw": "доходы 60–450 млн рублей платят НДС", "status": "mismatch", "severity": "critical", "confidence": 0.98, "expectedValue": "20–490,5 млн с 2026; льготные ставки 5%/7% или основная 22%", "action": "rewrite", "applied": true },
-    { "id": "c-ndfl-progressive", "raw": "С 2024 года: 13% до 2,4 млн, 15% на превышение", "status": "mismatch", "severity": "critical", "confidence": 0.98, "expectedValue": "С 01.01.2025: 5 ступеней 13/15/18/20/22% (ФЗ 176-ФЗ от 12.07.2024)", "action": "rewrite", "applied": true },
-    { "id": "c-vat-checklist", "raw": "Поддерживает ли НДС (если доход превышает 60 млн)?", "status": "mismatch", "severity": "moderate", "confidence": 0.95, "action": "rewrite", "applied": true },
-    { "id": "c-ens-2025", "raw": "С 2025 года авансы УСН через ЕНС", "status": "match", "severity": "none", "confidence": 0.95, "note": "Точнее с 2023, но и в 2025 корректно — обязанность сохраняется." },
-    { "id": "c-knd-1110355", "raw": "Приказ ФНС № ЕД-7-8/1047@ от 02.11.2022 (КНД 1110355)", "status": "match", "severity": "none", "confidence": 0.98 },
-    { "id": "c-strahvznosy-300k", "raw": "Дополнительный взнос ИП 1% свыше 300 000 ₽ (ст. 430 НК РФ)", "status": "match", "severity": "none", "confidence": 0.98 },
-    { "id": "c-shtraf-119", "raw": "Штраф от 5% до 30% по ст. 119 НК РФ", "status": "match", "severity": "none", "confidence": 0.95 },
-    { "id": "c-shtraf-126", "raw": "200 ₽ за непредставленное уведомление (ст. 126 НК РФ)", "status": "match", "severity": "none", "confidence": 0.9, "note": "Норма корректна; ФНС применяет мораторий де-факто, но в законе сумма указана верно." }
-  ],
-  "recommendations": [
-    "Применено: порог НДС 60 → 20 млн с 2026.",
-    "Применено: диапазон 20–490,5 млн.",
-    "Применено: пятиступенчатая шкала НДФЛ с 2025 (13/15/18/20/22).",
-    "Применено: updatedDate=2026-05-19."
-  ],
-  "nextReview": "2026-08-10"
+  "results": [
+    {
+      "id": "c21",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c162be057d180c36b4db06e71ad376bd0a160898/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 500,
+      "line": 11,
+      "context": "дов Предприниматель на упрощёнке [обязан вести книгу учёта доходов и расходов](https://www.consultant.ru/document/cons_doc_LAW_28165/c162be057d180c36b4db06e71ad376bd0a160898/) — КУДиР. Сервис заполняет её по банковской выписке, данным кассы и операциям,",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 346.24 НК РФ, действует для ИП и организаций на УСН."
+    },
+    {
+      "id": "c22",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1109,
+      "line": 19,
+      "context": "Расчёт авансовых платежей по УСН [Авансы по УСН платят не позднее 28-го числа](https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/) месяца после отчётного периода: в апреле, июле и октябре. Налог за год ИП плат",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 7 ст. 346.21 НК РФ; годовой налог ИП — не позднее 28 апреля."
+    },
+    {
+      "id": "c23",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/051edffc72ec0bb6fb9c14a883b2ec4de75cfe8c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1470,
+      "line": 23,
+      "context": "ходах». ### 3. Годовая декларация по УСН [Срок для ИП — не позднее 25 апреля](https://www.consultant.ru/document/cons_doc_LAW_28165/051edffc72ec0bb6fb9c14a883b2ec4de75cfe8c/) следующего года, для организаций — 25 марта. Сервис должен сформировать деклар",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 346.23 НК РФ; организации — 25 марта."
+    },
+    {
+      "id": "c24",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/16beab15150ef95aab09458473185ea218811e56/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1928,
+      "line": 27,
+      "context": "ому инспекции нужно сообщить сумму. [Уведомление подают не позднее 25-го числа](https://www.consultant.ru/document/cons_doc_LAW_19671/16beab15150ef95aab09458473185ea218811e56/) месяца, в котором наступает срок уплаты. Без него деньги лежат на едином счёте",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 9 ст. 58 НК РФ; изменения с 01.04.2027 отмечены в research."
+    },
+    {
+      "id": "c25",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2332,
+      "line": 31,
+      "context": "ованная часть взносов [за 2026 год — 57 390 рублей, за 2027 год — 61 154 рубля](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/). С дохода больше 300 000 рублей добавляется ещё 1%. [Фиксированную часть плат",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ, взносы ИП за себя."
+    },
+    {
+      "id": "c26",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2559,
+      "line": 33,
+      "context": ". [Фиксированную часть платят не позднее 28 декабря, а 1% — не позднее 1 июля](https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/) следующего года. Сервис должен считать обе части, учитывать их при расчёте нал",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 432 НК РФ: фиксированная часть — 28 декабря, 1% — 1 июля следующего года."
+    },
+    {
+      "id": "c27",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33384/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3027,
+      "line": 39,
+      "context": "о 22%: ставка растёт вместе с годовым доходом работника. [С 1 января 2027 года](https://www.consultant.ru/legalnews/33384/) эту шкалу распространяют на большинство доходов физлиц. Спросите у поддержки,",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ."
+    },
+    {
+      "id": "c28",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33384/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3424,
+      "line": 43,
+      "context": "то сервис отправляет и те и другие. [Взносы на травматизм с 1 января 2027 года](https://www.consultant.ru/legalnews/33384/) переходят под управление налоговой, так что платёжки и отчёты по ним тоже долж",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс изменений с января 2027 года, раздел НДФЛ."
+    },
+    {
+      "id": "c29",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4265,
+      "line": 57,
+      "context": "рощёнке начинают, когда доход превысил порог: [20 млн рублей за 2025–2028 годы](https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/). Снижение порога до 15 млн рублей отложили на 2029 год, хотя в старых обзорах",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 145 НК РФ в ред. закона № 228-ФЗ от 04.07.2026."
+    },
+    {
+      "id": "c30",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5600,
+      "line": 74,
+      "context": "скачивать в любой момент. Закон требует [хранить налоговые документы пять лет](https://www.consultant.ru/document/cons_doc_LAW_19671/dfdebc3924e7af2bdd0afedcf17a119a7e191b07/), даже если вы сменили сервис. - **Нет напоминаний.** За опоздание с декларацие",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 8 п. 1 ст. 23 НК РФ."
+    },
+    {
+      "id": "c31",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/d9beb5691273fac122dfc8c6257fedd2b31116ca/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5798,
+      "line": 75,
+      "context": "сервис. - **Нет напоминаний.** За опоздание с декларацией [предусмотрен штраф](https://www.consultant.ru/document/cons_doc_LAW_19671/d9beb5691273fac122dfc8c6257fedd2b31116ca/), и он растёт с каждым месяцем просрочки. - **Обновления с опозданием.** Каждый",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 119 НК РФ. Размер не назван: с 01.01.2027 норма меняется."
+    }
+  ]
 }
