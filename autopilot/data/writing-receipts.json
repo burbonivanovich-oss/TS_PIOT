@@ -244,6 +244,27 @@
       "sha256": "e980ed118eeb6959bbcb61a0c20738cdaf2fe9ec827b41984753ae9c0c661169",
       "runId": "2026-12-24-ce4db272",
       "at": "2026-12-25T01:33:36.155Z"
+    },
+    "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha": {
+      "kind": "new",
+      "attempt": "2026-12-25T02:14:46.662Z/0/0",
+      "sha256": "ace34dc7ae7bf83f9b4794c8c0d0a0ebdbee9da14fb308dbc13e0256554108bb",
+      "runId": "2026-12-25-bda18e66",
+      "at": "2026-12-25T02:23:47.433Z"
+    },
+    "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator": {
+      "kind": "new",
+      "attempt": "2026-12-25T02:14:46.694Z/0/0",
+      "sha256": "4bebe00aa03e875b9c13cb796d003b5f6060d0ee34c201e754341b83d0a1f1c7",
+      "runId": "2026-12-25-bda18e66",
+      "at": "2026-12-25T02:23:47.816Z"
+    },
+    "2026-05-01-markirovka-molochki-msb": {
+      "kind": "rewrite",
+      "attempt": "2026-12-25T02:14:46.717Z/0/0",
+      "sha256": "da3254342639657106d26ce708258e61a2456cc57f8e13c30cf98c3a320b4589",
+      "runId": "2026-12-25-bda18e66",
+      "at": "2026-12-25T02:23:48.128Z"
     }
   }
 }

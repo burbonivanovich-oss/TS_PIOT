@@ -1267,13 +1267,14 @@
         }
       },
       "priorityScore": 100.4,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
@@ -1302,13 +1303,14 @@
         }
       },
       "priorityScore": 99,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2026-12-25"
     },
     {
       "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
@@ -3606,6 +3608,37 @@
       "priorityScore": 33.7
     },
     {
+      "slug": "2026-08-10-fiskalnyy-nakopitel-kak-vybrat-roznice-kriterii-i-tipichnye-oshibki",
+      "title": "Фискальный накопитель: как выбрать рознице — критерии и типичные ошибки",
+      "keywords": [
+        "как выбрать фискальный накопитель",
+        "фискальный накопитель сравнение",
+        "фискальный накопитель  рознице"
+      ],
+      "entity": "фискальный накопитель",
+      "intent": "choose",
+      "format": "comparison",
+      "segment": "retail",
+      "score": 32.4,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
+          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 32.4
+    },
+    {
       "slug": "dogovor-po-edo-kak-podpisat-elektronnoy-podpisyu",
       "title": "Договор по ЭДО: как подписать электронной подписью",
       "entity": "ЭДО",
@@ -3821,39 +3854,6 @@
         "advice": "",
         "related": []
       },
-      "deferredAt": "2026-12-24",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-fiskalnyy-nakopitel-kak-vybrat-roznice-kriterii-i-tipichnye-oshibki",
-      "title": "Фискальный накопитель: как выбрать рознице — критерии и типичные ошибки",
-      "keywords": [
-        "как выбрать фискальный накопитель",
-        "фискальный накопитель сравнение",
-        "фискальный накопитель  рознице"
-      ],
-      "entity": "фискальный накопитель",
-      "intent": "choose",
-      "format": "comparison",
-      "segment": "retail",
-      "score": 32.4,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: как выбрать — критерии и типичные ошибки». Обязательна ссылка на /blog/2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-molochnoy-produkcii-kak-vybrat-kriterii-i-tipichnye-oshibki",
-          "2026-08-10-markirovka-vody-kak-vybrat-selleru-na-marketpleyse-kriterii-i-tipichnye-oshibki"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 32.4,
       "deferredAt": "2026-12-24",
       "deferredReason": "buffer-rebalanced"
     },

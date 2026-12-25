@@ -1,107 +1,263 @@
 {
   "slug": "2026-05-01-markirovka-molochki-msb",
-  "checkedAt": "2026-05-19T00:00:00.000Z",
-  "checkedBy": "claude-opus-4-7+websearch",
-  "method": "manual-with-websearch",
-  "summary": {
-    "totalClaims": 21,
-    "checked": 7,
-    "match": 6,
-    "mismatch": 0,
-    "incompleteContext": 1,
-    "uncertain": 0,
-    "missing": 0,
-    "overallStatus": "match-no-fixes",
-    "criticalIssues": 0,
-    "note": "Статья хорошо выверена. Все ключевые даты этапов маркировки молочной продукции 2021–2026 подтверждены. Дедлайн ТС ПИоТ 01.07.2026 корректен. ПП РФ № 2099 от 15.12.2020 (правила маркировки) и ПП РФ № 2362 от 28.12.2022 (поэкземплярный учёт молочки) — действующие документы. Дата 01.11.2026 для поэкземплярного учёта продукции со сроком хранения >40 дней — корректна; в свежих новостях обсуждается возможная замена на партионный учёт, но юридически закреплённая дата — 01.11.2026. Раздел штрафов отсутствует — нечего фактчекить по ст. 15.12."
-  },
-  "claims": [
+  "checkedAt": "2026-12-25T02:23:36.763Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "П. 82 правил, ред. ПП № 745 от 15.06.2026.; П. 82 правил: продукция со сроком годности более 40 суток, номер партии в сделках между участниками.; П. 82 правил: срок годности до 40 суток включительно.; П. 83 правил в ред. ПП № 745; прежние 3 рабочих дня — п. 82(1), до 31.05.2025.; П. 99 правил: вывод не через розничную продажу, кроме общепита.; Пп. в(2) п. 3 ПП № 2099: наборы и групповые упаковки, вывод и оборот.; Пп. г п. 3 ПП № 2099: КФХ и сельхозкооперативы.; Оператор: в рознице поштучный вывод, номер партии подставляется автоматически.; Оператор: старые остатки передают без номера партии.; П. 7, 8 правил: подпись, распознавание кодов, договор с ОФД.; Раздел II перечня ПП № 1944, пункты 1–6 действуют для всей розницы.; П. 7 раздела II перечня, введён ПП № 244 от 07.03.2026.; П. 3 правил.; Ч. 2 ст. 15.12 КоАП РФ: юридические лица.; Ч. 2 ст. 15.12 КоАП РФ: должностные лица.",
+  "npa": [
     {
-      "id": "c-date-01.11.2026-peu",
-      "type": "DATE_TEXT",
-      "raw": "1 ноября 2026 — переход на поэкземплярный учёт молочной продукции >40 дней",
-      "context": "Ключевые изменения 2026",
-      "status": "incomplete-context",
-      "severity": "low",
-      "confidence": 0.9,
-      "expectedValue": "С 01.11.2026 — переход на поэкземплярный учёт для молочной продукции со сроком хранения более 40 суток (ПП РФ № 2099 в ред. 26.11.2024). Параллельно прорабатывается замена на партионный учёт — следить за обновлениями.",
-      "explanation": "Политика B1: оставляем якорь, новости о возможной замене на партионный учёт не превращают дату в ошибку — она пока действующая.",
-      "sources": [
-        "https://www.consultant.ru/document/cons_doc_LAW_371342/",
-        "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/kogda-nachnetsya-obyazatelnaya-markirovka-molochnoy-produktsii-sroki-i-etapy-markirovki-moloka",
-        "https://www.retail.ru/news/pravila-markirovki-molochnoy-produktsii-dopolnyat-mekhanizmom-partionnogo-ucheta-27-yanvarya-2026-273814/"
-      ],
-      "action": "monitor",
-      "actionDetail": "Не правим текст. Помечаем для следующего reviewDate.",
-      "applied": false
-    },
-    {
-      "id": "c-date-2021-stages",
-      "type": "DATE_TEXT",
-      "raw": "20.01.2021 регистрация / 01.06.2021 мороженое и сыры / 01.09.2021 >40 дней / 01.12.2021 <40 дней",
-      "context": "История этапов маркировки молочной продукции",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.95,
-      "expectedValue": "Эти даты соответствуют этапам, утверждённым ПП РФ № 2099 от 15.12.2020",
-      "sources": [
-        "https://markirovka.ru/knowledge/tovarnye-gruppy/molochnaya-produkciya/kogda-nachnetsya-obyazatelnaya-markirovka-molochnoy-produktsii-sroki-i-etapy-markirovki-moloka"
-      ]
-    },
-    {
-      "id": "c-date-31.03.2022",
-      "type": "DATE_DMY",
-      "raw": "31.03.2022 — завершение маркировки остатков",
-      "context": "2022 год",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.9
-    },
-    {
-      "id": "c-date-01.09.2022-rezhim",
-      "type": "DATE_TEXT",
-      "raw": "01.09.2022 — запуск разрешительного режима для молочки на кассах",
-      "context": "2022 год",
-      "status": "match",
-      "severity": "none",
-      "confidence": 0.9,
-      "expectedValue": "Разрешительный режим для молочной продукции на кассах действительно начал внедряться поэтапно с 2022 года для крупного ритейла; для МСБ — позднее. Формулировка статьи общая и допустимая."
-    },
-    {
-      "id": "c-ts-piot-01.07.2026",
-      "type": "DATE_TEXT",
-      "raw": "ТС ПИоТ на кассе с 01.07.2026",
-      "context": "Чек-лист рознице",
-      "status": "match",
-      "severity": "none",
-      "confidence": 1.0,
-      "expectedValue": "01.07.2026 — обязательность ТС ПИоТ для всех маркированных категорий"
-    },
-    {
-      "id": "c-code-price-50kop",
-      "type": "MONEY",
-      "raw": "Код маркировки стоит 50 копеек без НДС",
-      "context": "Стоимость кодов для производителей",
-      "status": "match",
-      "severity": "none",
-      "confidence": 1.0,
-      "expectedValue": "50 коп. без НДС — действующая ставка ЦРПТ"
-    },
-    {
-      "id": "c-data-matrix-format",
-      "type": "TECH",
-      "raw": "Data Matrix",
-      "context": "Формат кода маркировки",
-      "status": "match",
-      "severity": "none",
-      "confidence": 1.0,
-      "expectedValue": "Data Matrix — стандартный формат GS1 для маркировки в «Честном знаке»"
+      "kind": "pp",
+      "number": "745",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "scope": "ПП № 745 от 15.06.2026 внесло учёт партий в правила ПП № 2099."
     }
   ],
-  "recommendations": [
-    "Статья не требует правок.",
-    "Следить за судьбой инициативы по замене поэкземплярного учёта молочки >40 дней на партионный — возможна правка в августе 2026.",
-    "В будущем добавить раздел «Штрафы» со ссылкой на ст. 15.12 ч. 2 КоАП — сейчас он отсутствует."
-  ],
-  "nextReview": "2026-08-04"
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; свежие снимки сохранены в claim-evidence. Практические советы и собственные расчёты без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c13",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 767,
+      "line": 9,
+      "context": "вление правительства № 745, они вошли в [правила маркировки молочной продукции](https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/). Три ближайшие точки: - Товары со сроком годности больше 40 суток: номер пар",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 82 правил, ред. ПП № 745 от 15.06.2026."
+    },
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 974,
+      "line": 13,
+      "context": "ары со сроком годности больше 40 суток: номер партии передают [с 1 ноября 2026](https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/) года. - Групповые упаковки и наборы: продажи и передачу между компаниями показ",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 82 правил: продукция со сроком годности более 40 суток, номер партии в сделках между участниками."
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1185,
+      "line": 14,
+      "context": "ры: продажи и передачу между компаниями показывают в системе [с 1 февраля 2027](https://www.consultant.ru/document/cons_doc_LAW_371342/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/) года. - Товары со сроком годности до 40 суток включительно: номер партии нужен",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. в(2) п. 3 ПП № 2099: наборы и групповые упаковки, вывод и оборот."
+    },
+    {
+      "id": "c16",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1379,
+      "line": 15,
+      "context": "о сроком годности до 40 суток включительно: номер партии нужен [с 1 марта 2027](https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/) года. Смотрите на срок годности, который установил производитель, а не на ост",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 82 правил: срок годности до 40 суток включительно."
+    },
+    {
+      "id": "c17",
+      "type": "LINK",
+      "raw": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/dairy/",
+      "groups": [
+        "xn--80ajghhoc2aj1c8b.xn--p1ai"
+      ],
+      "offset": 2496,
+      "line": 25,
+      "context": "ждой упаковки, а номер партии система подставит сама, [поясняет «Честный знак»](https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/dairy/). Чем отличаются два способа учёта, рассказано в статье про [объёмно-сортовой и",
+      "expected_source": "честныйзнак.рф",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Оператор: в рознице поштучный вывод, номер партии подставляется автоматически."
+    },
+    {
+      "id": "c18",
+      "type": "LINK",
+      "raw": "https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/dairy/",
+      "groups": [
+        "xn--80ajghhoc2aj1c8b.xn--p1ai"
+      ],
+      "offset": 3124,
+      "line": 29,
+      "context": "одавать и передавать по-старому, это прямо указано в [ответах «Честного знака»](https://xn--80ajghhoc2aj1c8b.xn--p1ai/business/projects/dairy/). Поэтому какое-то время на складе будут лежать упаковки обоих видов. Не придум",
+      "expected_source": "честныйзнак.рф",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Оператор: старые остатки передают без номера партии."
+    },
+    {
+      "id": "c19",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/f6b53d1b0f22ceb61c6218ed5d33b5e60c33804f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3924,
+      "line": 43,
+      "context": "вор с оператором фискальных данных названы в [требованиях к участникам оборота](https://www.consultant.ru/document/cons_doc_LAW_371342/f6b53d1b0f22ceb61c6218ed5d33b5e60c33804f/). Порядок настройки с нуля расписан в [пошаговой инструкции по подключению](/bl",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 7, 8 правил: подпись, распознавание кодов, договор с ОФД."
+    },
+    {
+      "id": "c20",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4389,
+      "line": 47,
+      "context": "ими сторонами, должен уйти в систему [не позже чем через 24 часа после приёмки](https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/) и до передачи товара дальше. Отправляет его оператор ЭДО, но подпись нужна от",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 83 правил в ред. ПП № 745; прежние 3 рабочих дня — п. 82(1), до 31.05.2025."
+    },
+    {
+      "id": "c21",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/0b58499536c144b7f95a2f65f6e6840380f3c8ab/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5063,
+      "line": 55,
+      "context": "дажей касса проверяет код в системе. [Перечень запретов для молочной продукции](https://www.consultant.ru/document/cons_doc_LAW_462894/0b58499536c144b7f95a2f65f6e6840380f3c8ab/) включает такие случаи: - код не найден в системе; - товар уже выведен из обор",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Раздел II перечня ПП № 1944, пункты 1–6 действуют для всей розницы."
+    },
+    {
+      "id": "c22",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_462894/0b58499536c144b7f95a2f65f6e6840380f3c8ab/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5481,
+      "line": 64,
+      "context": "ет установленному формату. Весной добавится ещё одна причина: [с 1 марта 2027](https://www.consultant.ru/document/cons_doc_LAW_462894/0b58499536c144b7f95a2f65f6e6840380f3c8ab/) года нельзя продать товар, если его ветеринарный документ аннулирован. Как про",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 7 раздела II перечня, введён ПП № 244 от 07.03.2026."
+    },
+    {
+      "id": "c23",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5980,
+      "line": 68,
+      "context": "оя Выброшенную пачку нужно вывести из оборота. На это даётся [три рабочих дня](https://www.consultant.ru/document/cons_doc_LAW_371342/010d83351722dcebde292082e68bf8201f3716fd/) с даты акта или другого первичного документа. В сведениях указывают причину, к",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 99 правил: вывод не через розничную продажу, кроме общепита."
+    },
+    {
+      "id": "c24",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6516,
+      "line": 72,
+      "context": "чилась. Они могли не маркировать молочную продукцию только [до 1 сентября 2024](https://www.consultant.ru/document/cons_doc_LAW_371342/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/) года. Сейчас правила общие для завода и небольшой сыроварни. Производитель пр",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. г п. 3 ПП № 2099: КФХ и сельхозкооперативы."
+    },
+    {
+      "id": "c25",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_371342/a07344fb8a939c43f942a41a9268ba81033dc80f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7505,
+      "line": 89,
+      "context": "есь с типографией. ### Что маркировать не нужно [Правила не распространяются](https://www.consultant.ru/document/cons_doc_LAW_371342/a07344fb8a939c43f942a41a9268ba81033dc80f/) на продукцию массой нетто 30 граммов и меньше, детское питание для детей до тр",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 3 правил."
+    },
+    {
+      "id": "c26",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 8434,
+      "line": 101,
+      "context": "а без обязательной маркировки юрлицу грозит [штраф от 50 000 до 300 000 рублей](https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/) с конфискацией. Для должностных лиц это [штраф от 5 000 до 10 000 рублей](http",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 ст. 15.12 КоАП РФ: юридические лица."
+    },
+    {
+      "id": "c27",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 8605,
+      "line": 101,
+      "context": "15b/) с конфискацией. Для должностных лиц это [штраф от 5 000 до 10 000 рублей](https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/), товар тоже изымают. За неверные или опоздавшие сведения есть отдельная норма.",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 ст. 15.12 КоАП РФ: должностные лица."
+    }
+  ]
 }

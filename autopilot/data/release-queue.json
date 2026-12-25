@@ -14,12 +14,6 @@
       "acceptedAt": "2026-10-29T09:29:20.047Z"
     },
     {
-      "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-12-25T01:34:37.763Z"
-    },
-    {
       "slug": "2026-05-01-onlayn-buhgalteriya-2026",
       "kind": "rewrite",
       "score": 100,
@@ -32,6 +26,31 @@
       "score": 100,
       "acceptedAt": "2026-12-25T01:34:38.171Z",
       "stagedFile": "release-drafts/2026-05-03-buh-dlya-ip-usn.mdx"
+    },
+    {
+      "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-12-25T02:25:32.871Z"
+    },
+    {
+      "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-12-25T02:25:33.155Z"
+    },
+    {
+      "slug": "2026-05-01-markirovka-molochki-msb",
+      "kind": "rewrite",
+      "score": 100,
+      "acceptedAt": "2026-12-25T02:25:33.495Z",
+      "stagedFile": "release-drafts/2026-05-01-markirovka-molochki-msb.mdx"
+    },
+    {
+      "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2026-12-25T01:34:37.763Z"
     }
   ]
 }

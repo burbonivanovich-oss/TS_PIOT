@@ -1,0 +1,122 @@
+{
+  "runId": "2026-12-25-bda18e66",
+  "date": "2026-12-25",
+  "kind": "day",
+  "createdAt": "2026-12-25T02:14:45.846Z",
+  "updatedAt": "2026-12-25T02:26:35.239Z",
+  "stages": {
+    "planned": {
+      "at": "2026-12-25T02:14:46.735Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 3,
+        "todayTarget": 4,
+        "debt": 40
+      }
+    },
+    "written": {
+      "at": "2026-12-25T02:23:48.183Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2026-12-25T02:26:35.218Z",
+      "publicationCapacity": {
+        "day": "2026-12-25",
+        "slotsRemaining": 18,
+        "needed": 66,
+        "impossible": true,
+        "shortfall": 48,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 3,
+            "remaining": 52
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 0,
+            "remaining": 14
+          }
+        }
+      },
+      "published": 0,
+      "acceptedWaiting": 8,
+      "results": [
+        {
+          "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+          "status": "release_rejected",
+          "score": 91,
+          "detail": "dates: pubDate нового материала должен совпадать с датой прохода: 2026-12-25",
+          "blockers": [
+            "dates"
+          ],
+          "failedChecks": [
+            {
+              "id": "dates",
+              "ok": false,
+              "weight": 10,
+              "detail": "pubDate нового материала должен совпадать с датой прохода: 2026-12-25"
+            }
+          ],
+          "duplication": {
+            "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+            "body": 0.02,
+            "topic": 0.15841322028515428,
+            "verdict": "ok"
+          },
+          "checkedAt": "2026-12-25T02:25:34.407Z"
+        },
+        {
+          "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "2026-05-01-markirovka-molochki-msb",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 0,
+        "orphansBefore": 19,
+        "orphansAfter": 19
+      }
+    },
+    "built": {
+      "at": "2026-12-25T02:26:35.216Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "3385f231a67da04291dcfc74d6b98ea1189843323f6f0aa774ebbfc1df3b2294",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2026-12-25T02:14:46.735Z"
+    },
+    {
+      "stage": "written",
+      "at": "2026-12-25T02:23:48.183Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2026-12-25T02:26:35.218Z"
+    },
+    {
+      "stage": "built",
+      "at": "2026-12-25T02:26:35.239Z"
+    }
+  ],
+  "meta": {}
+}

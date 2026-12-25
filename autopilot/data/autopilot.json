@@ -3,8 +3,8 @@
   "startedAt": "2026-08-10",
   "month": "2026-12",
   "counters": {
-    "new": 4,
-    "rewrite": 2,
+    "new": 6,
+    "rewrite": 3,
     "published": 3,
     "blockedDupes": 0,
     "quarantined": 0,
@@ -31,7 +31,7 @@
       "quarantined": 0
     }
   ],
-  "lastRunAt": "2026-12-25T01:34:57.724Z",
+  "lastRunAt": "2026-12-25T02:26:35.290Z",
   "lastMigration": {
     "at": "2026-09-13T19:07:00.147Z",
     "actions": 6,

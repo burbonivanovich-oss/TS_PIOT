@@ -1,0 +1,191 @@
+{
+  "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
+  "checkedAt": "2026-12-25T02:23:36.675Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "ФНС: показатели 2026 и 2027 годов.; ФНС: входной лимит для организаций за 9 месяцев 2026 года.; ФНС: перечень видов деятельности для льготных ставок станет закрытым.; Приказ Минэкономразвития № 732 от 21.10.2026.; П. 9 ст. 164 НК РФ: границы 250 и 450 млн индексируются как лимиты УСН.; П. 9 ст. 164 НК РФ, период по НДС — квартал; отказ в первые 4 периода для впервые перешедших.; П. 2 ст. 346.12 НК РФ: ограничение за 9 месяцев только для организаций.; П. 1 ст. 145 НК РФ: порог по доходам прошлого года; п. 5 — утрата освобождения в течение года.; П. 4 ст. 346.13 НК РФ.; П. 1 ст. 346.13 НК РФ.; Обзор КонсультантПлюс; спор был о смене объекта, в тексте назван похожим.",
+  "npa": [],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; свежие снимки сохранены в claim-evidence. Практические советы и собственные расчёты без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c98",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 1049,
+      "line": 19,
+      "context": "у, основным средствам и работникам ФНС привела в [обзоре изменений на 2027 год](https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/). Границы для ставок НДС посчитаны по формуле из следующего раздела. Пороги ре",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "ФНС: показатели 2026 и 2027 годов."
+    },
+    {
+      "id": "c99",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/law/hotdocs/96133.html",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1508,
+      "line": 25,
+      "context": "й год подгоняют под рост цен. На 2027 год для УСН [утверждён коэффициент 1,153](https://www.consultant.ru/law/hotdocs/96133.html). В законе записаны базовые суммы, их умножают на него: - предельный доход: 45",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Приказ Минэкономразвития № 732 от 21.10.2026."
+    },
+    {
+      "id": "c100",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/35cc6698564adc4507baa31c9cfdbb4f2516d068/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1876,
+      "line": 31,
+      "context": "блей. Индексацию границ НДС прямо предусматривает [статья о налоговых ставках](https://www.consultant.ru/document/cons_doc_LAW_28165/35cc6698564adc4507baa31c9cfdbb4f2516d068/). Порог освобождения в 20 млн рублей на дефлятор не умножают, это частая ошибка",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 9 ст. 164 НК РФ: границы 250 и 450 млн индексируются как лимиты УСН."
+    },
+    {
+      "id": "c101",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 2368,
+      "line": 37,
+      "context": "ве, и они не взаимозаменяемы: - для перехода с 2027 года: [367,875 млн рублей](https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/) за январь–сентябрь 2026 года; - для перехода с 2028 года: 337,5 млн × 1,153 =",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "ФНС: входной лимит для организаций за 9 месяцев 2026 года."
+    },
+    {
+      "id": "c102",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/a1d86f7078e645869b02fde85e8c972193557dee/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2618,
+      "line": 40,
+      "context": "ентябрь 2027 года. Для ИП такого входного лимита в [статье о плательщиках УСН](https://www.consultant.ru/document/cons_doc_LAW_28165/a1d86f7078e645869b02fde85e8c972193557dee/) нет: ограничение за девять месяцев написано для организаций. Но годовой лимит",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 346.12 НК РФ: ограничение за 9 месяцев только для организаций."
+    },
+    {
+      "id": "c103",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3254,
+      "line": 52,
+      "context": "ействующей редакции порог [20 млн рублей закреплён за доходами 2025–2028 годов](https://www.consultant.ru/document/cons_doc_LAW_28165/8f399ec989074fdad875f9a672a1b091ea9bf05c/), затем он станет 15 и 10 млн. Будьте внимательны с материалами начала 2026 год",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 145 НК РФ: порог по доходам прошлого года; п. 5 — утрата освобождения в течение года."
+    },
+    {
+      "id": "c104",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/35cc6698564adc4507baa31c9cfdbb4f2516d068/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4100,
+      "line": 60,
+      "context": "е 7%. Выбранную пониженную ставку нужно держать [не меньше 12 кварталов подряд](https://www.consultant.ru/document/cons_doc_LAW_28165/35cc6698564adc4507baa31c9cfdbb4f2516d068/). Для тех, кто применяет её впервые, есть послабление: отказаться можно в течен",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 9 ст. 164 НК РФ, период по НДС — квартал; отказ в первые 4 периода для впервые перешедших."
+    },
+    {
+      "id": "c105",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 5576,
+      "line": 78,
+      "context": "регионы смогут вводить [только для видов деятельности из федерального перечня](https://www.nalog.gov.ru/rn25/news/activities_fts/16681083/). Если сейчас вы платите 1–5% вместо обычных 6%, проверьте, остался ли ваш вид",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "ФНС: перечень видов деятельности для льготных ставок станет закрытым."
+    },
+    {
+      "id": "c106",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6004,
+      "line": 82,
+      "context": "больше 518,85 млн рублей право на УСН теряется [с 1-го числа месяца превышения](https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/), а не с начала квартала. С этой даты вы на общей системе. Порядок действий: 1",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 4 ст. 346.13 НК РФ."
+    },
+    {
+      "id": "c107",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6821,
+      "line": 93,
+      "context": "а. ## Переход на УСН с нового года Уведомление подают [не позднее 31 декабря](https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/) года перед переходом. В этом году последний день декабря нерабочий. Обычно сро",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1 ст. 346.13 НК РФ."
+    },
+    {
+      "id": "c108",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33461/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7116,
+      "line": 93,
+      "context": "для УСН [официальных разъяснений нет, а суд в похожем споре перенос не признал](https://www.consultant.ru/legalnews/33461/). Отправьте документ до 30 декабря. В уведомлении выбирают объект: «доходы» ил",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор КонсультантПлюс; спор был о смене объекта, в тексте назван похожим."
+    }
+  ]
+}
