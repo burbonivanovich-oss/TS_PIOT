@@ -1,0 +1,51 @@
+{
+  "seed": "онлайн-проверка кодов маркировки",
+  "slug": "онлайн-проверка-кодов-маркировки",
+  "category": "intent",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-25T19:22:44.221Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 7,
+  "phrases": [
+    {
+      "phrase": "проверка кода маркировки онлайн",
+      "count": 1455
+    },
+    {
+      "phrase": "проверка кода маркировки честный знак онлайн",
+      "count": 449
+    },
+    {
+      "phrase": "код маркировки не прошел онлайн проверку",
+      "count": 46
+    },
+    {
+      "phrase": "онлайн сервис проверки кодов маркировки",
+      "count": 27
+    },
+    {
+      "phrase": "онлайн проверка статуса кода маркировки",
+      "count": 13
+    },
+    {
+      "phrase": "проверка кода маркировки киз онлайн",
+      "count": 7
+    },
+    {
+      "phrase": "проверка кода маркировки онлайн по штрих коду",
+      "count": 5
+    }
+  ]
+}
