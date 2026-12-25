@@ -1,0 +1,95 @@
+{
+  "seed": "маркировка бакалеи",
+  "slug": "маркировка-бакалеи",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-25T18:42:06.601Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 18,
+  "phrases": [
+    {
+      "phrase": "маркировка бакалеи",
+      "count": 944
+    },
+    {
+      "phrase": "маркировка бакалеи честный знак",
+      "count": 220
+    },
+    {
+      "phrase": "бакалея сроки маркировки",
+      "count": 112
+    },
+    {
+      "phrase": "обязательная маркировка бакалеи",
+      "count": 73
+    },
+    {
+      "phrase": "бакалея маркировка этапы",
+      "count": 38
+    },
+    {
+      "phrase": "оборудование для маркировки бакалеи",
+      "count": 27
+    },
+    {
+      "phrase": "бакалея подлежащая маркировке",
+      "count": 24
+    },
+    {
+      "phrase": "бакалея маркировка остатков",
+      "count": 24
+    },
+    {
+      "phrase": "консультация по маркировке бакалеи",
+      "count": 23
+    },
+    {
+      "phrase": "маркировка бакалея что входит",
+      "count": 20
+    },
+    {
+      "phrase": "маркировка бакалеи честный знак сроки",
+      "count": 18
+    },
+    {
+      "phrase": "маркировка бакалеи с 1 сентября",
+      "count": 13
+    },
+    {
+      "phrase": "честный знак бакалея этапы маркировки",
+      "count": 13
+    },
+    {
+      "phrase": "консультация по маркировке бакалеи честный знак",
+      "count": 12
+    },
+    {
+      "phrase": "услуги по маркировке бакалеи честный знак",
+      "count": 12
+    },
+    {
+      "phrase": "производитель бакалеи видео уроки по маркировке",
+      "count": 6
+    },
+    {
+      "phrase": "программа для маркировки бакалеи",
+      "count": 6
+    },
+    {
+      "phrase": "эвотор маркировка бакалея",
+      "count": 6
+    }
+  ]
+}
