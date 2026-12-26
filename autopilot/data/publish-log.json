@@ -4,6 +4,11 @@
       "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie",
       "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya",
       "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe"
+    ],
+    "2026-12-26": [
+      "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
+      "2026-05-01-onlayn-buhgalteriya-2026",
+      "2026-05-03-buh-dlya-ip-usn"
     ]
   },
   "kinds": {
@@ -11,6 +16,11 @@
       "seed-etrn-dlya-gruzopoluchatelya-priemka-gruza-rashozhdeniya-i-podpisanie": "new",
       "2026-08-10-gis-epd-chastye-oshibki-i-chem-oni-zakanchivayutsya": "new",
       "seed-ts-piot-i-data-matrix-chto-kassa-proveryaet-pri-prodazhe": "new"
+    },
+    "2026-12-26": {
+      "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit": "new",
+      "2026-05-01-onlayn-buhgalteriya-2026": "rewrite",
+      "2026-05-03-buh-dlya-ip-usn": "rewrite"
     }
   }
 }

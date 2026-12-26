@@ -1,0 +1,225 @@
+{
+  "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
+  "claims": [
+    {
+      "id": "c1",
+      "type": "MONEY",
+      "raw": "100 000 рублей",
+      "groups": [
+        "100 000"
+      ],
+      "offset": 180,
+      "line": 5,
+      "context": "тает с компаниями и другими предпринимателями, принимает карты или берёт больше 100 000 рублей по одному договору. Без счёта можно обойтись, когда покупатели — обычные люди и"
+    },
+    {
+      "id": "c9",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_9027/ea61b87b9245d83bed1e7ce1dd318018ab76d2a9/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 608,
+      "line": 9,
+      "context": "расчёты. Платежи, связанные с бизнесом, по общему правилу [проводят безналично](https://www.consultant.ru/document/cons_doc_LAW_9027/ea61b87b9245d83bed1e7ce1dd318018ab76d2a9/), а наличные между предпринимателями допускаются с ограничениями. Главное огра",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c2",
+      "type": "MONEY",
+      "raw": "100 тыс",
+      "groups": [
+        "100"
+      ],
+      "offset": 862,
+      "line": 11,
+      "context": "ничение — сумма. Наличными между ИП и компаниями можно рассчитаться [в пределах 100 тысяч рублей по одному договору](https://www.consultant.ru/document/cons_doc_LAW_35"
+    },
+    {
+      "id": "c10",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_350539/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 899,
+      "line": 11,
+      "context": "компаниями можно рассчитаться [в пределах 100 тысяч рублей по одному договору](https://www.consultant.ru/document/cons_doc_LAW_350539/). Считают весь договор, а не отдельный платёж: разбить оплату аренды на двенадц",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c11",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2079,
+      "line": 28,
+      "context": "та граждан, к которым выпускают карты, [предназначены для операций вне бизнеса](https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/). Предпринимателям для работы открывают расчётные. То же правило обычно записан",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c12",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2834,
+      "line": 36,
+      "context": "Исключение — самозанятые без статуса ИП. Им [обычный счёт разрешён для работы](https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/) прямо в правилах Банка России. А вот предприниматель, который платит налог на",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c3",
+      "type": "MONEY",
+      "raw": "0 рублей",
+      "groups": [
+        "0"
+      ],
+      "offset": 3910,
+      "line": 55,
+      "context": "мен данными с вашей бухгалтерией и кассой. Пример для сравнения: тариф А стоит 0 рублей, но берёт 1% за перевод себе. Тариф Б стоит 1 500 рублей и переводит 300 000 ру"
+    },
+    {
+      "id": "c8",
+      "type": "PERCENT",
+      "raw": "1%",
+      "groups": [
+        "1"
+      ],
+      "offset": 3929,
+      "line": 55,
+      "context": "бухгалтерией и кассой. Пример для сравнения: тариф А стоит 0 рублей, но берёт 1% за перевод себе. Тариф Б стоит 1 500 рублей и переводит 300 000 рублей бесплатн"
+    },
+    {
+      "id": "c4",
+      "type": "MONEY",
+      "raw": "1 500 рублей",
+      "groups": [
+        "1 500"
+      ],
+      "offset": 3963,
+      "line": 55,
+      "context": "я сравнения: тариф А стоит 0 рублей, но берёт 1% за перевод себе. Тариф Б стоит 1 500 рублей и переводит 300 000 рублей бесплатно. Если вы забираете 250 000 рублей в месяц,"
+    },
+    {
+      "id": "c5",
+      "type": "MONEY",
+      "raw": "300 000 рублей",
+      "groups": [
+        "300 000"
+      ],
+      "offset": 3988,
+      "line": 55,
+      "context": "т 0 рублей, но берёт 1% за перевод себе. Тариф Б стоит 1 500 рублей и переводит 300 000 рублей бесплатно. Если вы забираете 250 000 рублей в месяц, первый обойдётся в 2 500 р"
+    },
+    {
+      "id": "c6",
+      "type": "MONEY",
+      "raw": "250 000 рублей",
+      "groups": [
+        "250 000"
+      ],
+      "offset": 4032,
+      "line": 55,
+      "context": "иф Б стоит 1 500 рублей и переводит 300 000 рублей бесплатно. Если вы забираете 250 000 рублей в месяц, первый обойдётся в 2 500 рублей, второй — в 1 500. Цифры условные, под"
+    },
+    {
+      "id": "c7",
+      "type": "MONEY",
+      "raw": "2 500 рублей",
+      "groups": [
+        "2 500"
+      ],
+      "offset": 4075,
+      "line": 55,
+      "context": "рублей бесплатно. Если вы забираете 250 000 рублей в месяц, первый обойдётся в 2 500 рублей, второй — в 1 500. Цифры условные, подставьте свои. Планируете автоматизирован"
+    },
+    {
+      "id": "c13",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4281,
+      "line": 57,
+      "context": "банк по реестру ФНС. На этом режиме [расчётные счета в других банках запрещены](https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/). <CpaCallout id=\"bank-elba\" /> ### Шаг 3. Подготовьте документы Единого пер",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/c0132c4fcdba73b67cdca9d2050a249dca54f72c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4543,
+      "line": 63,
+      "context": "ля всех банков нет. Список каждый банк [закрепляет в своих внутренних правилах](https://www.consultant.ru/document/cons_doc_LAW_393919/c0132c4fcdba73b67cdca9d2050a249dca54f72c/), поэтому запросите его до визита. Обычно хватает такого набора: - паспорт; -",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/395f0999655a2cf5baa0f40846ef88233ee0065f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5275,
+      "line": 74,
+      "context": "вы сами приходите в отделение. Документы можно передать [и в электронном виде](https://www.consultant.ru/document/cons_doc_LAW_393919/395f0999655a2cf5baa0f40846ef88233ee0065f/), если это предусмотрено правилами банка. Реквизиты многие банки дают сразу, но",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c16",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/533942681580b9036225568f0c6f328a9827b834/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5895,
+      "line": 80,
+      "context": "в налоговую об открытии не нужно. Банк сам [передаёт эти сведения в инспекцию](https://www.consultant.ru/document/cons_doc_LAW_19671/533942681580b9036225568f0c6f328a9827b834/) в течение трёх дней. ## Почему банк может отказать Банк обязан открыть счёт",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c17",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_9027/37e6f748f52f97c8bf8a4c1aa5ddc3149fbd05bd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6144,
+      "line": 84,
+      "context": "счёт на объявленных условиях, а отказ [допускается только в случаях из закона](https://www.consultant.ru/document/cons_doc_LAW_9027/37e6f748f52f97c8bf8a4c1aa5ddc3149fbd05bd/) или когда нет возможности принять клиента на обслуживание. На практике чаще вс",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c18",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/b34620a176b02a652a43343fb33498958a11a2dd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6722,
+      "line": 88,
+      "context": "ции по вашим счетам, новый не поможет: расходные операции [остановят и по нему](https://www.consultant.ru/document/cons_doc_LAW_19671/b34620a176b02a652a43343fb33498958a11a2dd/). Сначала устраните причину. Как это сделать, читайте в разборе [блокировки счё",
+      "expected_source": "consultant.ru"
+    },
+    {
+      "id": "c19",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_350539/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 8871,
+      "line": 118,
+      "context": "свободно, а трата наличных на личные нужды [прямо разрешена правилами расчётов](https://www.consultant.ru/document/cons_doc_LAW_350539/). Учитывайте только комиссию и лимиты тарифа. ## Что сделать сейчас Посмотрит",
+      "expected_source": "consultant.ru"
+    }
+  ]
+}

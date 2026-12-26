@@ -1,0 +1,309 @@
+{
+  "slug": "samozanyatost-v-2027-godu-limit-dohoda-nalog-i-cheki",
+  "checkedAt": "2026-12-26T02:22:40.511Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Ч. 2 ст. 1 закона № 422-ФЗ; ч. 3 — запрет повышать ставки и снижать лимит в течение десяти лет.; П. 8 ч. 2 ст. 4 закона № 422-ФЗ в ред. от 04.08.2026; Ч. 3 и 4 ст. 8 закона № 422-ФЗ; Ч. 19 ст. 5 закона № 422-ФЗ; Ч. 6 ст. 15 закона № 422-ФЗ; Ст. 10 закона № 422-ФЗ; Ч. 1–4 ст. 12 закона № 422-ФЗ; Ч. 2 и 3 ст. 11 закона № 422-ФЗ; П. 7 ст. 6.1 НК РФ; 28 февраля 2027 года — воскресенье. Новое исключение касается только 28–31 декабря.; Ст. 13 закона № 422-ФЗ.; Ч. 2, 3, 5 и 6 ст. 14 закона № 422-ФЗ; Ч. 1 ст. 15 закона № 422-ФЗ; Ст. 129.13 НК РФ в ред. от 30.11.2026; Ч. 2 ст. 4 закона № 422-ФЗ; П. 8 ч. 2 ст. 6 закона № 422-ФЗ; Обзор постановления Правительства от 10.12.2026 № 1712 (опубликован 17.12.2026, рубрика «Изменения-2027»); Обзор закона № 456-ФЗ",
+  "npa": [
+    {
+      "kind": "fz",
+      "number": "422",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_311977/512cf86a56df0bdea9fb5f14bba79e01a90ed7a5/",
+      "scope": "Ч. 2 ст. 1 закона № 422-ФЗ; ч. 3 — запрет повышать ставки и снижать лимит в течение десяти лет."
+    },
+    {
+      "kind": "nk",
+      "number": "6.1",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/",
+      "scope": "П. 7 ст. 6.1 НК РФ; 28 февраля 2027 года — воскресенье. Новое исключение касается только 28–31 декабря."
+    },
+    {
+      "kind": "nk",
+      "number": "129.13",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/96c8b6937f62c6afc0bd07ef05603adf56952f35/",
+      "scope": "Ст. 129.13 НК РФ в ред. от 30.11.2026: 20%, повторно за шесть месяцев — вся сумма расчёта."
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c58",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/512cf86a56df0bdea9fb5f14bba79e01a90ed7a5/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 845,
+      "line": 18,
+      "context": "ублей | 1 420,80 или 2 035,20 рубля | Режим работает [до 31 декабря 2028 года](https://www.consultant.ru/document/cons_doc_LAW_311977/512cf86a56df0bdea9fb5f14bba79e01a90ed7a5/) включительно. В той же статье закона есть гарантия: в течение десяти лет экспе",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 ст. 1 закона № 422-ФЗ; ч. 3 — запрет повышать ставки и снижать лимит в течение десяти лет."
+    },
+    {
+      "id": "c59",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/30ba0412dfedfe46e8061ea063246bac59da2b69/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1310,
+      "line": 22,
+      "context": "теряет тот, чей доход [превысил в текущем календарном году 2,4 миллиона рублей](https://www.consultant.ru/document/cons_doc_LAW_311977/30ba0412dfedfe46e8061ea063246bac59da2b69/). В среднем это 200 000 рублей в месяц, но месячного потолка нет: можно заработ",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 8 ч. 2 ст. 4 закона № 422-ФЗ в ред. от 04.08.2026: лимит на календарный год для всех плательщиков НПД."
+    },
+    {
+      "id": "c60",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/c2d36c561e1cb3865295658c7014e0a0d10371cc/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1836,
+      "line": 28,
+      "context": "**Возвраты уменьшают доход.** Если вернули клиенту деньги, [скорректируйте чек](https://www.consultant.ru/document/cons_doc_LAW_311977/c2d36c561e1cb3865295658c7014e0a0d10371cc/) — доход снизится в том месяце, когда был получен. Зарплата по трудовому догов",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 3 и 4 ст. 8 закона № 422-ФЗ: возврат и корректировка чека."
+    },
+    {
+      "id": "c61",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/fb070707616493227c21dea15dba52b2fcab4465/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2153,
+      "line": 34,
+      "context": "лать, если лимит превышен Режим прекращается [с дня, когда возникло нарушение](https://www.consultant.ru/document/cons_doc_LAW_311977/fb070707616493227c21dea15dba52b2fcab4465/), а не с начала года. Налог с уже полученных в пределах лимита сумм не пересчит",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 19 ст. 5 закона № 422-ФЗ: дата утраты права на режим."
+    },
+    {
+      "id": "c62",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/2bb08edc2a4b6527f0ea140a12ce1c6e35a6eddf/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2386,
+      "line": 36,
+      "context": "лимита сумм не пересчитывают. Дальше срок короткий. Есть [20 календарных дней](https://www.consultant.ru/document/cons_doc_LAW_311977/2bb08edc2a4b6527f0ea140a12ce1c6e35a6eddf/), после снятия с учёта, чтобы уведомить инспекцию о переходе на УСН, патент или",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 6 ст. 15 закона № 422-ФЗ: переход на УСН, ЕСХН, патент или АУСН; не ИП должны за 20 дней зарегистрироваться."
+    },
+    {
+      "id": "c63",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/e08381c7bc85397c1661bdeaa62be996df822d6e/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3122,
+      "line": 44,
+      "context": "авка зависит от того, кто платит: [4% с оплаты от физлиц и 6% от компаний и ИП](https://www.consultant.ru/document/cons_doc_LAW_311977/e08381c7bc85397c1661bdeaa62be996df822d6e/). Сумму считает налоговая по вашим чекам. Новичкам помогает вычет. Он [даётся",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 10 закона № 422-ФЗ: две ставки по типу покупателя."
+    },
+    {
+      "id": "c64",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/13e4df89facf9d8907f4128f64e63a516a966c9f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3333,
+      "line": 46,
+      "context": "чекам. Новичкам помогает вычет. Он [даётся один раз, не больше 10 000 рублей](https://www.consultant.ru/document/cons_doc_LAW_311977/13e4df89facf9d8907f4128f64e63a516a966c9f/), и списывается сам. Пока он не кончился, вы платите 3% вместо 4% и 4% вместо 6",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 1–4 ст. 12 закона № 422-ФЗ: 1% и 2% базы, повторно не предоставляется, применяет налоговый орган."
+    },
+    {
+      "id": "c65",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/3918929b90f7cc21052860816dcdc15636aa3373/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4179,
+      "line": 64,
+      "context": "е дадут. ## Когда платить налог Порядок ежемесячный. [Не позднее 12-го числа](https://www.consultant.ru/document/cons_doc_LAW_311977/3918929b90f7cc21052860816dcdc15636aa3373/) налоговая присылает в приложение «Мой налог» сумму за прошлый месяц, не поздне",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2 и 3 ст. 11 закона № 422-ФЗ: уведомление до 12-го, уплата не позднее 28-го, перенос суммы менее 100 рублей."
+    },
+    {
+      "id": "c66",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4518,
+      "line": 66,
+      "context": "Если 28-е число выпало на выходной, срок [сдвигается на ближайший рабочий день](https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/). В 2027 году это сработает уже в феврале: 28-е — воскресенье, значит, налог за",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 7 ст. 6.1 НК РФ; 28 февраля 2027 года — воскресенье. Новое исключение касается только 28–31 декабря."
+    },
+    {
+      "id": "c67",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/3704cb3d6651a693c829fa03aeb04cd52bc9f4d3/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4883,
+      "line": 70,
+      "context": ". Проверяйте только, что на карте хватает денег. [Декларацию сдавать не нужно](https://www.consultant.ru/document/cons_doc_LAW_311977/3704cb3d6651a693c829fa03aeb04cd52bc9f4d3/). Обязательных взносов на пенсию тоже нет, поэтому страховой стаж сам не копитс",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 13 закона № 422-ФЗ."
+    },
+    {
+      "id": "c68",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/ad291257df0088ddbc91dc935ca07c7d40bde627/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5683,
+      "line": 82,
+      "context": "совый чек | свой чек клиенту не нужен | Сроки взяты из [статьи закона о чеках](https://www.consultant.ru/document/cons_doc_LAW_311977/ad291257df0088ddbc91dc935ca07c7d40bde627/). Отправить чек можно на почту или телефон, показать QR-код с экрана или распеч",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 2, 3, 5 и 6 ст. 14 закона № 422-ФЗ: сроки, способы передачи и содержание чека."
+    },
+    {
+      "id": "c69",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/2bb08edc2a4b6527f0ea140a12ce1c6e35a6eddf/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6055,
+      "line": 84,
+      "context": "ка. Кроме того, без чека компания [не сможет исключить выплату из базы взносов](https://www.consultant.ru/document/cons_doc_LAW_311977/2bb08edc2a4b6527f0ea140a12ce1c6e35a6eddf/), поэтому бухгалтер будет его требовать. Описывайте работу конкретно: «Настрой",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 6 ст. 15 закона № 422-ФЗ: переход на УСН, ЕСХН, патент или АУСН; не ИП должны за 20 дней зарегистрироваться."
+    },
+    {
+      "id": "c70",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/96c8b6937f62c6afc0bd07ef05603adf56952f35/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6414,
+      "line": 90,
+      "context": "ный чек За нарушение порядка или срока возьмут [20 процентов от суммы расчёта](https://www.consultant.ru/document/cons_doc_LAW_19671/96c8b6937f62c6afc0bd07ef05603adf56952f35/). Повторите в течение шести месяцев — штраф сравняется со всей суммой. То есть",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ст. 129.13 НК РФ в ред. от 30.11.2026: 20%, повторно за шесть месяцев — вся сумма расчёта."
+    },
+    {
+      "id": "c71",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/30ba0412dfedfe46e8061ea063246bac59da2b69/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6880,
+      "line": 96,
+      "context": "указав причину. ## Кому режим не подойдёт Проверьте себя по [списку запретов](https://www.consultant.ru/document/cons_doc_LAW_311977/30ba0412dfedfe46e8061ea063246bac59da2b69/). Самозанятым нельзя: - перепродавать чужие товары — только своё производство;",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 8 ч. 2 ст. 4 закона № 422-ФЗ в ред. от 04.08.2026: лимит на календарный год для всех плательщиков НПД."
+    },
+    {
+      "id": "c72",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/27164c06aa904117df15dede95fb55764e9054e7/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7441,
+      "line": 105,
+      "context": "от нынешнего работодателя или того, с кем вы расстались [менее двух лет назад](https://www.consultant.ru/document/cons_doc_LAW_311977/27164c06aa904117df15dede95fb55764e9054e7/), под этот налог не попадает. Компании, которые нанимают самозанятых вместо шта",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 8 ч. 2 ст. 6 закона № 422-ФЗ: доход от нынешнего и недавнего работодателя."
+    },
+    {
+      "id": "c73",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/33412/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7917,
+      "line": 109,
+      "context": "но застраховаться на случай болезни. С 1 января 2027 года [суммы и взносы выше](https://www.consultant.ru/legalnews/33412/): | Страховая сумма за полный месяц | Взнос в месяц | |---|---| | 37 000 рубле",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор постановления Правительства от 10.12.2026 № 1712 (опубликован 17.12.2026, рубрика «Изменения-2027»): взносы 1420,80 и 2035,20 рубля."
+    },
+    {
+      "id": "c74",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/30311/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 8202,
+      "line": 116,
+      "context": "я после шести месяцев взносов, а [заявление принимают до 30 сентября 2027 года](https://www.consultant.ru/legalnews/30311/) включительно. Подать его можно через «Мой налог» или Госуслуги. Считайте трез",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор закона № 456-ФЗ: ч. 4 ст. 4 — срок заявления, ч. 1 ст. 6 — шесть месяцев взносов."
+    }
+  ]
+}

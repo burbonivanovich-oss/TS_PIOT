@@ -1,0 +1,344 @@
+{
+  "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
+  "checkedAt": "2026-12-26T02:22:39.906Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Пп. 1 п. 1.2 ст. 430 НК РФ; Пп. 2 п. 1.2 ст. 430 НК РФ; Разъяснение ФНС; Ч. 7 ст. 18 закона № 17-ФЗ; Ч. 11 ст. 2 закона № 422-ФЗ; П. 2 ст. 432 НК РФ; П. 7 ст. 6.1 НК РФ; Информация ФНС о законе № 363-ФЗ; П. 9 ст. 430 НК РФ; П. 3 и 5 ст. 430 НК РФ; П. 5 ст. 432 НК РФ; П. 3.1 ст. 346.21 НК РФ; Обзор письма ФНС от 03.03.2026 № ЕА-36-3/1625@; Пп. 1 п. 1.2 ст. 346.51 НК РФ; П. 4 ст. 75 НК РФ",
+  "npa": [
+    {
+      "kind": "nk",
+      "number": "430",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "scope": "Пп. 1 п. 1.2 ст. 430 НК РФ: совокупный фиксированный размер для ИП за полный 2027 год."
+    },
+    {
+      "kind": "fz",
+      "number": "17",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_410240/2b0b692126884b7f6d0b5fe89f8faca373865695/",
+      "scope": "Ч. 7 ст. 18 закона № 17-ФЗ: взносы ИП за себя за период применения АУСН равны нулю."
+    },
+    {
+      "kind": "fz",
+      "number": "422",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_311977/b95cb9fec1c635e413e8e40c9bb7e951acd3bf97/",
+      "scope": "Ч. 11 ст. 2 закона № 422-ФЗ: ИП на НПД не платят взносы за себя."
+    },
+    {
+      "kind": "nk",
+      "number": "432",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/",
+      "scope": "П. 2 ст. 432 НК РФ: срок фиксированной части; 1% — не позднее 1 июля следующего года, там же."
+    },
+    {
+      "kind": "nk",
+      "number": "6.1",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/",
+      "scope": "П. 7 ст. 6.1 НК РФ: общий перенос вперёд; исключение с 2027 года касается только 28–31 декабря. 1 июля 2028 года — суббота."
+    },
+    {
+      "kind": "nk",
+      "number": "346.21",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/",
+      "scope": "П. 3.1 ст. 346.21 НК РФ: 50% — для ИП с работниками, без работников ограничения нет; вычитают суммы, подлежащие уплате в периоде."
+    },
+    {
+      "kind": "nk",
+      "number": "346.51",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_28165/d64434f3895da64e749c616b0f8368962a7ad139/",
+      "scope": "Пп. 1 п. 1.2 ст. 346.51 НК РФ: патент уменьшают на взносы, подлежащие уплате в году действия патента."
+    },
+    {
+      "kind": "nk",
+      "number": "75",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/10fdf2faa7c30851b7673ac4ca893589c88f24f7/",
+      "scope": "П. 4 ст. 75 НК РФ: ставка пени для ИП; повышенные ставки установлены только для организаций."
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c77",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 123,
+      "line": 5,
+      "context": "CpaCallout.astro'; За 2027 год предприниматель заплатит за себя [61 154 рубля](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/) независимо от выручки. Если доход окажется больше 300 000 рублей, добавится 1%",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ: совокупный фиксированный размер для ИП за полный 2027 год."
+    },
+    {
+      "id": "c78",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 653,
+      "line": 9,
+      "context": "ыли она не зависит. Обе величины уже записаны в [статье 430 Налогового кодекса](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/), ждать отдельного постановления не нужно. | Что платим | За 2026 год | За 202",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ: совокупный фиксированный размер для ИП за полный 2027 год."
+    },
+    {
+      "id": "c79",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 1373,
+      "line": 19,
+      "context": "вобождения. Возраст, наличие работников и [отсутствие дохода значения не имеют](https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/). Два режима — исключение: предприниматели на автоматизированной упрощёнке (АУС",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Разъяснение ФНС: обязанность не зависит от дохода; исключения — отдельные периоды освобождения."
+    },
+    {
+      "id": "c80",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/2b0b692126884b7f6d0b5fe89f8faca373865695/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1614,
+      "line": 19,
+      "context": "т налог на профессиональный доход. Первым закон ставит [нулевой размер взносов](https://www.consultant.ru/document/cons_doc_LAW_410240/2b0b692126884b7f6d0b5fe89f8faca373865695/), вторые [не считаются плательщиками](https://www.consultant.ru/document/cons_d",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 7 ст. 18 закона № 17-ФЗ: взносы ИП за себя за период применения АУСН равны нулю."
+    },
+    {
+      "id": "c81",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_311977/b95cb9fec1c635e413e8e40c9bb7e951acd3bf97/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 1749,
+      "line": 19,
+      "context": "2b0b692126884b7f6d0b5fe89f8faca373865695/), вторые [не считаются плательщиками](https://www.consultant.ru/document/cons_doc_LAW_311977/b95cb9fec1c635e413e8e40c9bb7e951acd3bf97/), пока применяют свой режим. ## Сроки уплаты: четыре даты для календаря В 202",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Ч. 11 ст. 2 закона № 422-ФЗ: ИП на НПД не платят взносы за себя."
+    },
+    {
+      "id": "c82",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2418,
+      "line": 32,
+      "context": "авило простое: фиксированную часть вносят [не позднее 28 декабря текущего года](https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/), дополнительную — не позднее 1 июля следующего. Последняя дата в таблице сдвин",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 432 НК РФ: срок фиксированной части; 1% — не позднее 1 июля следующего года, там же."
+    },
+    {
+      "id": "c83",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2707,
+      "line": 32,
+      "context": "суббота. Если срок попал на выходной, он [переходит на ближайший рабочий день](https://www.consultant.ru/document/cons_doc_LAW_19671/14139b16d4f3091c91b334a13073c34237f8e4c4/). С 2027 года для декабрьских налогов действует обратный порядок: платёж с вых",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 7 ст. 6.1 НК РФ: общий перенос вперёд; исключение с 2027 года касается только 28–31 декабря. 1 июля 2028 года — суббота."
+    },
+    {
+      "id": "c84",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_551233/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2951,
+      "line": 34,
+      "context": "латёж с выходного дня сдвигают назад. На взносы [это правило не распространили](https://www.consultant.ru/document/cons_doc_LAW_551233/). Для ИП в 2027 году разницы нет, ведь последний день и так рабочий. Делить су",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Информация ФНС о законе № 363-ФЗ: обратный перенос на взносы не распространяется, действует с 2027 года."
+    },
+    {
+      "id": "c85",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 3166,
+      "line": 36,
+      "context": "мму на части можно как угодно: ФНС разрешает [платить в течение года или разом](https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/). Четверть годовой суммы — 15 288,50 рубля. ## Как посчитать 1% на своём режим",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Разъяснение ФНС: обязанность не зависит от дохода; исключения — отдельные периоды освобождения."
+    },
+    {
+      "id": "c86",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 3856,
+      "line": 50,
+      "context": "ма баз по каждому режиму | Правила для базы собраны в [пункте 9 той же статьи](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/). Обратите внимание на строку про «Доходы минус расходы»: сами взносы за себя и",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ: совокупный фиксированный размер для ИП за полный 2027 год."
+    },
+    {
+      "id": "c87",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4844,
+      "line": 63,
+      "context": "закрыли ИП посреди года, фиксированную часть [считают пропорционально месяцам](https://www.consultant.ru/document/cons_doc_LAW_28165/c03008a92ccba28226abe4034e9aa43e3a2ffeb4/), а неполный месяц — по календарным дням. Пример: регистрация 1 апреля 2027 го",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 430 НК РФ: совокупный фиксированный размер для ИП за полный 2027 год."
+    },
+    {
+      "id": "c88",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5313,
+      "line": 69,
+      "context": "и закрытии декабря не ждут. Взносы нужно внести [в течение 15 календарных дней](https://www.consultant.ru/document/cons_doc_LAW_28165/61cf20d6fef78624729113dab2aad81847aa701a/) после снятия с учёта. Это касается обеих частей, поэтому деньги отложите до по",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 432 НК РФ: срок фиксированной части; 1% — не позднее 1 июля следующего года, там же."
+    },
+    {
+      "id": "c89",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5921,
+      "line": 79,
+      "context": "ь в рубль, хоть до нуля. С работниками общий вычет [ограничен половиной налога](https://www.consultant.ru/document/cons_doc_LAW_28165/22c21f60902851e312e9a7ebc582ba92ecea94a6/). Платить взносы заранее ради вычета не нужно. Закон говорит о суммах, которые",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 3.1 ст. 346.21 НК РФ: 50% — для ИП с работниками, без работников ограничения нет; вычитают суммы, подлежащие уплате в периоде."
+    },
+    {
+      "id": "c90",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/legalnews/31044/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6518,
+      "line": 89,
+      "context": "нос 1% даёт выбор. ФНС разрешает [отнести его к текущему году или к следующему](https://www.consultant.ru/legalnews/31044/), но дважды одну сумму не вычитают. Остаток, который не поместился в налог за т",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Обзор письма ФНС от 03.03.2026 № ЕА-36-3/1625@: выбор года для вычета на УСН «Доходы»."
+    },
+    {
+      "id": "c91",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_28165/d64434f3895da64e749c616b0f8368962a7ad139/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6976,
+      "line": 94,
+      "context": "го налога их не вычитают. - **Патент.** Стоимость патента [уменьшают на взносы](https://www.consultant.ru/document/cons_doc_LAW_28165/d64434f3895da64e749c616b0f8368962a7ad139/), которые подлежат уплате в году его действия. Для этого в инспекцию подают уве",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Пп. 1 п. 1.2 ст. 346.51 НК РФ: патент уменьшают на взносы, подлежащие уплате в году действия патента."
+    },
+    {
+      "id": "c92",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/10fdf2faa7c30851b7673ac4ca893589c88f24f7/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 7747,
+      "line": 101,
+      "context": "ждый день просрочки начисляют пени. Для ИП это [одна трёхсотая ключевой ставки](https://www.consultant.ru/document/cons_doc_LAW_19671/10fdf2faa7c30851b7673ac4ca893589c88f24f7/) от суммы долга. Долг виден на едином налоговом счёте, и инспекция вправе взыск",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 4 ст. 75 НК РФ: ставка пени для ИП; повышенные ставки установлены только для организаций."
+    },
+    {
+      "id": "c93",
+      "type": "LINK",
+      "raw": "https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/",
+      "groups": [
+        "nalog.gov.ru"
+      ],
+      "offset": 8351,
+      "line": 109,
+      "context": "ные периоды: например, за военную службу или [уход за ребёнком до полутора лет](https://www.nalog.gov.ru/rn53/news/activities_fts/16606867/). Для него нужны заявление и подтверждающие документы. Если бизнес не ведёте и",
+      "expected_source": "nalog.gov.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "Разъяснение ФНС: обязанность не зависит от дохода; исключения — отдельные периоды освобождения."
+    }
+  ]
+}

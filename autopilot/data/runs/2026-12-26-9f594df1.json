@@ -1,0 +1,164 @@
+{
+  "runId": "2026-12-26-9f594df1",
+  "date": "2026-12-26",
+  "kind": "day",
+  "createdAt": "2026-12-26T02:14:29.093Z",
+  "updatedAt": "2026-12-26T02:23:57.069Z",
+  "stages": {
+    "planned": {
+      "at": "2026-12-26T02:14:29.442Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 3,
+        "todayTarget": 4,
+        "debt": 40
+      }
+    },
+    "written": {
+      "at": "2026-12-26T02:22:41.624Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2026-12-26T02:23:57.044Z",
+      "publicationCapacity": {
+        "day": "2026-12-26",
+        "slotsRemaining": 15,
+        "needed": 63,
+        "impossible": true,
+        "shortfall": 48,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 4,
+            "remaining": 51
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 2,
+            "remaining": 12
+          }
+        }
+      },
+      "published": 3,
+      "acceptedWaiting": 8,
+      "results": [
+        {
+          "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+          "status": "release_rejected",
+          "score": 100,
+          "detail": "claim-evidence: текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+          "blockers": [
+            "claim-evidence"
+          ],
+          "failedChecks": [
+            {
+              "id": "claim-evidence",
+              "ok": false,
+              "weight": 0,
+              "detail": "текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/"
+            }
+          ],
+          "duplication": {
+            "slug": "2026-05-01-ofd-dlya-ts-piot",
+            "body": 0.01,
+            "topic": 0,
+            "verdict": "ok"
+          },
+          "checkedAt": "2026-12-26T02:23:38.065Z"
+        },
+        {
+          "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+          "status": "release_rejected",
+          "score": 91,
+          "detail": "dates: pubDate нового материала должен совпадать с датой прохода: 2026-12-25",
+          "blockers": [
+            "dates"
+          ],
+          "failedChecks": [
+            {
+              "id": "dates",
+              "ok": false,
+              "weight": 10,
+              "detail": "pubDate нового материала должен совпадать с датой прохода: 2026-12-25"
+            }
+          ],
+          "duplication": {
+            "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+            "body": 0.02,
+            "topic": 0.150998070815398,
+            "verdict": "ok"
+          },
+          "checkedAt": "2026-12-26T02:23:39.394Z"
+        },
+        {
+          "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "2026-05-01-onlayn-buhgalteriya-2026",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "2026-05-03-buh-dlya-ip-usn",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "samozanyatost-v-2027-godu-limit-dohoda-nalog-i-cheki",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 0,
+        "orphansBefore": 18,
+        "orphansAfter": 18
+      }
+    },
+    "built": {
+      "at": "2026-12-26T02:23:57.043Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "a5ab437ae04e8a9899247ca6ea80f9cb289d8fe12d091e4429a52934acd672f3",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2026-12-26T02:14:29.442Z"
+    },
+    {
+      "stage": "written",
+      "at": "2026-12-26T02:22:41.624Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2026-12-26T02:23:57.044Z"
+    },
+    {
+      "stage": "built",
+      "at": "2026-12-26T02:23:57.069Z"
+    }
+  ],
+  "meta": {}
+}

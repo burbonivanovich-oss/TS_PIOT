@@ -1,0 +1,213 @@
+{
+  "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
+  "checkedAt": "2026-12-26T02:22:40.209Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "П. 2 ст. 861 ГК РФ; П. 4 Указания Банка России № 5348-У в ред. от 29.09.2026; П. 2.1 и 2.2 Инструкции Банка России № 204-И; П. 2.1 Инструкции № 204-И; П. 29 ч. 2 ст. 3 закона № 17-ФЗ; П. 8.1 Инструкции № 204-И; П. 3.1 Инструкции № 204-И; П. 1.1 ст. 86 НК РФ; П. 2 ст. 846 ГК РФ; П. 12 ст. 76 НК РФ; П. 1 Указания № 5348-У",
+  "npa": [
+    {
+      "kind": "fz",
+      "number": "17",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/",
+      "scope": "П. 29 ч. 2 ст. 3 закона № 17-ФЗ: счёт вне реестра закрывает доступ к АУСН; по письму ФНС от 12.05.2026 № СД-36-3/3880@ речь о расчётных счетах ИП, не о личных текущих."
+    },
+    {
+      "kind": "nk",
+      "number": "86",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/533942681580b9036225568f0c6f328a9827b834/",
+      "scope": "П. 1.1 ст. 86 НК РФ: сведения передаёт банк, в электронной форме в течение трёх дней."
+    },
+    {
+      "kind": "nk",
+      "number": "76",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19671/b34620a176b02a652a43343fb33498958a11a2dd/",
+      "scope": "П. 12 ст. 76 НК РФ: приостановление распространяется на вновь открытые счета, в том числе ИП (п. 11)."
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Сверены все утверждения со ссылками на внешние источники; снимки сохранены в claim-evidence. Практические советы без ссылок нормами не являются."
+  },
+  "results": [
+    {
+      "id": "c9",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_9027/ea61b87b9245d83bed1e7ce1dd318018ab76d2a9/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 608,
+      "line": 9,
+      "context": "расчёты. Платежи, связанные с бизнесом, по общему правилу [проводят безналично](https://www.consultant.ru/document/cons_doc_LAW_9027/ea61b87b9245d83bed1e7ce1dd318018ab76d2a9/), а наличные между предпринимателями допускаются с ограничениями. Главное огра",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 861 ГК РФ: расчёты граждан, связанные с бизнесом."
+    },
+    {
+      "id": "c10",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_350539/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 899,
+      "line": 11,
+      "context": "компаниями можно рассчитаться [в пределах 100 тысяч рублей по одному договору](https://www.consultant.ru/document/cons_doc_LAW_350539/). Считают весь договор, а не отдельный платёж: разбить оплату аренды на двенадц",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 4 Указания Банка России № 5348-У в ред. от 29.09.2026: предел по одному договору между ИП и организациями, в том числе после окончания договора. Лимит не касается физлиц."
+    },
+    {
+      "id": "c11",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2079,
+      "line": 28,
+      "context": "та граждан, к которым выпускают карты, [предназначены для операций вне бизнеса](https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/). Предпринимателям для работы открывают расчётные. То же правило обычно записан",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2.1 и 2.2 Инструкции Банка России № 204-И: назначение текущих и расчётных счетов."
+    },
+    {
+      "id": "c12",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 2834,
+      "line": 36,
+      "context": "Исключение — самозанятые без статуса ИП. Им [обычный счёт разрешён для работы](https://www.consultant.ru/document/cons_doc_LAW_393919/e00c5365d95c5c921f3f1b4cf6cb9e6096e0ffec/) прямо в правилах Банка России. А вот предприниматель, который платит налог на",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2.1 и 2.2 Инструкции Банка России № 204-И: назначение текущих и расчётных счетов."
+    },
+    {
+      "id": "c13",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4281,
+      "line": 57,
+      "context": "банк по реестру ФНС. На этом режиме [расчётные счета в других банках запрещены](https://www.consultant.ru/document/cons_doc_LAW_410240/c27893d3683f66ba8bc5788c7372c424744f083f/). <CpaCallout id=\"bank-elba\" /> ### Шаг 3. Подготовьте документы Единого пер",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 29 ч. 2 ст. 3 закона № 17-ФЗ: счёт вне реестра закрывает доступ к АУСН; по письму ФНС от 12.05.2026 № СД-36-3/3880@ речь о расчётных счетах ИП, не о личных текущих."
+    },
+    {
+      "id": "c14",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/c0132c4fcdba73b67cdca9d2050a249dca54f72c/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 4543,
+      "line": 63,
+      "context": "ля всех банков нет. Список каждый банк [закрепляет в своих внутренних правилах](https://www.consultant.ru/document/cons_doc_LAW_393919/c0132c4fcdba73b67cdca9d2050a249dca54f72c/), поэтому запросите его до визита. Обычно хватает такого набора: - паспорт; -",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 8.1 Инструкции № 204-И: перечень документов — часть банковских правил каждого банка."
+    },
+    {
+      "id": "c15",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_393919/395f0999655a2cf5baa0f40846ef88233ee0065f/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5275,
+      "line": 74,
+      "context": "вы сами приходите в отделение. Документы можно передать [и в электронном виде](https://www.consultant.ru/document/cons_doc_LAW_393919/395f0999655a2cf5baa0f40846ef88233ee0065f/), если это предусмотрено правилами банка. Реквизиты многие банки дают сразу, но",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 3.1 Инструкции № 204-И: порядок определяют банковские правила."
+    },
+    {
+      "id": "c16",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/533942681580b9036225568f0c6f328a9827b834/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 5895,
+      "line": 80,
+      "context": "в налоговую об открытии не нужно. Банк сам [передаёт эти сведения в инспекцию](https://www.consultant.ru/document/cons_doc_LAW_19671/533942681580b9036225568f0c6f328a9827b834/) в течение трёх дней. ## Почему банк может отказать Банк обязан открыть счёт",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 1.1 ст. 86 НК РФ: сведения передаёт банк, в электронной форме в течение трёх дней."
+    },
+    {
+      "id": "c17",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_9027/37e6f748f52f97c8bf8a4c1aa5ddc3149fbd05bd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6144,
+      "line": 84,
+      "context": "счёт на объявленных условиях, а отказ [допускается только в случаях из закона](https://www.consultant.ru/document/cons_doc_LAW_9027/37e6f748f52f97c8bf8a4c1aa5ddc3149fbd05bd/) или когда нет возможности принять клиента на обслуживание. На практике чаще вс",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 2 ст. 846 ГК РФ: исключения — отсутствие возможности обслуживания и случаи из закона."
+    },
+    {
+      "id": "c18",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_19671/b34620a176b02a652a43343fb33498958a11a2dd/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 6722,
+      "line": 88,
+      "context": "ции по вашим счетам, новый не поможет: расходные операции [остановят и по нему](https://www.consultant.ru/document/cons_doc_LAW_19671/b34620a176b02a652a43343fb33498958a11a2dd/). Сначала устраните причину. Как это сделать, читайте в разборе [блокировки счё",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 12 ст. 76 НК РФ: приостановление распространяется на вновь открытые счета, в том числе ИП (п. 11)."
+    },
+    {
+      "id": "c19",
+      "type": "LINK",
+      "raw": "https://www.consultant.ru/document/cons_doc_LAW_350539/",
+      "groups": [
+        "consultant.ru"
+      ],
+      "offset": 8871,
+      "line": 118,
+      "context": "свободно, а трата наличных на личные нужды [прямо разрешена правилами расчётов](https://www.consultant.ru/document/cons_doc_LAW_350539/). Учитывайте только комиссию и лимиты тарифа. ## Что сделать сейчас Посмотрит",
+      "expected_source": "consultant.ru",
+      "status": "match",
+      "severity": null,
+      "action": "keep",
+      "detail": "П. 4 Указания Банка России № 5348-У в ред. от 29.09.2026: предел по одному договору между ИП и организациями, в том числе после окончания договора. Лимит не касается физлиц."
+    }
+  ]
+}

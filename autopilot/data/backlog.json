@@ -1194,14 +1194,14 @@
         }
       },
       "priorityScore": 64.6,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-10-14",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-26"
     },
     {
       "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
@@ -1339,13 +1339,14 @@
         }
       },
       "priorityScore": 98.9,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2026-12-26"
     },
     {
       "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
@@ -1374,7 +1375,7 @@
         }
       },
       "priorityScore": 67.9,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "warn",
@@ -1382,7 +1383,8 @@
         "related": [
           "2026-05-19-blokirovka-scheta-fns"
         ]
-      }
+      },
+      "updatedAt": "2026-12-26"
     },
     {
       "slug": "samozanyatost-v-2027-godu-limit-dohoda-nalog-i-cheki",
@@ -1411,13 +1413,14 @@
         }
       },
       "priorityScore": 67.7,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2026-12-26"
     },
     {
       "slug": "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey",
@@ -3639,6 +3642,74 @@
       "priorityScore": 32.4
     },
     {
+      "slug": "razreshitelnyy-rezhim-shtrafy-i-otvetstvennost-v-2027-godu",
+      "title": "Разрешительный режим: штрафы и ответственность в 2027 году",
+      "keywords": [
+        "штраф разрешительный режим",
+        "разрешительный режим ответственность",
+        "разрешительный режим  рознице"
+      ],
+      "entity": "разрешительный режим",
+      "intent": "fines",
+      "format": "reference",
+      "segment": "retail",
+      "score": 32.4,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка воды: штрафы и ответственность в 2026 году». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-shtrafy-i-otvetstvennost-v-2026-godu/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-vody-shtrafy-i-otvetstvennost-v-2026-godu",
+          "2026-05-27-markirovka-obuvi-2026",
+          "2026-08-10-ts-piot-shtrafy-i-otvetstvennost-v-2026-godu"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 32.4,
+      "previousSlug": "2026-08-10-razreshitelnyy-rezhim-shtrafy-i-otvetstvennost-v-2026-godu",
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "slug": "seed-patent-dlya-ip-na-uslugi-kak-rasschitat-stoimost",
+      "title": "Патент для ИП на услуги: как рассчитать стоимость",
+      "entity": "патент",
+      "keywords": [
+        "калькулятор патента ип",
+        "стоимость патента для ип"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 6.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "стоимость патента для ип",
+        "count": 18089,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82+%D0%98%D0%9F",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 32.2,
+      "status": "planned",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
       "slug": "dogovor-po-edo-kak-podpisat-elektronnoy-podpisyu",
       "title": "Договор по ЭДО: как подписать электронной подписью",
       "entity": "ЭДО",
@@ -3855,78 +3926,6 @@
         "related": []
       },
       "deferredAt": "2026-12-24",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "razreshitelnyy-rezhim-shtrafy-i-otvetstvennost-v-2027-godu",
-      "title": "Разрешительный режим: штрафы и ответственность в 2027 году",
-      "keywords": [
-        "штраф разрешительный режим",
-        "разрешительный режим ответственность",
-        "разрешительный режим  рознице"
-      ],
-      "entity": "разрешительный режим",
-      "intent": "fines",
-      "format": "reference",
-      "segment": "retail",
-      "score": 32.4,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка воды: штрафы и ответственность в 2026 году». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-shtrafy-i-otvetstvennost-v-2026-godu/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-vody-shtrafy-i-otvetstvennost-v-2026-godu",
-          "2026-05-27-markirovka-obuvi-2026",
-          "2026-08-10-ts-piot-shtrafy-i-otvetstvennost-v-2026-godu"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 32.4,
-      "previousSlug": "2026-08-10-razreshitelnyy-rezhim-shtrafy-i-otvetstvennost-v-2026-godu",
-      "updatedAt": "2026-12-24",
-      "deferredAt": "2026-12-24",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "seed-patent-dlya-ip-na-uslugi-kak-rasschitat-stoimost",
-      "title": "Патент для ИП на услуги: как рассчитать стоимость",
-      "entity": "патент",
-      "keywords": [
-        "калькулятор патента ип",
-        "стоимость патента для ип"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 6.7,
-      "demand": {
-        "status": "collected",
-        "phrase": "стоимость патента для ип",
-        "count": 18089,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82+%D0%98%D0%9F",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 32.2,
-      "status": "deferred",
-      "createdAt": "2026-10-11",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      },
-      "deferredAt": "2026-10-29",
       "deferredReason": "buffer-rebalanced"
     },
     {

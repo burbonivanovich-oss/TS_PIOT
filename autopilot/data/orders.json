@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-25T02:14:46.751Z",
-  "date": "2026-12-25",
-  "runId": "2026-12-25-bda18e66",
+  "generatedAt": "2026-12-26T02:14:29.460Z",
+  "date": "2026-12-26",
+  "runId": "2026-12-26-9f594df1",
   "capacity": {
     "month": "2026-12",
-    "done": 4,
+    "done": 6,
     "monthlyTarget": 55,
-    "totalDone": 6,
+    "totalDone": 9,
     "totalTarget": 69,
-    "expectedByToday": 44,
+    "expectedByToday": 46,
     "debt": 40,
     "todayTarget": 4,
     "inFlight": 0,
     "freeSlots": 4,
-    "remaining": 61,
+    "remaining": 58,
     "canTake": 3,
     "byKind": {
       "new": {
         "target": 55,
-        "done": 4,
+        "done": 6,
         "active": 0,
         "carriedAccepted": 2,
-        "expectedByToday": 44,
+        "expectedByToday": 46,
         "debt": 40,
-        "remaining": 49
+        "remaining": 47
       },
       "rewrite": {
         "target": 14,
-        "done": 2,
+        "done": 3,
         "active": 0,
         "carriedAccepted": 0,
-        "expectedByToday": 11,
+        "expectedByToday": 12,
         "debt": 9,
-        "remaining": 12
+        "remaining": 11
       }
     },
     "takeByKind": {
-      "new": 2,
-      "rewrite": 1
+      "new": 3,
+      "rewrite": 0
     },
     "urgentRewriteSlots": 0,
     "buffer": {
       "limit": 14,
-      "waiting": 5,
-      "reserved": 5,
-      "free": 9,
+      "waiting": 8,
+      "reserved": 8,
+      "free": 6,
       "paused": false
     }
   },
@@ -54,12 +54,11 @@
       "kind": "new",
       "linkTargets": [],
       "reasons": [],
-      "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
-      "title": "Патент для ИП на 2027 год: лимит дохода и подача заявления",
+      "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
+      "title": "Взносы ИП за себя в 2027 году: сумма, сроки и 1%",
       "keywords": [
-        "патент на 2027 год для ип",
-        "заявление на патент ип на 2027 год",
-        "лимиты патента для ип 2027"
+        "фиксированные взносы ип 2027",
+        "фиксированные взносы 2027"
       ],
       "entity": "налоги ИП",
       "intent": "seed",
@@ -70,52 +69,54 @@
         "advice": "",
         "related": []
       },
-      "targetFile": "src/content/blog/patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha.md",
-      "runId": "2026-12-25-bda18e66"
+      "targetFile": "src/content/blog/vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1.md",
+      "runId": "2026-12-26-9f594df1"
     },
     {
       "kind": "new",
       "linkTargets": [],
       "reasons": [],
-      "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
-      "title": "Лимиты УСН на 2027 год: доход, НДС и коэффициент-дефлятор",
+      "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
+      "title": "Расчётный счёт для ИП: нужен ли он и как открыть",
       "keywords": [
-        "лимит усн на 2027 год ндс",
-        "усн 2026 2027"
+        "расчетный счет для ип",
+        "открыть расчетный счет для ип"
       ],
-      "entity": "налоги ИП",
+      "entity": "расчётный счёт",
       "intent": "seed",
-      "format": "reference",
+      "format": "howto",
+      "segment": "none",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Блокировка расчётного счёта налоговой: причины и как разблокировать». Обязательна ссылка на /blog/2026-05-19-blokirovka-scheta-fns/ и разведение целевых запросов.",
+        "related": [
+          "2026-05-19-blokirovka-scheta-fns"
+        ]
+      },
+      "targetFile": "src/content/blog/raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt.md",
+      "runId": "2026-12-26-9f594df1"
+    },
+    {
+      "kind": "new",
+      "linkTargets": [],
+      "reasons": [],
+      "slug": "samozanyatost-v-2027-godu-limit-dohoda-nalog-i-cheki",
+      "title": "Самозанятость в 2027 году: лимит дохода, налог и чеки",
+      "keywords": [
+        "самозанятые 2027",
+        "самозанятый налог 2027"
+      ],
+      "entity": "самозанятость",
+      "intent": "seed",
+      "format": "howto",
       "segment": "none",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "targetFile": "src/content/blog/limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator.md",
-      "runId": "2026-12-25-bda18e66"
-    },
-    {
-      "kind": "rewrite",
-      "slug": "2026-05-01-markirovka-molochki-msb",
-      "title": "Маркировка молочной продукции 2026: что делать малому бизнесу",
-      "reasons": [
-        "с 01.07.2026: нет сохранённой содержательной сверки утверждения",
-        "До 1 ноября 2026: нет сохранённой содержательной сверки утверждения",
-        "С 1 ноября 2026: нет сохранённой содержательной сверки утверждения",
-        "после 01.11.2026: нет сохранённой содержательной сверки утверждения",
-        "с 1 ноября 2026: нет сохранённой содержательной сверки утверждения",
-        "с ноября 2026: нет сохранённой содержательной сверки утверждения",
-        "не обновлялась 234 дн.",
-        "reviewDate просрочен на 143 дн.",
-        "Проверить пересечение с /blog/2026-06-17-poexzemplyarnyj-uchet/; сигнал watch не доказывает дубль.",
-        "Проверить пересечение с /blog/2026-08-10-markirovka-molochnoy-produkcii-kak-podklyuchit-poshagovaya-instrukciya/; сигнал watch не доказывает дубль.",
-        "2027-01-01: новые товарные группы"
-      ],
-      "score": 134,
-      "factCorrections": [],
-      "targetFile": "src/content/blog/2026-05-01-markirovka-molochki-msb.md",
-      "runId": "2026-12-25-bda18e66"
+      "targetFile": "src/content/blog/samozanyatost-v-2027-godu-limit-dohoda-nalog-i-cheki.md",
+      "runId": "2026-12-26-9f594df1"
     }
   ],
   "skipped": []
