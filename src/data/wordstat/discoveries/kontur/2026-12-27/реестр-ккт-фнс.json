@@ -1,0 +1,55 @@
+{
+  "seed": "реестр ККТ ФНС",
+  "slug": "реестр-ккт-фнс",
+  "category": "entity",
+  "cluster": "kkt",
+  "fetchedAt": "2026-12-27T18:01:59.170Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 8,
+  "phrases": [
+    {
+      "phrase": "реестр ккт фнс",
+      "count": 772
+    },
+    {
+      "phrase": "реестр ккт на сайте фнс",
+      "count": 359
+    },
+    {
+      "phrase": "реестр ккт на сайте фнс проверить ккт",
+      "count": 116
+    },
+    {
+      "phrase": "проверить ккт в реестре фнс",
+      "count": 61
+    },
+    {
+      "phrase": "проверка ккт в реестре фнс",
+      "count": 51
+    },
+    {
+      "phrase": "реестр ккт фнс россии",
+      "count": 31
+    },
+    {
+      "phrase": "сайт фнс в официальный реестр ккт",
+      "count": 7
+    },
+    {
+      "phrase": "регистрация ккт в реестре фнс",
+      "count": 7
+    }
+  ]
+}
