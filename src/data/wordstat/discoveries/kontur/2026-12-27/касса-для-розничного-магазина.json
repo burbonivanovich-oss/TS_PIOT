@@ -1,0 +1,39 @@
+{
+  "seed": "касса для розничного магазина",
+  "slug": "касса-для-розничного-магазина",
+  "category": "audience",
+  "cluster": "roznica",
+  "fetchedAt": "2026-12-27T18:31:43.538Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 4,
+  "phrases": [
+    {
+      "phrase": "кассы для розничного магазина",
+      "count": 234
+    },
+    {
+      "phrase": "онлайн касса для розничного магазина",
+      "count": 61
+    },
+    {
+      "phrase": "кассы для магазина розничной торговли",
+      "count": 55
+    },
+    {
+      "phrase": "облачная касса для розничного магазина",
+      "count": 15
+    }
+  ]
+}

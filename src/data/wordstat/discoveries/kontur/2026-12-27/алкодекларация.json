@@ -1,0 +1,99 @@
+{
+  "seed": "алкодекларация",
+  "slug": "алкодекларация",
+  "category": "entity",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-27T18:31:23.096Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 19,
+  "phrases": [
+    {
+      "phrase": "алкодекларация",
+      "count": 415
+    },
+    {
+      "phrase": "сдать алкодекларацию",
+      "count": 61
+    },
+    {
+      "phrase": "алкодекларации 2026",
+      "count": 55
+    },
+    {
+      "phrase": "алкодекларация контур",
+      "count": 45
+    },
+    {
+      "phrase": "алкодекларация в 2026 году",
+      "count": 32
+    },
+    {
+      "phrase": "алкодекларация скачать",
+      "count": 25
+    },
+    {
+      "phrase": "егаис алкодекларация",
+      "count": 19
+    },
+    {
+      "phrase": "алкодекларация пиво",
+      "count": 18
+    },
+    {
+      "phrase": "алкодекларация подать",
+      "count": 16
+    },
+    {
+      "phrase": "алкодекларация программа",
+      "count": 15
+    },
+    {
+      "phrase": "алкодекларация вход",
+      "count": 13
+    },
+    {
+      "phrase": "контур алкодекларации вход",
+      "count": 13
+    },
+    {
+      "phrase": "алкодекларацию личный",
+      "count": 11
+    },
+    {
+      "phrase": "алкодекларация контур вход в личный кабинет",
+      "count": 11
+    },
+    {
+      "phrase": "алкодекларация личный кабинет",
+      "count": 11
+    },
+    {
+      "phrase": "сдача алкодекларации",
+      "count": 9
+    },
+    {
+      "phrase": "контур маркет алкодекларация",
+      "count": 7
+    },
+    {
+      "phrase": "алкодекларация для общепита",
+      "count": 6
+    },
+    {
+      "phrase": "программный модуль егаис алкодекларация",
+      "count": 5
+    }
+  ]
+}
