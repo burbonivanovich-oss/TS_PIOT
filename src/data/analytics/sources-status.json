@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T10:51:46.780Z",
+  "sources": {
+    "gsc": {
+      "state": "missing",
+      "lastAttemptAt": "2026-12-28T10:51:45.976Z",
+      "lastSuccessAt": null,
+      "lastError": {
+        "kind": "auth",
+        "retryable": false,
+        "reason": "invalid_grant",
+        "at": "2026-12-28T10:51:45.976Z"
+      },
+      "consecutiveFailures": 1,
+      "coverage": null
+    },
+    "metrika": {
+      "state": "missing",
+      "lastAttemptAt": "2026-12-28T10:51:46.737Z",
+      "lastSuccessAt": null,
+      "lastError": {
+        "kind": "auth",
+        "retryable": false,
+        "reason": "HTTP 403: invalid_token",
+        "at": "2026-12-28T10:51:46.737Z"
+      },
+      "consecutiveFailures": 1,
+      "coverage": null
+    },
+    "webmaster": {
+      "state": "missing",
+      "lastAttemptAt": "2026-12-28T10:51:46.780Z",
+      "lastSuccessAt": null,
+      "lastError": {
+        "kind": "config",
+        "retryable": false,
+        "reason": "нет переменной окружения WEBMASTER_OAUTH_TOKEN",
+        "at": "2026-12-28T10:51:46.780Z"
+      },
+      "consecutiveFailures": 1,
+      "coverage": null
+    }
+  }
+}
