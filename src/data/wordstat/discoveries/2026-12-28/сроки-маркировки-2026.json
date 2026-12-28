@@ -1,0 +1,55 @@
+{
+  "seed": "сроки маркировки 2026",
+  "slug": "сроки-маркировки-2026",
+  "category": "intent",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-28T12:42:32.683Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 8,
+  "phrases": [
+    {
+      "phrase": "сроки маркировки 2026",
+      "count": 1088
+    },
+    {
+      "phrase": "честный знак сроки маркировки 2026",
+      "count": 340
+    },
+    {
+      "phrase": "маркировка радиоэлектронной продукции 2026 сроки",
+      "count": 189
+    },
+    {
+      "phrase": "сроки маркировки товаров в 2026 году",
+      "count": 46
+    },
+    {
+      "phrase": "маркировка строительных материалов в 2026 сроки",
+      "count": 24
+    },
+    {
+      "phrase": "маркировка радиоэлектронной продукции 2026 перенос сроков",
+      "count": 21
+    },
+    {
+      "phrase": "продление сроков маркировки радиоэлектронной продукции 01.12 2026",
+      "count": 13
+    },
+    {
+      "phrase": "маркировка остатков легкой промышленности 2026 сроки",
+      "count": 8
+    }
+  ]
+}
