@@ -1,0 +1,47 @@
+{
+  "seed": "маркировка вейпов",
+  "slug": "маркировка-вейпов",
+  "category": "audience",
+  "cluster": "markirovka",
+  "fetchedAt": "2026-12-28T22:23:58.751Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 6,
+  "phrases": [
+    {
+      "phrase": "маркировка вейпов",
+      "count": 323
+    },
+    {
+      "phrase": "маркировка вейпов честный знак",
+      "count": 83
+    },
+    {
+      "phrase": "жидкость для вейпа маркировка",
+      "count": 71
+    },
+    {
+      "phrase": "продажа вейпов без маркировки",
+      "count": 37
+    },
+    {
+      "phrase": "маркировка жидкостей для вейпов честный знак",
+      "count": 28
+    },
+    {
+      "phrase": "оборудование для маркировки вейпов",
+      "count": 12
+    }
+  ]
+}

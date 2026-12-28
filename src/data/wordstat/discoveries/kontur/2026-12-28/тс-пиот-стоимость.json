@@ -1,0 +1,47 @@
+{
+  "seed": "ТС ПИоТ стоимость",
+  "slug": "тс-пиот-стоимость",
+  "category": "intent",
+  "cluster": "ts-piot",
+  "fetchedAt": "2026-12-28T22:23:20.858Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 6,
+  "phrases": [
+    {
+      "phrase": "тс пиот стоимость",
+      "count": 161
+    },
+    {
+      "phrase": "тс пиот стоимость лицензии",
+      "count": 49
+    },
+    {
+      "phrase": "тс пиот честный знак стоимость",
+      "count": 26
+    },
+    {
+      "phrase": "стоимость установки тс пиот",
+      "count": 9
+    },
+    {
+      "phrase": "стоимость внедрения тс пиот",
+      "count": 6
+    },
+    {
+      "phrase": "модуль тс пиот стоимость",
+      "count": 5
+    }
+  ]
+}

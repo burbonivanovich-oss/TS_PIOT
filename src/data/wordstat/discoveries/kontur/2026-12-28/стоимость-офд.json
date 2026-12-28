@@ -1,0 +1,103 @@
+{
+  "seed": "стоимость ОФД",
+  "slug": "стоимость-офд",
+  "category": "intent",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-28T22:23:50.262Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 20,
+  "phrases": [
+    {
+      "phrase": "стоимость офд",
+      "count": 675
+    },
+    {
+      "phrase": "офд на год стоимость",
+      "count": 61
+    },
+    {
+      "phrase": "услуги офд стоимость",
+      "count": 59
+    },
+    {
+      "phrase": "платформа офд стоимость",
+      "count": 45
+    },
+    {
+      "phrase": "касса офд стоимость",
+      "count": 45
+    },
+    {
+      "phrase": "астрал офд стоимость",
+      "count": 38
+    },
+    {
+      "phrase": "офд такском стоимость",
+      "count": 36
+    },
+    {
+      "phrase": "стоимость офд на 36 месяцев",
+      "count": 35
+    },
+    {
+      "phrase": "стоимость офд на 12 месяцев",
+      "count": 28
+    },
+    {
+      "phrase": "контур офд стоимость",
+      "count": 27
+    },
+    {
+      "phrase": "стоимость офд на 15 месяцев",
+      "count": 27
+    },
+    {
+      "phrase": "1с чеки офд стоимость",
+      "count": 26
+    },
+    {
+      "phrase": "первый офд стоимость",
+      "count": 23
+    },
+    {
+      "phrase": "сбис офд стоимость",
+      "count": 23
+    },
+    {
+      "phrase": "1с чеки офд сервис стоимость",
+      "count": 19
+    },
+    {
+      "phrase": "офд стоимость на 1 год",
+      "count": 19
+    },
+    {
+      "phrase": "яндекс офд стоимость",
+      "count": 17
+    },
+    {
+      "phrase": "подписка офд стоимость",
+      "count": 15
+    },
+    {
+      "phrase": "офд стоимость на 3 года",
+      "count": 12
+    },
+    {
+      "phrase": "стоимость услуг офд в нижнем новгороде",
+      "count": 6
+    }
+  ]
+}
