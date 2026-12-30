@@ -1,0 +1,63 @@
+{
+  "seed": "сканер для ЕГАИС",
+  "slug": "сканер-для-егаис",
+  "category": "intent",
+  "cluster": "oborudovanie",
+  "fetchedAt": "2026-12-30T20:19:36.260Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 10,
+  "phrases": [
+    {
+      "phrase": "сканер для егаис",
+      "count": 307
+    },
+    {
+      "phrase": "2d сканер для егаис",
+      "count": 211
+    },
+    {
+      "phrase": "сканер штрих кодов для егаис",
+      "count": 161
+    },
+    {
+      "phrase": "сканеры 2d кодов для егаис",
+      "count": 160
+    },
+    {
+      "phrase": "беспроводные сканеры для егаис",
+      "count": 147
+    },
+    {
+      "phrase": "сканер 2d штрих кодов для егаис",
+      "count": 137
+    },
+    {
+      "phrase": "2d сканер беспроводной для егаис",
+      "count": 129
+    },
+    {
+      "phrase": "сканер qr для егаис",
+      "count": 71
+    },
+    {
+      "phrase": "сканер для егаис и честный знак",
+      "count": 51
+    },
+    {
+      "phrase": "сканер штрихкодов для егаис",
+      "count": 49
+    }
+  ]
+}

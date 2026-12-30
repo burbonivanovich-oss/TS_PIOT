@@ -1,0 +1,75 @@
+{
+  "seed": "списание алкоголя в ЕГАИС",
+  "slug": "списание-алкоголя-в-егаис",
+  "category": "intent",
+  "cluster": "egais",
+  "fetchedAt": "2026-12-30T20:19:22.299Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 13,
+  "phrases": [
+    {
+      "phrase": "списание алкоголя в егаис",
+      "count": 355
+    },
+    {
+      "phrase": "списание остатков алкоголя в егаис",
+      "count": 49
+    },
+    {
+      "phrase": "акт списания алкоголя в егаис",
+      "count": 45
+    },
+    {
+      "phrase": "списание алкоголя в егаис 1с",
+      "count": 25
+    },
+    {
+      "phrase": "егаис списание алкоголя в общепите",
+      "count": 24
+    },
+    {
+      "phrase": "консультация по списанию алкоголя в егаис",
+      "count": 23
+    },
+    {
+      "phrase": "услуги по списанию алкоголя в егаис",
+      "count": 22
+    },
+    {
+      "phrase": "списание крепкого алкоголя в егаис",
+      "count": 20
+    },
+    {
+      "phrase": "программа для списания алкоголя в егаис",
+      "count": 13
+    },
+    {
+      "phrase": "сервис для списания алкоголя в егаис",
+      "count": 10
+    },
+    {
+      "phrase": "оформление списания алкоголя в егаис",
+      "count": 8
+    },
+    {
+      "phrase": "бухгалтерское сопровождение списания алкоголя в егаис",
+      "count": 8
+    },
+    {
+      "phrase": "причины списания алкоголя в егаис",
+      "count": 8
+    }
+  ]
+}
