@@ -1,0 +1,43 @@
+{
+  "seed": "сменить ОФД",
+  "slug": "сменить-офд",
+  "category": "intent",
+  "cluster": "ofd-fn",
+  "fetchedAt": "2026-12-30T19:28:54.241Z",
+  "scope": {
+    "schemaVersion": 1,
+    "source": "Yandex Cloud Wordstat GetTop",
+    "endpoint": "https://searchapi.api.cloud.yandex.net/v2/wordstat/topRequests",
+    "region": "225",
+    "devices": "all",
+    "match": "broad",
+    "window": {
+      "kind": "provider_last_30_days",
+      "exactDatesVerified": false
+    },
+    "complete": false
+  },
+  "count": 5,
+  "phrases": [
+    {
+      "phrase": "сменить офд",
+      "count": 245
+    },
+    {
+      "phrase": "как сменить оператора офд",
+      "count": 19
+    },
+    {
+      "phrase": "как сменить офд на кассе",
+      "count": 12
+    },
+    {
+      "phrase": "как сменить офд на эвотор",
+      "count": 9
+    },
+    {
+      "phrase": "сменить офд на кассе эвотор",
+      "count": 8
+    }
+  ]
+}
