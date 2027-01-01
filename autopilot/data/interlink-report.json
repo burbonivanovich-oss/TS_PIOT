@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2027-01-01",
   "dry": false,
-  "inserted": 0,
-  "touched": 0,
-  "orphansBefore": 18,
-  "orphansAfter": 18,
-  "plan": []
+  "inserted": 1,
+  "touched": 1,
+  "orphansBefore": 20,
+  "orphansAfter": 20,
+  "plan": [
+    {
+      "slug": "2026-05-03-egais-zhurnal-roznichnoy-prodazhi",
+      "outboundBefore": 3,
+      "additions": [
+        {
+          "target": "2026-05-01-markirovka-piva-roznica",
+          "anchor": "маркировка пива",
+          "relevance": 0.47,
+          "offset": 1177,
+          "length": 15,
+          "line": "Данные передаются по каждому обособленному подразделению (торговой точке) отдельно. Розничная продаж"
+        }
+      ]
+    }
+  ]
 }

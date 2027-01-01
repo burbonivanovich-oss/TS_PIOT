@@ -1,0 +1,51 @@
+{
+  "slug": "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey",
+  "checkedAt": "2027-01-01T07:21:12.124Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Ст. 12, 16 и 26 закона № 171-ФЗ (ред. 04.07.2026), ч. 4 ст. 15.12 КоАП (ред. 30.11.2026), приказ № 401 (элементы защиты), ПП № 2348 (образцы), приказ № 397 (сроки заявок). Обложка просмотрена: полки с алкоголем и сотрудник магазина.",
+  "npa": [
+    {
+      "kind": "koap",
+      "number": "15.12",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "scope": "Ч. 4 ст. 15.12 КоАП"
+    },
+    {
+      "kind": "fz",
+      "number": "171",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_8368/8c01143a4a95688eaf3ede5002b372122e0e41b2/",
+      "scope": "Закон № 171-ФЗ"
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Снимки источников сохранены в claim-evidence."
+  },
+  "results": [
+    {
+      "id": "e1",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "detail": "Ч. 4 ст. 15.12 КоАП (ред. 30.11.2026): оборот алкоголя без обязательной маркировки, граждане."
+    },
+    {
+      "id": "e2",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "detail": "Ч. 4 ст. 15.12 КоАП: оборот алкоголя без маркировки, должностные лица, с конфискацией."
+    },
+    {
+      "id": "e3",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+      "detail": "Ч. 4 ст. 15.12 КоАП: оборот алкоголя без маркировки, юридические лица, с конфискацией."
+    }
+  ]
+}

@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2027-01-01",
   "items": [
-    {
-      "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-12-25T02:25:32.871Z"
-    },
-    {
-      "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
-      "kind": "new",
-      "score": 100,
-      "acceptedAt": "2026-12-25T02:25:33.155Z"
-    },
-    {
-      "slug": "2026-05-01-markirovka-molochki-msb",
-      "kind": "rewrite",
-      "score": 100,
-      "acceptedAt": "2026-12-25T02:25:33.495Z",
-      "stagedFile": "release-drafts/2026-05-01-markirovka-molochki-msb.mdx"
-    },
     {
       "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
       "kind": "new",
@@ -37,6 +18,26 @@
       "kind": "new",
       "score": 100,
       "acceptedAt": "2026-12-26T02:23:37.871Z"
+    },
+    {
+      "slug": "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey",
+      "kind": "new",
+      "score": 100,
+      "acceptedAt": "2027-01-01T07:22:19.913Z"
+    },
+    {
+      "slug": "2026-05-03-atol-30f-obzor",
+      "kind": "rewrite",
+      "score": 100,
+      "acceptedAt": "2027-01-01T07:22:21.062Z",
+      "stagedFile": "release-drafts/2026-05-03-atol-30f-obzor.mdx"
+    },
+    {
+      "slug": "2026-05-01-markirovka-molochki-msb",
+      "kind": "rewrite",
+      "score": 100,
+      "acceptedAt": "2026-12-25T02:25:33.495Z",
+      "stagedFile": "release-drafts/2026-05-01-markirovka-molochki-msb.mdx"
     },
     {
       "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",

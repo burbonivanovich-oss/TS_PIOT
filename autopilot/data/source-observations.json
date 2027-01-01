@@ -1,188 +1,197 @@
 {
-  "generatedAt": "2026-12-26T02:14:23.169Z",
-  "totalSources": 160,
+  "generatedAt": "2027-01-01T07:13:26.204Z",
+  "totalSources": 161,
   "checkBudget": 27,
   "checkedCount": 27,
-  "dueRemaining": 106,
+  "dueRemaining": 134,
   "checked": [
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/cf8ce1f96c094ce8316b91e3ee5831f20a57a4a8/",
+      "url": "https://www.consultant.ru/legalnews/33384/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "5ffcc513d434a4b09181e54f460e7db958150e38020d831112cf6d73a06ca9d2",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_28165/cf8ce1f96c094ce8316b91e3ee5831f20a57a4a8/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "de78e526c737d9d2bf1ef2265cc4c71034e4921103b7a3978e28e3c833b2e8eb",
+      "finalUrl": "https://www.consultant.ru/legalnews/33384/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/81c577daaf5c3841730279ebcd297599b6f5b338/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "c16e6ef628356ed2760da337416f113adba4966948d073fb521053f03830d502",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_28165/d4ddf64a8dd3e5ca9a2357aabbf32bcf7abcc5f8/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "7ec60cb3f7c2dd28b00d1d871d0be22f7b12e1f71328bf2cf4ba3891806536a0",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/81c577daaf5c3841730279ebcd297599b6f5b338/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_32834/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/8e60664b7729e9447c11234f41d1ad88572d046a/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "21bd1370c583f05c73e6f1d5f117619c30e8c6909c553c411a2e7005e4fe6c3c",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_32834/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "f9ab3a515a89de2a7554857f40407f9941918760e6e478591fb17bbe31a23c18",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/8e60664b7729e9447c11234f41d1ad88572d046a/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "89a746f7fcd74ff9d0cb324209fc3696a1215b75e8b09ba873e49745c548755a",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "360573187cb72aaf11f5e722e65c973fa8d4be05a816190fe629d8000f18e941",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/0486252c9b58867b61fbeadf42daad5e67b324f1/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/de33c73dc4e364406642dc44f280f59154201a2e/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "f3e0278ff135b7737469a9ec8399cee73a81e7e8333f5b3a205276f72ca99beb",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/0486252c9b58867b61fbeadf42daad5e67b324f1/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "28603da2ec28cc94e44bf314f6d63dbe2a57568483808b24e18ffcf6431b614c",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/de33c73dc4e364406642dc44f280f59154201a2e/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/12fdd1f0e787e1bed499f22e3380e3cbef25e406/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_358750/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "975fad5e8762c2f6438bd8a50d0e7f7b6fda56543b8205c9e01d28dfb955404f",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/12fdd1f0e787e1bed499f22e3380e3cbef25e406/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "365103331c3db800155918e0097dd9ff2b9b8e61099d6c1b5827105fe9e87530",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_358750/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/3312fbb50868eeb5b0a66db39b355958c676aeac/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "89a746f7fcd74ff9d0cb324209fc3696a1215b75e8b09ba873e49745c548755a",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "71fc74b332774b64995d7139a34b0c8991f14e6ddde9513611aff7b9688c85f8",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/"
     },
     {
-      "url": "https://base.garant.ru/406229479/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/025935c457afb2bdaf02d505031a8e060faa1d8a/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "1ca2c8d7caed1a17264f5ae65c9fe7420305720d2c43fd1951d5f4c5b7e4a3ac",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/025935c457afb2bdaf02d505031a8e060faa1d8a/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/7286ba3a2f39eba0ced5853cd23d6af88d657a9c/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "ddd4a2b2c209b7103ca3eafbbae6f30676f2263b5742c096d4493f6c0962cd30",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/7286ba3a2f39eba0ced5853cd23d6af88d657a9c/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/956f23eaadfadcd2c9ed13c6e8b5dd7bbd0ffad9/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "a87800fda9e0447801881ba1431fcb9541c3c95c1f6379577a740b0667722b0d",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/956f23eaadfadcd2c9ed13c6e8b5dd7bbd0ffad9/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_448570/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "1e915d5c1a4ffc740f06dd4c6c5d20c8229098ecdf65ad6b85047b2d60979812",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_448570/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491968/31018762ee5134c7fa3e179a28d4d0e0087db977/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "979c13696786d12f620f32a038a46b4117109ecc06dae3a365cbf09ee163cdc9",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491968/31018762ee5134c7fa3e179a28d4d0e0087db977/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_506738/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "e818d52e2ae26d73de025418542bda6ef1f2364f047d07a3dd0ff83ce84aa9e3",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_506738/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_61801/d996966e22e1320c9de1ab82d9f6be12c3d9d765/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "dc5802d98c1128d2ad037ebb723135e165bc7d891603a204ce26b17856857dec",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_61801/d996966e22e1320c9de1ab82d9f6be12c3d9d765/"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_72388/34648008e394bce6f3be7a9963e1bbaef91208b1/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "7ea4c4e014b07705f7f818952c5215e7df3c504dacbe562f7918591cc4d88e45",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_72388/34648008e394bce6f3be7a9963e1bbaef91208b1/"
+    },
+    {
+      "url": "https://www.consultant.ru/law/hotdocs/91910.html",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "5559f10fbaba686e9e3bea1bf27fb1d6812d572fbf9640668abf10e862b2f6c4",
+      "finalUrl": "https://www.consultant.ru/law/hotdocs/91910.html"
+    },
+    {
+      "url": "https://www.consultant.ru/legalnews/21913/",
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "b57ee9645126a20d0176e090373df00068115e7190fa06422153d305478e46e3",
+      "finalUrl": "https://www.consultant.ru/legalnews/21913/"
+    },
+    {
+      "url": "https://base.garant.ru/409113344/",
       "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
       "reason": "fetch failed"
     },
     {
-      "url": "http://publication.pravo.gov.ru/document/0001202308040064",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/12a6477d0e22968564d9416e594a80202a7024db/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "a4709889275a013e15e57dab95611aedc66ed1e9a3a8e8183904cc8b8a966b89",
-      "finalUrl": "http://publication.pravo.gov.ru/document/0001202308040064"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "39bf254d0d757ddeab585b9b0a5499eda946520f1ab56f0c87bce51342b807d3",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/12a6477d0e22968564d9416e594a80202a7024db/"
     },
     {
-      "url": "http://www.consultant.ru/document/cons_doc_LAW_1194/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/75dae8854d505373959b0667d20bb89a5e9199ae/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "e5ade9674ddc6d498abf52060bd4667abc475d3b7691ada67ba3e475d7b2541d",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_1194/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "ed0227b17c427d7fe40cb37a7e4add598bc79789b8a6673f7360e60965a90cbb",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/75dae8854d505373959b0667d20bb89a5e9199ae/"
     },
     {
-      "url": "http://www.consultant.ru/document/cons_doc_LAW_5142/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_42359/d2fc933bc5ec367e9a8713330510af5d9e1a3fe4/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "b0ba3353a4527e5ae510161821c304c10008a9517a61cfe95bbba53d9c8405e9",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_5142/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2b2bb0505a15a9245893266c96602933575d0fbf9461b3e5d1122cd0b8f43d08",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/d2fc933bc5ec367e9a8713330510af5d9e1a3fe4/"
     },
     {
-      "url": "https://base.garant.ru/12125268/ad65a43c549a45d32360a363f5d4fa2c/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/12130951/1b93c134b90c6071b4dc3f495464b753/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/12130951/d93151fb5e2b2b1b7d4329097599cac5/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/412097160/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/414843519/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/58077034/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/71370186/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/73356681/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://base.garant.ru/77389378/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "reason": "fetch failed"
-    },
-    {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_10699/0abcfeb2817c95237e7ab7ae330a7a2a79eefe54/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_462894/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "d4638d8c2ee929508d7e6926f5b228a320bdd6efd6ee2758a8d7e4cb98679207",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_10699/0abcfeb2817c95237e7ab7ae330a7a2a79eefe54/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2b7c2e8df38af7dedc07f932390cb3ac5f935acc6ce06b9dfcff89ed1544ee0b",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_122855/daa8e03f934e0977a8b9fb670c5a4c880badea09/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_462894/89150e24508d206573e1d17c33229da28fee40f5/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "24cd8ac960f7010cb48bfea5f9e411b8f607326b8c3898f03fced25d0d3db0f3",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_122855/daa8e03f934e0977a8b9fb670c5a4c880badea09/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "dcad915ae9a5b0111cb9f16529c102ce2a5e6b48678bfeedc30dbaa9609f2fa0",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/89150e24508d206573e1d17c33229da28fee40f5/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/b0bc8a27e8a04c890f2f9c995f4c966a8894470e/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "26d863d40c481f05c46bcc5bc4acea2cb8f780aad6126b37418f774d06760788",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34683/b0bc8a27e8a04c890f2f9c995f4c966a8894470e/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2a3abfff0a25be436c5b5d355611eb530c56a65184908364f814a1ff822e8f9c",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_408320/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491963/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "cfe1f4979d66b425fda3993e77830fd7bceefd5d76b7844ed4f31ec9a740d021",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_408320/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "fb11fcbfdea88103d8c5226a3c278452cd069b86157556242038af46027abfdd",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491963/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_411090/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491963/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "fb5424ad1ae3aa50a017de417c42be2169f2383932af4cf0558752d4ec1404ec",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_411090/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "10c3c2745ab1bd8efef4b1fc0464b4b09d644982205a05d606227a80b431c518",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491963/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_491967/",
       "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "833b95380e6051158e057544c2f18b3fa15fbb30daebaf043ec02742405ce5ee",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/"
-    },
-    {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_34661/61c5a1d520a326c0a8396c3e5a73c2b527ee776a/",
-      "status": "ok",
-      "checkedAt": "2026-12-26T02:14:23.169Z",
-      "sha256": "1ceae7dd6e1be55f1e4ec15221dcc55d7be57fd131e9be1bc109418150c31383",
-      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/61c5a1d520a326c0a8396c3e5a73c2b527ee776a/"
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "fcd2f1f20c395df5343410c6623e834e7a299189ec7793485cfd14b3a2be9a17",
+      "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491967/"
     }
   ],
   "byUrl": {
@@ -465,32 +474,32 @@
     },
     "https://www.consultant.ru/document/cons_doc_LAW_34661/81c577daaf5c3841730279ebcd297599b6f5b338/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "01996ced0869d889ca8010e4d85968fc8811f4f88b2765f318d1ea3738c10e3f",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "7ec60cb3f7c2dd28b00d1d871d0be22f7b12e1f71328bf2cf4ba3891806536a0",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/81c577daaf5c3841730279ebcd297599b6f5b338/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_34661/8e60664b7729e9447c11234f41d1ad88572d046a/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "0187cc38fd8982b140c2a1cc5327970459dbefc0ae24421a94962b02397332a7",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "f9ab3a515a89de2a7554857f40407f9941918760e6e478591fb17bbe31a23c18",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/8e60664b7729e9447c11234f41d1ad88572d046a/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "771ebd2fc6463f3ba84d975908a8cef9b20f7531c3b728860463f7f505736122",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "360573187cb72aaf11f5e722e65c973fa8d4be05a816190fe629d8000f18e941",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_34661/de33c73dc4e364406642dc44f280f59154201a2e/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "f27623bb8bcc00d4b6a3dd65619d93148014fe1795455cbcf187040bdc86ae95",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "28603da2ec28cc94e44bf314f6d63dbe2a57568483808b24e18ffcf6431b614c",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_34661/de33c73dc4e364406642dc44f280f59154201a2e/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_358750/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "33541e9e5ba3e96608090eabf83a88bfd5956a72bf695366f696a0d75aa51047",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "365103331c3db800155918e0097dd9ff2b9b8e61099d6c1b5827105fe9e87530",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_358750/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_407030/": {
@@ -501,32 +510,32 @@
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "cbd56181d77c315d93779bc9529ff40f731567dfdcda2ccd56ba3f538ebeea6f",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "71fc74b332774b64995d7139a34b0c8991f14e6ddde9513611aff7b9688c85f8",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/12a6477d0e22968564d9416e594a80202a7024db/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "c06c2f5fc826d91a37be25192e3b31f3e0f2c59570b092ce383e7873eb66d496",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "39bf254d0d757ddeab585b9b0a5499eda946520f1ab56f0c87bce51342b807d3",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/12a6477d0e22968564d9416e594a80202a7024db/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/75dae8854d505373959b0667d20bb89a5e9199ae/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "a10374c503b10971c81e2e2632ac24fd3e76d30ea1debf2c1256cd925400ce77",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "ed0227b17c427d7fe40cb37a7e4add598bc79789b8a6673f7360e60965a90cbb",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/75dae8854d505373959b0667d20bb89a5e9199ae/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/d2fc933bc5ec367e9a8713330510af5d9e1a3fe4/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "6a985e28ac39235efc455bf690cf9e98fc85207bc8f9595f992bb6bbca751cfe",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2b2bb0505a15a9245893266c96602933575d0fbf9461b3e5d1122cd0b8f43d08",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/d2fc933bc5ec367e9a8713330510af5d9e1a3fe4/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_462894/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "f8ffdaca13de5e57245b00438789a7532e9ed558d91ff1359f7508bd1752a764",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2b7c2e8df38af7dedc07f932390cb3ac5f935acc6ce06b9dfcff89ed1544ee0b",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_479011/": {
@@ -537,14 +546,14 @@
     },
     "https://www.consultant.ru/document/cons_doc_LAW_491963/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "e042e2f10f90e566f8433aa8f9c5d5c7a47444f6eea374e5f660ccdbc564e26f",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "fb11fcbfdea88103d8c5226a3c278452cd069b86157556242038af46027abfdd",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491963/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_491967/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "94d9c9409d4e2331f9f1859ae5248baf1f6f072d3daf2cd82c00cf3bc2783e5d",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "fcd2f1f20c395df5343410c6623e834e7a299189ec7793485cfd14b3a2be9a17",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491967/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_507282/5bdc78bf7e3015a0ea0c0ea5bef708a6c79e2f0a/": {
@@ -738,86 +747,85 @@
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/025935c457afb2bdaf02d505031a8e060faa1d8a/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "4705c7b3cd3da92e850c053b07cf51d7d72bb62069d4a2c91dc2cd2496eee56b",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "1ca2c8d7caed1a17264f5ae65c9fe7420305720d2c43fd1951d5f4c5b7e4a3ac",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/025935c457afb2bdaf02d505031a8e060faa1d8a/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/7286ba3a2f39eba0ced5853cd23d6af88d657a9c/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "8ea04668c464307c5be9e4e269fa3a9231a2a395f099f8a3bcef8b49ebcd541b",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "ddd4a2b2c209b7103ca3eafbbae6f30676f2263b5742c096d4493f6c0962cd30",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/7286ba3a2f39eba0ced5853cd23d6af88d657a9c/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_42359/956f23eaadfadcd2c9ed13c6e8b5dd7bbd0ffad9/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "29442ebc8c6b90240d3ed54c075d98b960de7cb0494a12c7a6a8b5c190c7f5a4",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "a87800fda9e0447801881ba1431fcb9541c3c95c1f6379577a740b0667722b0d",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_42359/956f23eaadfadcd2c9ed13c6e8b5dd7bbd0ffad9/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_448570/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "e421f003e8159c4b1918e43e5e564e389c76794a54e9424ae95f94b4bcba0e5d",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "1e915d5c1a4ffc740f06dd4c6c5d20c8229098ecdf65ad6b85047b2d60979812",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_448570/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_491968/31018762ee5134c7fa3e179a28d4d0e0087db977/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "9e0d354c00b369312f16a187ffe08e572038b2702495e3e600e9858bd46ccd66",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "979c13696786d12f620f32a038a46b4117109ecc06dae3a365cbf09ee163cdc9",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491968/31018762ee5134c7fa3e179a28d4d0e0087db977/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_506738/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "e8571bab88170cc5587b734439709a6d694fd02e6ac4737f3e2f23653ffcb569",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "e818d52e2ae26d73de025418542bda6ef1f2364f047d07a3dd0ff83ce84aa9e3",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_506738/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_61801/d996966e22e1320c9de1ab82d9f6be12c3d9d765/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "c9adec25c5c276d58c0d2962017c4055ae424b019a4c1cb5b30146a345a52c85",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "dc5802d98c1128d2ad037ebb723135e165bc7d891603a204ce26b17856857dec",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_61801/d996966e22e1320c9de1ab82d9f6be12c3d9d765/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_72388/34648008e394bce6f3be7a9963e1bbaef91208b1/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "05ccf0c6129599dd0ffb5d11b6a43b81b64d80edf06dd20251b39a8ca837cc3e",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "7ea4c4e014b07705f7f818952c5215e7df3c504dacbe562f7918591cc4d88e45",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_72388/34648008e394bce6f3be7a9963e1bbaef91208b1/"
     },
     "https://www.consultant.ru/law/hotdocs/91910.html": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "0f4a2064c2e80411c03ede7e11f5df843289a1b482051a76703541c871636621",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "5559f10fbaba686e9e3bea1bf27fb1d6812d572fbf9640668abf10e862b2f6c4",
       "finalUrl": "https://www.consultant.ru/law/hotdocs/91910.html"
     },
     "https://www.consultant.ru/legalnews/21913/": {
       "status": "ok",
-      "checkedAt": "2026-10-11T07:04:31.109Z",
-      "sha256": "5e53f909df14c1affe0a552ab3d0c90154a885dd17d45dee529cd49da3697cf5",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "b57ee9645126a20d0176e090373df00068115e7190fa06422153d305478e46e3",
       "finalUrl": "https://www.consultant.ru/legalnews/21913/"
     },
     "https://base.garant.ru/409113344/": {
-      "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "61562a045e7b2b7cd6f6c092ae9d6d803c08e5bd0d05cfc9e439bff2ee44b94c",
-      "finalUrl": "https://base.garant.ru/409113344/"
+      "status": "unavailable",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "reason": "fetch failed"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_462894/89150e24508d206573e1d17c33229da28fee40f5/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "59bc8b4e42e749bcba06ad971a1230ae2a902428de7f17a4cd698f3a676f9ea8",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "dcad915ae9a5b0111cb9f16529c102ce2a5e6b48678bfeedc30dbaa9609f2fa0",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/89150e24508d206573e1d17c33229da28fee40f5/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "2db122e570d68313ed42b3b2b5a385c8d633d47f978af584685a57380302c851",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "2a3abfff0a25be436c5b5d355611eb530c56a65184908364f814a1ff822e8f9c",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_462894/dde8957869004baa419f13bef0d1e75689432bc5/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_491963/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/": {
       "status": "ok",
-      "checkedAt": "2026-10-14T09:53:58.082Z",
-      "sha256": "02f31b4b7c1aee044d7badc14614b0b23334c005c95aaca5c1298e14aabbf8b5",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "10c3c2745ab1bd8efef4b1fc0464b4b09d644982205a05d606227a80b431c518",
       "finalUrl": "https://www.consultant.ru/document/cons_doc_LAW_491963/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/"
     },
     "https://www.consultant.ru/document/cons_doc_LAW_491967/92d969e26a4326c5d02fa79b8f9cf4994ee5633b/": {
@@ -1160,6 +1168,12 @@
       "checkedAt": "2026-12-24T21:38:47.028Z",
       "sha256": "b6b6b53ce621ed29e5c31fe7717b8b3ce0c6921502a8e53f0af0444664013976",
       "finalUrl": "https://zpp.rospotrebnadzor.ru/news/federal/575519"
+    },
+    "https://www.consultant.ru/legalnews/33384/": {
+      "status": "ok",
+      "checkedAt": "2027-01-01T07:13:26.204Z",
+      "sha256": "de78e526c737d9d2bf1ef2265cc4c71034e4921103b7a3978e28e3c833b2e8eb",
+      "finalUrl": "https://www.consultant.ru/legalnews/33384/"
     }
   }
 }

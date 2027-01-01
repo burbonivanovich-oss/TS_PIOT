@@ -9,6 +9,11 @@
       "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
       "2026-05-01-onlayn-buhgalteriya-2026",
       "2026-05-03-buh-dlya-ip-usn"
+    ],
+    "2027-01-01": [
+      "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+      "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
+      "2026-05-01-markirovka-piva-roznica"
     ]
   },
   "kinds": {
@@ -21,6 +26,11 @@
       "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit": "new",
       "2026-05-01-onlayn-buhgalteriya-2026": "rewrite",
       "2026-05-03-buh-dlya-ip-usn": "rewrite"
+    },
+    "2027-01-01": {
+      "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha": "new",
+      "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator": "new",
+      "2026-05-01-markirovka-piva-roznica": "rewrite"
     }
   }
 }

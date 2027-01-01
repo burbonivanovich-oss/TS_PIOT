@@ -1,71 +1,44 @@
 {
   "slug": "2026-05-03-atol-30f-obzor",
-  "checkedAt": "2026-05-19",
-  "overallStatus": "fixed",
-  "summary": {
-    "match": 9,
-    "moderate": 0,
-    "critical": 1,
-    "fixed": 1
-  },
-  "claims": [
+  "checkedAt": "2027-01-01T07:21:12.775Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Реестр ККТ ФНС на 23.12.2026 (версии 061, 161, 261, 361), сообщение ФНС об отмене ФФД 1.05 и 1.1, п. 6 ст. 4.1 закона № 54-ФЗ, сообщение Роспотребнадзора о ТС ПИоТ, руководство АТОЛ AL.P220.00.000-ПД РЭ. Обложка просмотрена: регистратор АТОЛ 30Ф на прилавке.",
+  "npa": [
     {
-      "id": "c1",
-      "claim": "приказ ФНС № ЕД-7-20/662@ от 14.09.2020",
-      "status": "match",
-      "severity": "none",
-      "action": "keep",
-      "source": "npaWhitelist.prikaz.ЕД-7-20-662@"
-    },
-    {
-      "id": "c2",
-      "claim": "Федеральный закон № 204-ФЗ от 04.08.2023",
-      "status": "mismatch",
-      "severity": "critical",
-      "action": "rewrite-bullet",
-      "policy": "A2",
-      "note": "ФЗ № 204-ФЗ от 04.08.2023 не регулирует ТС ПИоТ — это фейковая ссылка. Реальный НПА — ПП РФ № 1944 от 21.11.2023 (whitelisted). Удалено упоминание 204-ФЗ; добавлена корректная ссылка на ПП № 1944 + B1-disclaimer о формальной дате 28.12.2025 и X-API-KEY переходе.",
-      "actionDetail": "Заменён абзац: «...С 1 июля 2026 года это обязательное требование (ст. 4.3 54-ФЗ, Федеральный закон № 204-ФЗ от 04.08.2023)» → «Формально требование действует с 28 декабря 2025 года (ПП РФ № 1944 от 21.11.2023); до 1 июля 2026 года разрешён переходный режим через X-API-KEY, после — только ТС ПИоТ.»"
-    },
-    {
-      "id": "c3",
-      "claim": "С 1 июля 2026 года это обязательное требование",
-      "status": "incomplete-context",
-      "severity": "moderate",
-      "action": "rewrite-bullet",
-      "policy": "B1",
-      "note": "Переформулировано с B1-disclaimer (формальная дата + переходный режим)."
-    },
-    {
-      "id": "c4",
-      "claim": "Маркировка обуви введена с 1 июля 2020 года",
-      "status": "match",
-      "severity": "none",
-      "action": "keep",
-      "source": "ПП РФ № 860 от 05.07.2019"
-    },
-    {
-      "id": "c5",
-      "claim": "одежды — с 1 января 2021 года",
-      "status": "match",
-      "severity": "none",
-      "action": "keep",
-      "source": "ПП РФ № 1956 от 31.12.2019, № 343 от 10.03.2021"
-    },
-    {
-      "id": "c11",
-      "claim": "Срок действия ФН — 15 или 36 месяцев (ст. 4.1 54-ФЗ)",
-      "status": "match",
-      "severity": "none",
-      "action": "keep"
+      "kind": "fz",
+      "number": "54",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_42359/12a6477d0e22968564d9416e594a80202a7024db/",
+      "scope": "П. 6 ст. 4.1"
     }
   ],
-  "edits": [
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Снимки источников сохранены в claim-evidence."
+  },
+  "results": [
     {
-      "line": 47,
-      "type": "remove-fake-npa",
-      "removed": "Федеральный закон № 204-ФЗ от 04.08.2023",
-      "added": "ПП РФ № 1944 от 21.11.2023 + B1-disclaimer о 28.12.2025 / X-API-KEY"
+      "id": "e1",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.nalog.gov.ru/rn77/news/activities_fts/16669519/",
+      "detail": "ФНС 03.11.2026 о приказе от 04.09.2026 № ЕД-1-20/658@: отмена для всех пользователей ККТ."
+    },
+    {
+      "id": "e2",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.nalog.gov.ru/rn77/news/activities_fts/16669519/",
+      "detail": "Первый этап того же приказа ФНС."
+    },
+    {
+      "id": "e3",
+      "status": "match",
+      "action": "keep",
+      "source": "https://zpp.rospotrebnadzor.ru/news/federal/575519",
+      "detail": "Сообщение Роспотребнадзора от 13.07.2026: продажа маркированных товаров через ККТ."
     }
   ]
 }

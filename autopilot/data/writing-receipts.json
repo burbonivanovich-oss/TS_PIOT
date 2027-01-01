@@ -286,6 +286,27 @@
       "sha256": "80ab4f98fb4c1ac8cdd657cb458576f285bad4be53e0392524c935df42cf4586",
       "runId": "2026-12-26-9f594df1",
       "at": "2026-12-26T02:22:41.606Z"
+    },
+    "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey": {
+      "kind": "new",
+      "attempt": "2027-01-01T07:13:36.080Z/0/0",
+      "sha256": "d0995cc481cc97d97e7758e24c1342ed87e3717b8375b9f32af40a34562be2d0",
+      "runId": "2027-01-01-323a433c",
+      "at": "2027-01-01T07:21:27.316Z"
+    },
+    "2026-05-01-markirovka-piva-roznica": {
+      "kind": "rewrite",
+      "attempt": "2027-01-01T07:13:36.106Z/0/0",
+      "sha256": "9451479fa02c5b08b9d7eb2a2575f1a3c4ab6d6fd6840295b09f05bdf3a9fc96",
+      "runId": "2027-01-01-323a433c",
+      "at": "2027-01-01T07:21:27.427Z"
+    },
+    "2026-05-03-atol-30f-obzor": {
+      "kind": "rewrite",
+      "attempt": "2027-01-01T07:13:36.106Z/0/0",
+      "sha256": "50a157156d92ee9ab74a088dced8201550ef9872ee7027c71272d1ae24519653",
+      "runId": "2027-01-01-323a433c",
+      "at": "2027-01-01T07:21:27.533Z"
     }
   }
 }

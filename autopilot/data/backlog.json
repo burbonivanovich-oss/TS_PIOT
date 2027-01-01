@@ -1267,14 +1267,14 @@
         }
       },
       "priorityScore": 100.4,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
@@ -1303,14 +1303,14 @@
         }
       },
       "priorityScore": 99,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
@@ -1449,13 +1449,14 @@
         }
       },
       "priorityScore": 61.1,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2027-01-01"
     },
     {
       "slug": "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy",
@@ -1629,42 +1630,6 @@
       "priorityScore": 59.3,
       "status": "planned",
       "createdAt": "2026-10-29",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      }
-    },
-    {
-      "slug": "seed-kody-oshibok-onlayn-kassy-chto-znachat-i-kak-ustranit",
-      "title": "Коды ошибок онлайн-кассы: что значат и как устранить",
-      "entity": "ошибки ккт",
-      "keywords": [
-        "эвотор код ошибки",
-        "атол код ошибки",
-        "онлайн касса выдает ошибку"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 40,
-      "demand": {
-        "status": "collected",
-        "phrase": "эвотор код ошибки",
-        "count": 1097,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%B2%D0%BE%D1%82%D0%BE%D1%80",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 58.2,
-      "status": "planned",
-      "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
@@ -1872,40 +1837,6 @@
       }
     },
     {
-      "slug": "tituly-etrn-kto-i-kogda-podpisyvaet-kazhdyy",
-      "title": "Титулы ЭТрН: кто и когда подписывает каждый",
-      "entity": "этрн",
-      "keywords": [
-        "титулы этрн"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "explainer",
-      "score": 32.7,
-      "demand": {
-        "status": "collected",
-        "phrase": "титулы этрн",
-        "count": 10440,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 56.8,
-      "status": "planned",
-      "createdAt": "2026-10-29",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      }
-    },
-    {
       "slug": "zapolnenie-etrn-kak-oformit-nakladnuyu-bez-oshibok",
       "title": "Заполнение ЭТрН: как оформить накладную без ошибок",
       "entity": "этрн",
@@ -1921,7 +1852,7 @@
       "demand": {
         "status": "collected",
         "phrase": "оформление этрн",
-        "count": 9807,
+        "count": 10670,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -1932,7 +1863,41 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 56.6,
+      "priorityScore": 56.9,
+      "status": "planned",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "tituly-etrn-kto-i-kogda-podpisyvaet-kazhdyy",
+      "title": "Титулы ЭТрН: кто и когда подписывает каждый",
+      "entity": "этрн",
+      "keywords": [
+        "титулы этрн"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "explainer",
+      "score": 32.7,
+      "demand": {
+        "status": "collected",
+        "phrase": "титулы этрн",
+        "count": 10300,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%A2%D1%80%D0%9D",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 56.8,
       "status": "planned",
       "createdAt": "2026-10-29",
       "dedupe": {
@@ -1956,7 +1921,7 @@
       "demand": {
         "status": "collected",
         "phrase": "онлайн касса для услуг",
-        "count": 386,
+        "count": 414,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -1967,7 +1932,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 55.5,
+      "priorityScore": 55.7,
       "status": "planned",
       "createdAt": "2026-10-11",
       "dedupe": {
@@ -1975,44 +1940,6 @@
         "advice": "",
         "related": []
       }
-    },
-    {
-      "slug": "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
-      "title": "Маркировка молочной продукции: чек-лист готовности бизнеса",
-      "keywords": [
-        "маркировка молочной продукции чек-лист",
-        "маркировка молочной продукции требования"
-      ],
-      "entity": "маркировка молочной продукции",
-      "intent": "checklist",
-      "format": "checklist",
-      "segment": "none",
-      "score": 44.6,
-      "status": "planned",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-gis-epd-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa",
-          "2026-05-01-markirovka-molochki-msb"
-        ]
-      },
-      "demand": {
-        "status": "collected",
-        "phrase": "маркировка молочной продукции требования",
-        "count": 52,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BC%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0+%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%BE%D0%B9+%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D0%B8%D0%B8",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 54.9
     },
     {
       "slug": "2026-08-10-fiskalnyy-nakopitel-kak-podklyuchit-poshagovaya-instrukciya",
@@ -2040,7 +1967,7 @@
       "demand": {
         "status": "collected",
         "phrase": "фискальный накопитель инструкция",
-        "count": 287,
+        "count": 274,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -2051,7 +1978,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 54.8
+      "priorityScore": 54.6
     },
     {
       "slug": "seed-nuzhna-li-onlayn-kassa-ip-kto-obyazan-i-kto-osvobozhden",
@@ -2068,7 +1995,7 @@
       "demand": {
         "status": "collected",
         "phrase": "нужна ли онлайн касса для ип",
-        "count": 269,
+        "count": 253,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -2079,7 +2006,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 54.6,
+      "priorityScore": 54.4,
       "status": "planned",
       "createdAt": "2026-10-11",
       "dedupe": {
@@ -2105,7 +2032,7 @@
       "demand": {
         "status": "collected",
         "phrase": "состояние в этрн",
-        "count": 3862,
+        "count": 3630,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -2116,44 +2043,9 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 54.2,
+      "priorityScore": 54.1,
       "status": "planned",
       "createdAt": "2026-10-29",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      }
-    },
-    {
-      "slug": "seed-kassa-dlya-salona-krasoty-patent-markirovka-i-chek",
-      "title": "Касса для салона красоты: патент, маркировка и чек",
-      "entity": "салон красоты",
-      "keywords": [
-        "онлайн касса салон красоты",
-        "ип патент салон красоты"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 40,
-      "demand": {
-        "status": "collected",
-        "phrase": "ип патент салон красоты",
-        "count": 165,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BF%D0%B0%D1%82%D0%B5%D0%BD%D1%82+%D0%98%D0%9F",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 53.3,
-      "status": "planned",
-      "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
@@ -2428,40 +2320,6 @@
       "priorityScore": 50.9
     },
     {
-      "slug": "seed-nalogi-frilansera-npd-usn-ili-patent",
-      "title": "Налоги фрилансера: НПД, УСН или патент",
-      "entity": "самозанятость",
-      "keywords": [
-        "налоги для фрилансера"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "comparison",
-      "score": 40,
-      "demand": {
-        "status": "collected",
-        "phrase": "налоги для фрилансера",
-        "count": 59,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BD%D0%B0%D0%BB%D0%BE%D0%B3%D0%B8+%D0%B4%D0%BB%D1%8F+%D1%84%D1%80%D0%B8%D0%BB%D0%B0%D0%BD%D1%81%D0%B5%D1%80%D0%B0",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 50.7,
-      "status": "planned",
-      "createdAt": "2026-10-14",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      }
-    },
-    {
       "slug": "etrn-dlya-ekspeditora-poruchenie-ekspeditoru-i-raspiska",
       "title": "ЭТрН для экспедитора: поручение экспедитору и расписка",
       "entity": "этрн",
@@ -2563,6 +2421,42 @@
       "priorityScore": 49.5
     },
     {
+      "slug": "seed-kody-oshibok-onlayn-kassy-chto-znachat-i-kak-ustranit",
+      "title": "Коды ошибок онлайн-кассы: что значат и как устранить",
+      "entity": "ошибки ккт",
+      "keywords": [
+        "эвотор код ошибки",
+        "атол код ошибки",
+        "онлайн касса выдает ошибку"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 40,
+      "demand": {
+        "status": "collected",
+        "phrase": "онлайн касса выдает ошибку",
+        "count": 32,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D1%81%D1%81%D0%B0",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 49.1,
+      "status": "planned",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
       "slug": "elektronnaya-transportnaya-nakladnaya-shtrafy-i",
       "title": "Электронная транспортная накладная: штрафы и ответственность в 2027 году",
       "keywords": [
@@ -2588,7 +2482,7 @@
       "demand": {
         "status": "collected",
         "phrase": "электронная транспортная накладная ответственность",
-        "count": 143,
+        "count": 147,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -2625,7 +2519,7 @@
       "demand": {
         "status": "collected",
         "phrase": "гис эпд вопросы",
-        "count": 69,
+        "count": 97,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -2636,7 +2530,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 46.9
+      "priorityScore": 47.7
     },
     {
       "slug": "markirovka-obuvi-shtrafy-i-otvetstvennost-v-2027-godu",
@@ -2732,6 +2626,35 @@
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
       "priorityScore": 45.8
+    },
+    {
+      "slug": "2026-08-10-markirovka-molochnoy-produkcii-chek-list-gotovnosti-biznesa",
+      "title": "Маркировка молочной продукции: чек-лист готовности бизнеса",
+      "keywords": [
+        "маркировка молочной продукции чек-лист",
+        "маркировка молочной продукции требования"
+      ],
+      "entity": "маркировка молочной продукции",
+      "intent": "checklist",
+      "format": "checklist",
+      "segment": "none",
+      "score": 44.6,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: чек-лист готовности бизнеса». Обязательна ссылка на /blog/2026-08-10-gis-epd-chek-list-gotovnosti-biznesa/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-chek-list-gotovnosti-biznesa",
+          "2026-05-01-markirovka-molochki-msb"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 44.6
     },
     {
       "slug": "2026-08-10-markirovka-molochnoy-produkcii-chastye-oshibki-i-chem-oni-zakanchivayutsya",
@@ -2849,6 +2772,57 @@
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
       "priorityScore": 40.1
+    },
+    {
+      "slug": "seed-kassa-dlya-salona-krasoty-patent-markirovka-i-chek",
+      "title": "Касса для салона красоты: патент, маркировка и чек",
+      "entity": "салон красоты",
+      "keywords": [
+        "онлайн касса салон красоты",
+        "ип патент салон красоты"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 40,
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 40,
+      "status": "planned",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
+    },
+    {
+      "slug": "seed-nalogi-frilansera-npd-usn-ili-patent",
+      "title": "Налоги фрилансера: НПД, УСН или патент",
+      "entity": "самозанятость",
+      "keywords": [
+        "налоги для фрилансера"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "comparison",
+      "score": 40,
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 40,
+      "status": "planned",
+      "createdAt": "2026-10-14",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      }
     },
     {
       "slug": "2026-08-10-ekvayring-kak-podklyuchit-poshagovaya-instrukciya",
@@ -3393,7 +3367,7 @@
       "demand": {
         "status": "collected",
         "phrase": "data matrix честный знак",
-        "count": 3383,
+        "count": 4043,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -3404,7 +3378,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 34.5,
+      "priorityScore": 34.9,
       "status": "planned",
       "createdAt": "2026-10-11",
       "dedupe": {
@@ -3597,7 +3571,7 @@
       "demand": {
         "status": "collected",
         "phrase": "электронная транспортная накладная вопросы",
-        "count": 188,
+        "count": 182,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -3608,7 +3582,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 33.7
+      "priorityScore": 33.6
     },
     {
       "slug": "2026-08-10-fiskalnyy-nakopitel-kak-vybrat-roznice-kriterii-i-tipichnye-oshibki",
@@ -3710,6 +3684,97 @@
       }
     },
     {
+      "slug": "razreshitelnyy-rezhim-sroki-2027-goda-i-chto-uspet-do",
+      "title": "Разрешительный режим: сроки 2027 года и что успеть до дедлайна",
+      "keywords": [
+        "разрешительный режим сроки",
+        "разрешительный режим когда обязателен",
+        "разрешительный режим  общепиту"
+      ],
+      "entity": "разрешительный режим",
+      "intent": "deadline",
+      "format": "news",
+      "segment": "horeca",
+      "score": 32,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сроки 2026 года и что успеть до дедлайна». Обязательна ссылка на /blog/2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+          "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+          "2026-08-10-markirovka-vody-sroki-2026-goda-i-chto-uspet-do-dedlayna"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 32,
+      "previousSlug": "2026-08-10-razreshitelnyy-rezhim-sroki-2026-goda-i-chto-uspet-do-dedlayna",
+      "updatedAt": "2026-12-24"
+    },
+    {
+      "slug": "2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-apteke",
+      "title": "Маркировка табака: что это и зачем нужно аптеке",
+      "keywords": [
+        "что такое маркировка табака",
+        "маркировка табака",
+        "маркировка табака  аптеке"
+      ],
+      "entity": "маркировка табака",
+      "intent": "what",
+      "format": "explainer",
+      "segment": "pharmacy",
+      "score": 30.6,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка табака: что это и зачем нужно рознице». Обязательна ссылка на /blog/2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-roznice/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-roznice",
+          "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-apteke",
+          "2026-08-10-markirovka-obuvi-chto-eto-i-zachem-nuzhno-apteke"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 30.6
+    },
+    {
+      "slug": "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu",
+      "title": "Маркировка воды: что это и зачем нужно общепиту",
+      "keywords": [
+        "что такое маркировка воды",
+        "маркировка воды",
+        "маркировка воды  общепиту"
+      ],
+      "entity": "маркировка воды",
+      "intent": "what",
+      "format": "explainer",
+      "segment": "horeca",
+      "score": 30.6,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 30.6
+    },
+    {
       "slug": "dogovor-po-edo-kak-podpisat-elektronnoy-podpisyu",
       "title": "Договор по ЭДО: как подписать электронной подписью",
       "entity": "ЭДО",
@@ -3743,42 +3808,6 @@
         "related": []
       },
       "deferredAt": "2026-12-24",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "oshibki-edo-pochemu-dokument-ne-doshel-i-chto-delat",
-      "title": "Ошибки ЭДО: почему документ не дошёл и что делать",
-      "entity": "ЭДО",
-      "keywords": [
-        "ошибки эдо"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "explainer",
-      "score": 32.2,
-      "demand": {
-        "status": "collected",
-        "phrase": "ошибки эдо",
-        "count": 7055,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 55.3,
-      "status": "deferred",
-      "createdAt": "2026-10-29",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      },
-      "deferredAt": "2026-10-29",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -3855,44 +3884,6 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "akt-sverki-v-edo-kak-otpravit-i-podpisat",
-      "title": "Акт сверки в ЭДО: как отправить и подписать",
-      "entity": "ЭДО",
-      "keywords": [
-        "акт сверки в эдо"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 32.2,
-      "demand": {
-        "status": "collected",
-        "phrase": "акт сверки в эдо",
-        "count": 2127,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%AD%D0%94%D0%9E",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 52.2,
-      "status": "deferred",
-      "createdAt": "2026-10-29",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «УПД в ЭДО: как отправить, подписать и исправить документ». Обязательна ссылка на /blog/upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument/ и разведение целевых запросов.",
-        "related": [
-          "upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument"
-        ]
-      },
-      "deferredAt": "2026-10-29",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
       "slug": "etrn-esli-gruzootpravitel-i-gruzopoluchatel-odno-lico",
       "title": "ЭТрН, если грузоотправитель и грузополучатель одно лицо",
       "entity": "этрн",
@@ -3906,7 +3897,7 @@
       "demand": {
         "status": "collected",
         "phrase": "этрн если грузоотправитель и грузополучатель одно лицо",
-        "count": 637,
+        "count": 599,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -3917,7 +3908,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 49.5,
+      "priorityScore": 49.4,
       "status": "deferred",
       "createdAt": "2026-10-29",
       "dedupe": {
@@ -3929,143 +3920,59 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "razreshitelnyy-rezhim-sroki-2027-goda-i-chto-uspet-do",
-      "title": "Разрешительный режим: сроки 2027 года и что успеть до дедлайна",
+      "slug": "oshibki-edo-pochemu-dokument-ne-doshel-i-chto-delat",
+      "title": "Ошибки ЭДО: почему документ не дошёл и что делать",
+      "entity": "ЭДО",
       "keywords": [
-        "разрешительный режим сроки",
-        "разрешительный режим когда обязателен",
-        "разрешительный режим  общепиту"
+        "ошибки эдо"
       ],
-      "entity": "разрешительный режим",
-      "intent": "deadline",
-      "format": "news",
-      "segment": "horeca",
-      "score": 32,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «ГИС ЭПД: сроки 2026 года и что успеть до дедлайна». Обязательна ссылка на /blog/2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-gis-epd-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-          "2026-08-10-markirovka-molochnoy-produkcii-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-          "2026-08-10-markirovka-vody-sroki-2026-goda-i-chto-uspet-do-dedlayna"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 32,
-      "previousSlug": "2026-08-10-razreshitelnyy-rezhim-sroki-2026-goda-i-chto-uspet-do-dedlayna",
-      "updatedAt": "2026-12-24",
-      "deferredAt": "2026-12-24",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "ens-shtrafy-i-otvetstvennost-v-2027-godu",
-      "title": "Енс: штрафы и ответственность в 2027 году",
-      "keywords": [
-        "штраф енс",
-        "енс ответственность"
-      ],
-      "entity": "енс",
-      "intent": "fines",
-      "format": "reference",
+      "intent": "seed",
       "segment": "none",
-      "score": 12,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Штраф за работу без ТС ПИоТ в 2026: размеры, статья КоАП, как избежать». Обязательна ссылка на /blog/2026-05-01-ts-piot-shtrafy/ и разведение целевых запросов.",
-        "related": [
-          "2026-05-01-ts-piot-shtrafy",
-          "2026-08-10-gis-epd-shtrafy-i-otvetstvennost-v-2026-godu",
-          "2026-08-10-markirovka-molochnoy-produkcii-shtrafy-i-otvetstvennost-v-2026-godu"
-        ]
-      },
-      "demand": {
-        "status": "collected",
-        "phrase": "штраф енс",
-        "count": 2036,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%95%D0%9D%D0%A1",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 31.9,
-      "deferredAt": "2026-10-29",
-      "deferredReason": "buffer-rebalanced",
-      "previousSlug": "2026-08-10-ens-shtrafy-i-otvetstvennost-v-2026-godu",
-      "updatedAt": "2026-12-24"
-    },
-    {
-      "slug": "2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-apteke",
-      "title": "Маркировка табака: что это и зачем нужно аптеке",
-      "keywords": [
-        "что такое маркировка табака",
-        "маркировка табака",
-        "маркировка табака  аптеке"
-      ],
-      "entity": "маркировка табака",
-      "intent": "what",
       "format": "explainer",
-      "segment": "pharmacy",
-      "score": 30.6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка табака: что это и зачем нужно рознице». Обязательна ссылка на /blog/2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-roznice/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-tabaka-chto-eto-i-zachem-nuzhno-roznice",
-          "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-apteke",
-          "2026-08-10-markirovka-obuvi-chto-eto-i-zachem-nuzhno-apteke"
-        ]
-      },
+      "score": 32.2,
       "demand": {
         "status": "not_collected",
         "count": null,
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
-      "priorityScore": 30.6,
-      "deferredAt": "2026-10-29",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu",
-      "title": "Маркировка воды: что это и зачем нужно общепиту",
-      "keywords": [
-        "что такое маркировка воды",
-        "маркировка воды",
-        "маркировка воды  общепиту"
-      ],
-      "entity": "маркировка воды",
-      "intent": "what",
-      "format": "explainer",
-      "segment": "horeca",
-      "score": 30.6,
+      "priorityScore": 32.2,
       "status": "deferred",
-      "createdAt": "2026-08-10",
+      "createdAt": "2026-10-29",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "akt-sverki-v-edo-kak-otpravit-i-podpisat",
+      "title": "Акт сверки в ЭДО: как отправить и подписать",
+      "entity": "ЭДО",
+      "keywords": [
+        "акт сверки в эдо"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 32.2,
       "demand": {
         "status": "not_collected",
         "count": null,
         "reason": "Нет свежей выборки с совпадающим запросом и регионом"
       },
-      "priorityScore": 30.6,
-      "deferredAt": "2026-10-04",
+      "priorityScore": 32.2,
+      "status": "deferred",
+      "createdAt": "2026-10-29",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «УПД в ЭДО: как отправить, подписать и исправить документ». Обязательна ссылка на /blog/upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument/ и разведение целевых запросов.",
+        "related": [
+          "upd-v-edo-kak-otpravit-podpisat-i-ispravit-dokument"
+        ]
+      },
+      "deferredAt": "2026-10-29",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -4733,6 +4640,43 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
+      "slug": "oblachnaya-kassa-dlya-ip-komu-podhodit-i-chem-otlichaetsya",
+      "title": "Облачная касса для ИП: кому подходит и чем отличается от аренды",
+      "entity": "онлайн-касса",
+      "keywords": [
+        "облачная касса для ип",
+        "облачная касса"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "comparison",
+      "score": 1.3,
+      "demand": {
+        "status": "collected",
+        "phrase": "облачная касса для ип",
+        "count": 4879,
+        "match": "broad",
+        "region": "225",
+        "periodStart": null,
+        "periodEnd": null,
+        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BA%D0%B0%D1%81%D1%81%D0%B0+%D0%B4%D0%BB%D1%8F+%D0%98%D0%9F",
+        "window": {
+          "kind": "provider_last_30_days",
+          "exactDatesVerified": false
+        }
+      },
+      "priorityScore": 23.4,
+      "status": "deferred",
+      "createdAt": "2026-12-24",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-12-24",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
       "slug": "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-optoviku",
       "title": "Маркировка воды: что это и зачем нужно оптовику",
       "keywords": [
@@ -4791,43 +4735,6 @@
       },
       "priorityScore": 22.9,
       "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "oblachnaya-kassa-dlya-ip-komu-podhodit-i-chem-otlichaetsya",
-      "title": "Облачная касса для ИП: кому подходит и чем отличается от аренды",
-      "entity": "онлайн-касса",
-      "keywords": [
-        "облачная касса для ип",
-        "облачная касса"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "comparison",
-      "score": 1.3,
-      "demand": {
-        "status": "collected",
-        "phrase": "облачная касса для ип",
-        "count": 4012,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%BA%D0%B0%D1%81%D1%81%D0%B0+%D0%B4%D0%BB%D1%8F+%D0%98%D0%9F",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 22.9,
-      "status": "deferred",
-      "createdAt": "2026-12-24",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      },
-      "deferredAt": "2026-12-24",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -4927,43 +4834,6 @@
       },
       "priorityScore": 22.4,
       "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "seed-prosrochennyy-fiskalnyy-nakopitel-shtraf-i-chto-delat",
-      "title": "Просроченный фискальный накопитель: штраф и что делать",
-      "entity": "фискальный накопитель",
-      "keywords": [
-        "закончился фискальный накопитель что делать",
-        "штрафы за фискальный накопитель"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "howto",
-      "score": 8,
-      "demand": {
-        "status": "collected",
-        "phrase": "закончился фискальный накопитель что делать",
-        "count": 183,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D1%84%D0%B8%D1%81%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9+%D0%BD%D0%B0%D0%BA%D0%BE%D0%BF%D0%B8%D1%82%D0%B5%D0%BB%D1%8C",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 21.6,
-      "status": "deferred",
-      "createdAt": "2026-10-11",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      },
-      "deferredAt": "2026-10-11",
       "deferredReason": "buffer-rebalanced"
     },
     {
@@ -5372,43 +5242,6 @@
       "deferredReason": "buffer-rebalanced"
     },
     {
-      "slug": "seed-otchetnost-ip-na-usn-chto-i-kogda-sdavat",
-      "title": "Отчётность ИП на УСН: что и когда сдавать",
-      "entity": "усн",
-      "keywords": [
-        "отчетность ип на усн в 2026",
-        "отчетность ип усн без работников 2026"
-      ],
-      "intent": "seed",
-      "segment": "none",
-      "format": "checklist",
-      "score": 2.2,
-      "demand": {
-        "status": "collected",
-        "phrase": "отчетность ип усн без работников 2026",
-        "count": 607,
-        "match": "broad",
-        "region": "225",
-        "periodStart": null,
-        "periodEnd": null,
-        "source": "https://wordstat.yandex.ru/?region=225&view=table&words=%D0%A3%D0%A1%D0%9D+2026",
-        "window": {
-          "kind": "provider_last_30_days",
-          "exactDatesVerified": false
-        }
-      },
-      "priorityScore": 18.9,
-      "status": "deferred",
-      "createdAt": "2026-10-11",
-      "dedupe": {
-        "verdict": "ok",
-        "advice": "",
-        "related": []
-      },
-      "deferredAt": "2026-10-11",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
       "slug": "seed-rekvizity-kassovogo-cheka-v-kafe-chto-obyazatelno-po-54-fz",
       "title": "Реквизиты кассового чека в кафе: что обязательно по 54-ФЗ",
       "entity": "54-фз",
@@ -5423,7 +5256,7 @@
       "demand": {
         "status": "collected",
         "phrase": "реквизиты чека ффд 1.2",
-        "count": 87,
+        "count": 91,
         "match": "broad",
         "region": "225",
         "periodStart": null,
@@ -5434,7 +5267,7 @@
           "exactDatesVerified": false
         }
       },
-      "priorityScore": 18.4,
+      "priorityScore": 18.5,
       "status": "deferred",
       "createdAt": "2026-10-11",
       "dedupe": {
@@ -6360,6 +6193,40 @@
       },
       "deferredAt": "2026-10-14",
       "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "ens-shtrafy-i-otvetstvennost-v-2027-godu",
+      "title": "Енс: штрафы и ответственность в 2027 году",
+      "keywords": [
+        "штраф енс",
+        "енс ответственность"
+      ],
+      "entity": "енс",
+      "intent": "fines",
+      "format": "reference",
+      "segment": "none",
+      "score": 12,
+      "status": "deferred",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Штраф за работу без ТС ПИоТ в 2026: размеры, статья КоАП, как избежать». Обязательна ссылка на /blog/2026-05-01-ts-piot-shtrafy/ и разведение целевых запросов.",
+        "related": [
+          "2026-05-01-ts-piot-shtrafy",
+          "2026-08-10-gis-epd-shtrafy-i-otvetstvennost-v-2026-godu",
+          "2026-08-10-markirovka-molochnoy-produkcii-shtrafy-i-otvetstvennost-v-2026-godu"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 12,
+      "deferredAt": "2026-10-29",
+      "deferredReason": "buffer-rebalanced",
+      "previousSlug": "2026-08-10-ens-shtrafy-i-otvetstvennost-v-2026-godu",
+      "updatedAt": "2026-12-24"
     },
     {
       "slug": "kedo-shtrafy-i-otvetstvennost-v-2027-godu",
@@ -8023,6 +7890,34 @@
       "deferredReason": "buffer-rebalanced",
       "previousSlug": "2026-08-10-malyy-biznes-shtrafy-i-otvetstvennost-v-2026-godu",
       "updatedAt": "2026-12-24"
+    },
+    {
+      "slug": "seed-prosrochennyy-fiskalnyy-nakopitel-shtraf-i-chto-delat",
+      "title": "Просроченный фискальный накопитель: штраф и что делать",
+      "entity": "фискальный накопитель",
+      "keywords": [
+        "закончился фискальный накопитель что делать",
+        "штрафы за фискальный накопитель"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "howto",
+      "score": 8,
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 8,
+      "status": "deferred",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-11",
+      "deferredReason": "buffer-rebalanced"
     },
     {
       "slug": "seed-etrn-dlya-gruzootpravitelya-podgotovka-otpravki-i-peredacha-dokumenta-perevozchi",
@@ -10494,6 +10389,34 @@
       },
       "priorityScore": 5.3,
       "deferredAt": "2026-10-04",
+      "deferredReason": "buffer-rebalanced"
+    },
+    {
+      "slug": "seed-otchetnost-ip-na-usn-chto-i-kogda-sdavat",
+      "title": "Отчётность ИП на УСН: что и когда сдавать",
+      "entity": "усн",
+      "keywords": [
+        "отчетность ип на усн в 2026",
+        "отчетность ип усн без работников 2026"
+      ],
+      "intent": "seed",
+      "segment": "none",
+      "format": "checklist",
+      "score": 2.2,
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 2.2,
+      "status": "deferred",
+      "createdAt": "2026-10-11",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "deferredAt": "2026-10-11",
       "deferredReason": "buffer-rebalanced"
     }
   ]

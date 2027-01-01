@@ -1,0 +1,182 @@
+{
+  "runId": "2027-01-01-323a433c",
+  "date": "2027-01-01",
+  "kind": "day",
+  "createdAt": "2027-01-01T07:13:35.635Z",
+  "updatedAt": "2027-01-01T07:23:13.003Z",
+  "stages": {
+    "planned": {
+      "at": "2027-01-01T07:13:36.125Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 3,
+        "todayTarget": 3,
+        "debt": 2
+      }
+    },
+    "written": {
+      "at": "2027-01-01T07:21:27.551Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2027-01-01T07:23:12.959Z",
+      "publicationCapacity": {
+        "day": "2027-01-01",
+        "slotsRemaining": 90,
+        "needed": 66,
+        "impossible": false,
+        "shortfall": 0,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 2,
+            "remaining": 53
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 1,
+            "remaining": 13
+          }
+        }
+      },
+      "published": 3,
+      "acceptedWaiting": 8,
+      "results": [
+        {
+          "slug": "2026-05-01-markirovka-molochki-msb",
+          "status": "release_rejected",
+          "score": 100,
+          "detail": "claim-evidence: текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+          "blockers": [
+            "claim-evidence"
+          ],
+          "failedChecks": [
+            {
+              "id": "claim-evidence",
+              "ok": false,
+              "weight": 0,
+              "detail": "текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/"
+            }
+          ],
+          "duplication": {
+            "slug": "2026-05-01-markirovka-piva-roznica",
+            "body": 0.02,
+            "topic": 0.21276706556273578,
+            "verdict": "ok"
+          },
+          "checkedAt": "2027-01-01T07:22:23.037Z"
+        },
+        {
+          "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+          "status": "release_rejected",
+          "score": 100,
+          "detail": "claim-evidence: текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/",
+          "blockers": [
+            "claim-evidence"
+          ],
+          "failedChecks": [
+            {
+              "id": "claim-evidence",
+              "ok": false,
+              "weight": 0,
+              "detail": "текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/3824bbacc6e85f19f12895b0ee20f3bbae92f439/"
+            }
+          ],
+          "duplication": {
+            "slug": "2026-05-01-ofd-dlya-ts-piot",
+            "body": 0.01,
+            "topic": 0,
+            "verdict": "ok"
+          },
+          "checkedAt": "2027-01-01T07:22:25.537Z"
+        },
+        {
+          "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+          "status": "release_rejected",
+          "score": 91,
+          "detail": "dates: pubDate нового материала должен совпадать с датой прохода: 2026-12-25",
+          "blockers": [
+            "dates"
+          ],
+          "failedChecks": [
+            {
+              "id": "dates",
+              "ok": false,
+              "weight": 10,
+              "detail": "pubDate нового материала должен совпадать с датой прохода: 2026-12-25"
+            }
+          ],
+          "duplication": {
+            "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+            "body": 0.02,
+            "topic": 0.14465102819991493,
+            "verdict": "ok"
+          },
+          "checkedAt": "2027-01-01T07:22:26.172Z"
+        },
+        {
+          "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "2026-05-01-markirovka-piva-roznica",
+          "status": "published",
+          "score": 100
+        },
+        {
+          "slug": "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "2026-05-03-atol-30f-obzor",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 1,
+        "orphansBefore": 20,
+        "orphansAfter": 20
+      }
+    },
+    "built": {
+      "at": "2027-01-01T07:23:12.957Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "990e30750e3cd812d5553c9796dddad8d4a9f8855c976a8b45355f266b41601e",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2027-01-01T07:13:36.125Z"
+    },
+    {
+      "stage": "written",
+      "at": "2027-01-01T07:21:27.551Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2027-01-01T07:23:12.959Z"
+    },
+    {
+      "stage": "built",
+      "at": "2027-01-01T07:23:13.002Z"
+    }
+  ],
+  "meta": {}
+}
