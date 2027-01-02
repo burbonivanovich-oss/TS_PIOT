@@ -3,9 +3,9 @@
   "startedAt": "2026-08-10",
   "month": "2027-01",
   "counters": {
-    "new": 3,
+    "new": 8,
     "rewrite": 2,
-    "published": 3,
+    "published": 5,
     "blockedDupes": 0,
     "quarantined": 0,
     "infraReleases": 0
@@ -40,7 +40,7 @@
       "quarantined": 0
     }
   ],
-  "lastRunAt": "2027-01-01T07:23:13.056Z",
+  "lastRunAt": "2027-01-02T02:36:14.082Z",
   "lastMigration": {
     "at": "2026-09-13T19:07:00.147Z",
     "actions": 6,

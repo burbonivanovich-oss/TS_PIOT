@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "dry": false,
   "inserted": 1,
   "touched": 1,
-  "orphansBefore": 20,
-  "orphansAfter": 20,
+  "orphansBefore": 22,
+  "orphansAfter": 22,
   "plan": [
     {
-      "slug": "2026-05-03-egais-zhurnal-roznichnoy-prodazhi",
-      "outboundBefore": 3,
+      "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+      "outboundBefore": 4,
       "additions": [
         {
-          "target": "2026-05-01-markirovka-piva-roznica",
-          "anchor": "маркировка пива",
-          "relevance": 0.47,
-          "offset": 1177,
-          "length": 15,
-          "line": "Данные передаются по каждому обособленному подразделению (торговой точке) отдельно. Розничная продаж"
+          "target": "2026-05-01-chto-takoe-fn",
+          "anchor": "фискальный накопитель",
+          "relevance": 0.54,
+          "offset": 1196,
+          "length": 21,
+          "line": "Для налоговой главный предмет такой проверки — касса. Инспектор смотрит, пробит ли чек, совпадает ли"
         }
       ]
     }

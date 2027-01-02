@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2027-01-01T07:13:36.144Z",
-  "date": "2027-01-01",
-  "runId": "2027-01-01-323a433c",
+  "generatedAt": "2027-01-02T02:19:21.126Z",
+  "date": "2027-01-02",
+  "runId": "2027-01-02-da89735f",
   "capacity": {
     "month": "2027-01",
-    "done": 0,
+    "done": 3,
     "monthlyTarget": 55,
-    "totalDone": 0,
+    "totalDone": 5,
     "totalTarget": 69,
-    "expectedByToday": 2,
-    "debt": 2,
+    "expectedByToday": 4,
+    "debt": 1,
     "todayTarget": 3,
     "inFlight": 0,
     "freeSlots": 4,
-    "remaining": 61,
+    "remaining": 58,
     "canTake": 3,
     "byKind": {
       "new": {
         "target": 55,
-        "done": 0,
+        "done": 3,
         "active": 0,
-        "carriedAccepted": 7,
-        "expectedByToday": 2,
-        "debt": 2,
-        "remaining": 48
+        "carriedAccepted": 5,
+        "expectedByToday": 4,
+        "debt": 1,
+        "remaining": 47
       },
       "rewrite": {
         "target": 14,
-        "done": 0,
+        "done": 2,
         "active": 0,
         "carriedAccepted": 1,
-        "expectedByToday": 0,
+        "expectedByToday": 1,
         "debt": 0,
-        "remaining": 13
+        "remaining": 11
       }
     },
     "takeByKind": {
-      "new": 1,
-      "rewrite": 2
+      "new": 3,
+      "rewrite": 0
     },
     "urgentRewriteSlots": 0,
     "buffer": {
@@ -54,13 +54,59 @@
       "kind": "new",
       "linkTargets": [],
       "reasons": [],
-      "slug": "seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey",
-      "title": "Акцизная марка: как проверить алкоголь перед продажей",
+      "slug": "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy",
+      "title": "ЕФС-1 в СФР: сроки сдачи, договоры ГПХ и штрафы",
       "keywords": [
-        "проверить акцизную марку",
-        "проверка акцизной марки"
+        "ефс по договору гпх",
+        "ефс 1 на аусн"
       ],
-      "entity": "акцизная марка",
+      "entity": "сфр",
+      "intent": "seed",
+      "format": "checklist",
+      "segment": "none",
+      "dedupe": {
+        "verdict": "ok",
+        "advice": "",
+        "related": []
+      },
+      "targetFile": "src/content/blog/seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy.md",
+      "runId": "2027-01-02-da89735f"
+    },
+    {
+      "kind": "new",
+      "linkTargets": [],
+      "reasons": [],
+      "slug": "operator-edo-kak-vybrat-i-pereyti-k-drugomu",
+      "title": "Оператор ЭДО: как выбрать и перейти к другому",
+      "keywords": [
+        "оператор эдо",
+        "операторы эдо"
+      ],
+      "entity": "ЭДО",
+      "intent": "seed",
+      "format": "comparison",
+      "segment": "none",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Смена ОФД: пошаговая инструкция на онлайн-кассе». Обязательна ссылка на /blog/2026-06-27-smena-ofd-instrukciya/ и разведение целевых запросов.",
+        "related": [
+          "2026-06-27-smena-ofd-instrukciya"
+        ]
+      },
+      "targetFile": "src/content/blog/operator-edo-kak-vybrat-i-pereyti-k-drugomu.md",
+      "runId": "2027-01-02-da89735f"
+    },
+    {
+      "kind": "new",
+      "linkTargets": [],
+      "reasons": [],
+      "slug": "seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya",
+      "title": "Лицензия на алкоголь для кафе: стоимость и сроки получения",
+      "keywords": [
+        "лицензия на алкоголь для кафе",
+        "сколько стоит лицензия на алкоголь"
+      ],
+      "entity": "лицензия на алкоголь",
       "intent": "seed",
       "format": "howto",
       "segment": "none",
@@ -69,51 +115,8 @@
         "advice": "",
         "related": []
       },
-      "targetFile": "src/content/blog/seed-akciznaya-marka-kak-proverit-alkogol-pered-prodazhey.md",
-      "runId": "2027-01-01-323a433c"
-    },
-    {
-      "kind": "rewrite",
-      "slug": "2026-05-01-markirovka-piva-roznica",
-      "title": "Маркировка пива в рознице: пошаговая настройка в 2026",
-      "reasons": [
-        "С апреля 2026: нет сохранённой содержательной сверки утверждения",
-        "с 01.07.2026: нет сохранённой содержательной сверки утверждения",
-        "С 1 марта 2025: нет сохранённой содержательной сверки утверждения",
-        "с 1 марта 2025: нет сохранённой содержательной сверки утверждения",
-        "До апреля 2026: нет сохранённой содержательной сверки утверждения",
-        "с 01.04.2024: нет сохранённой содержательной сверки утверждения",
-        "с 1 апреля 2026: нет сохранённой содержательной сверки утверждения",
-        "№ 171-ФЗ: нет сохранённой содержательной сверки утверждения",
-        "не обновлялась 227 дн.",
-        "reviewDate просрочен на 150 дн.",
-        "Проверить пересечение с /blog/2026-05-01-egais-chto-eto/; сигнал watch не доказывает дубль.",
-        "2027-01-01: новые товарные группы"
-      ],
-      "score": 133,
-      "factCorrections": [],
-      "targetFile": "src/content/blog/2026-05-01-markirovka-piva-roznica.md",
-      "runId": "2027-01-01-323a433c"
-    },
-    {
-      "kind": "rewrite",
-      "slug": "2026-05-03-atol-30f-obzor",
-      "title": "АТОЛ 30Ф: обзор фискального регистратора",
-      "reasons": [
-        "с 28 декабря 2025: нет сохранённой содержательной сверки утверждения",
-        "до 1 июля 2026: нет сохранённой содержательной сверки утверждения",
-        "с 1 июля 2020: нет сохранённой содержательной сверки утверждения",
-        "с 1 января 2021: нет сохранённой содержательной сверки утверждения",
-        "ст. 4.1: нет сохранённой содержательной сверки утверждения",
-        "не обновлялась 227 дн.",
-        "reviewDate просрочен на 148 дн.",
-        "Проверить пересечение с /blog/2026-05-03-atol-27f-obzor/; сигнал watch не доказывает дубль.",
-        "2027-01-01: новые товарные группы"
-      ],
-      "score": 133,
-      "factCorrections": [],
-      "targetFile": "src/content/blog/2026-05-03-atol-30f-obzor.md",
-      "runId": "2027-01-01-323a433c"
+      "targetFile": "src/content/blog/seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya.md",
+      "runId": "2027-01-02-da89735f"
     }
   ],
   "skipped": []

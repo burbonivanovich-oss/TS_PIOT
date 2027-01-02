@@ -1,0 +1,65 @@
+{
+  "slug": "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy",
+  "checkedAt": "2027-01-02T02:27:17.266Z",
+  "method": "substantive-primary-source-review",
+  "passed": true,
+  "scope": "Закон № 27-ФЗ, ст. 8, 11, 17 (ред. 30.11.2026); закон № 125-ФЗ, ст. 24 (ред. 30.11.2026); ст. 15.33.2 КоАП; приказ СФР № 1462 (ред. 15.04.2026), порядок заполнения; новость КонсультантПлюс о проекте ЕФС-2. Обложка просмотрена: подписание договора.",
+  "npa": [
+    {
+      "kind": "koap",
+      "number": "15.33.2",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/61c5a1d520a326c0a8396c3e5a73c2b527ee776a/",
+      "scope": "Ст. 15.33.2 КоАП"
+    },
+    {
+      "kind": "fz",
+      "number": "27",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_9839/174c0129ec03ec20df9d00e8be07d3090651cc43/",
+      "scope": "Закон № 27-ФЗ"
+    },
+    {
+      "kind": "fz",
+      "number": "125",
+      "exists": true,
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_19559/7dc5fe67b021a5a0a406ae780613f225a9f6d7a7/",
+      "scope": "Закон № 125-ФЗ"
+    }
+  ],
+  "summary": {
+    "overallStatus": "pass",
+    "criticalIssues": 0,
+    "note": "Снимки источников сохранены в claim-evidence."
+  },
+  "results": [
+    {
+      "id": "e1",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_9839/f52df7bb969f939b2e9c40a76671111f8a941d9c/",
+      "detail": "Примечание к ст. 8 закона № 27-ФЗ со ссылкой на закон № 357-ФЗ: срок сведений о спецоценке и медосмотрах для страхователей в 2027 году."
+    },
+    {
+      "id": "e2",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_9839/1442fb4b47637bbdb6a9d88f79146e34679923b5/",
+      "detail": "Ст. 17 закона № 27-ФЗ: непредставление или недостоверность сведений п. 2 ст. 11, кроме кадровых (пп. 4); договоры ГПХ и стаж входят."
+    },
+    {
+      "id": "e3",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_9839/1442fb4b47637bbdb6a9d88f79146e34679923b5/",
+      "detail": "Ст. 17 закона № 27-ФЗ: несоблюдение обязательной электронной формы, страхователь."
+    },
+    {
+      "id": "e4",
+      "status": "match",
+      "action": "keep",
+      "source": "https://www.consultant.ru/document/cons_doc_LAW_34661/61c5a1d520a326c0a8396c3e5a73c2b527ee776a/",
+      "detail": "Ч. 2 ст. 15.33.2 КоАП: сведения о трудовой деятельности, должностные лица; по примечанию не применяется к ИП."
+    }
+  ]
+}

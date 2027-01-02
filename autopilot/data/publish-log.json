@@ -14,6 +14,10 @@
       "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
       "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator",
       "2026-05-01-markirovka-piva-roznica"
+    ],
+    "2027-01-02": [
+      "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+      "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1"
     ]
   },
   "kinds": {
@@ -31,6 +35,10 @@
       "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha": "new",
       "limity-usn-na-2027-god-dohod-nds-i-koefficient-deflyator": "new",
       "2026-05-01-markirovka-piva-roznica": "rewrite"
+    },
+    "2027-01-02": {
+      "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit": "new",
+      "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1": "new"
     }
   }
 }

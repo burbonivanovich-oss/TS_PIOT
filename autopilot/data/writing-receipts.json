@@ -307,6 +307,27 @@
       "sha256": "50a157156d92ee9ab74a088dced8201550ef9872ee7027c71272d1ae24519653",
       "runId": "2027-01-01-323a433c",
       "at": "2027-01-01T07:21:27.533Z"
+    },
+    "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy": {
+      "kind": "new",
+      "attempt": "2027-01-02T02:19:20.983Z/0/0",
+      "sha256": "d462138a9d9796a1384ff078af152e2afe133fa10082d128c9bf51c8b0a81b4b",
+      "runId": "2027-01-02-da89735f",
+      "at": "2027-01-02T02:27:24.190Z"
+    },
+    "operator-edo-kak-vybrat-i-pereyti-k-drugomu": {
+      "kind": "new",
+      "attempt": "2027-01-02T02:19:21.026Z/0/0",
+      "sha256": "e4373da01384eaef2fde923947fdafa50c0b333c22b7a8ecfdd0e3a640e2f8b0",
+      "runId": "2027-01-02-da89735f",
+      "at": "2027-01-02T02:27:24.319Z"
+    },
+    "seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya": {
+      "kind": "new",
+      "attempt": "2027-01-02T02:19:21.050Z/0/0",
+      "sha256": "6cfe8dd1b5111c891f801c186292437a0ee8cd6120db525ff18541a30083e1d0",
+      "runId": "2027-01-02-da89735f",
+      "at": "2027-01-02T02:27:24.423Z"
     }
   }
 }

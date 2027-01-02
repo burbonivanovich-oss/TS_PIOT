@@ -1159,14 +1159,14 @@
         }
       },
       "priorityScore": 67.2,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-10-14",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2027-01-02"
     },
     {
       "slug": "seed-elektronnaya-otchetnost-dlya-ip-i-ooo-kak-podklyuchit",
@@ -1339,14 +1339,14 @@
         }
       },
       "priorityScore": 98.9,
-      "status": "accepted_waiting_release",
+      "status": "released",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
       },
-      "updatedAt": "2026-12-26"
+      "updatedAt": "2027-01-02"
     },
     {
       "slug": "raschetnyy-schet-dlya-ip-nuzhen-li-on-i-kak-otkryt",
@@ -1485,13 +1485,14 @@
         }
       },
       "priorityScore": 60.9,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2027-01-02"
     },
     {
       "slug": "operator-edo-kak-vybrat-i-pereyti-k-drugomu",
@@ -1520,7 +1521,7 @@
         }
       },
       "priorityScore": 60.8,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-12-24",
       "dedupe": {
         "verdict": "warn",
@@ -1528,7 +1529,8 @@
         "related": [
           "2026-06-27-smena-ofd-instrukciya"
         ]
-      }
+      },
+      "updatedAt": "2027-01-02"
     },
     {
       "slug": "seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya",
@@ -1557,13 +1559,14 @@
         }
       },
       "priorityScore": 59.9,
-      "status": "planned",
+      "status": "accepted_waiting_release",
       "createdAt": "2026-10-11",
       "dedupe": {
         "verdict": "ok",
         "advice": "",
         "related": []
-      }
+      },
+      "updatedAt": "2027-01-02"
     },
     {
       "slug": "identifikator-edo-gde-nayti-i-kak-peredat-kontragentu",
@@ -3775,6 +3778,35 @@
       "priorityScore": 30.6
     },
     {
+      "slug": "2026-08-10-markirovka-odezhdy-chto-eto-i-zachem-nuzhno-obschepitu",
+      "title": "Маркировка одежды: что это и зачем нужно общепиту",
+      "keywords": [
+        "что такое маркировка одежды",
+        "маркировка одежды",
+        "маркировка одежды  общепиту"
+      ],
+      "entity": "маркировка одежды",
+      "intent": "what",
+      "format": "explainer",
+      "segment": "horeca",
+      "score": 30.6,
+      "status": "planned",
+      "createdAt": "2026-08-10",
+      "dedupe": {
+        "verdict": "warn",
+        "advice": "Сузить угол: пересечение с «Маркировка воды: что это и зачем нужно общепиту». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu/ и разведение целевых запросов.",
+        "related": [
+          "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu"
+        ]
+      },
+      "demand": {
+        "status": "not_collected",
+        "count": null,
+        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
+      },
+      "priorityScore": 30.6
+    },
+    {
       "slug": "dogovor-po-edo-kak-podpisat-elektronnoy-podpisyu",
       "title": "Договор по ЭДО: как подписать электронной подписью",
       "entity": "ЭДО",
@@ -3987,37 +4019,6 @@
       "intent": "what",
       "format": "explainer",
       "segment": "pharmacy",
-      "score": 30.6,
-      "status": "deferred",
-      "createdAt": "2026-08-10",
-      "dedupe": {
-        "verdict": "warn",
-        "advice": "Сузить угол: пересечение с «Маркировка воды: что это и зачем нужно общепиту». Обязательна ссылка на /blog/2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu/ и разведение целевых запросов.",
-        "related": [
-          "2026-08-10-markirovka-vody-chto-eto-i-zachem-nuzhno-obschepitu"
-        ]
-      },
-      "demand": {
-        "status": "not_collected",
-        "count": null,
-        "reason": "Нет свежей выборки с совпадающим запросом и регионом"
-      },
-      "priorityScore": 30.6,
-      "deferredAt": "2026-10-04",
-      "deferredReason": "buffer-rebalanced"
-    },
-    {
-      "slug": "2026-08-10-markirovka-odezhdy-chto-eto-i-zachem-nuzhno-obschepitu",
-      "title": "Маркировка одежды: что это и зачем нужно общепиту",
-      "keywords": [
-        "что такое маркировка одежды",
-        "маркировка одежды",
-        "маркировка одежды  общепиту"
-      ],
-      "entity": "маркировка одежды",
-      "intent": "what",
-      "format": "explainer",
-      "segment": "horeca",
       "score": 30.6,
       "status": "deferred",
       "createdAt": "2026-08-10",

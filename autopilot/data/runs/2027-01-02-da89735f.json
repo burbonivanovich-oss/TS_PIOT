@@ -1,0 +1,158 @@
+{
+  "runId": "2027-01-02-da89735f",
+  "date": "2027-01-02",
+  "kind": "day",
+  "createdAt": "2027-01-02T02:19:19.884Z",
+  "updatedAt": "2027-01-02T02:36:13.941Z",
+  "stages": {
+    "planned": {
+      "at": "2027-01-02T02:19:21.105Z",
+      "orderCount": 3,
+      "skipped": 0,
+      "capacity": {
+        "canTake": 3,
+        "todayTarget": 3,
+        "debt": 1
+      }
+    },
+    "written": {
+      "at": "2027-01-02T02:27:24.442Z",
+      "delivered": 3,
+      "meaning": "bytes delivered; gates not passed yet"
+    },
+    "gated": {
+      "at": "2027-01-02T02:36:13.336Z",
+      "publicationCapacity": {
+        "day": "2027-01-02",
+        "slotsRemaining": 88,
+        "needed": 64,
+        "impossible": false,
+        "shortfall": 0,
+        "byKind": {
+          "new": {
+            "target": 55,
+            "published": 4,
+            "remaining": 51
+          },
+          "rewrite": {
+            "target": 14,
+            "published": 1,
+            "remaining": 13
+          }
+        }
+      },
+      "published": 2,
+      "acceptedWaiting": 9,
+      "results": [
+        {
+          "slug": "2026-05-01-markirovka-molochki-msb",
+          "status": "release_rejected",
+          "score": 100,
+          "detail": "claim-evidence: текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/",
+          "blockers": [
+            "claim-evidence"
+          ],
+          "failedChecks": [
+            {
+              "id": "claim-evidence",
+              "ok": false,
+              "weight": 0,
+              "detail": "текст первоисточника изменился; нужна содержательная сверка: https://www.consultant.ru/document/cons_doc_LAW_34661/c8a8c13d283fa3416f79b91b3f36da068225c15b/"
+            }
+          ],
+          "duplication": {
+            "slug": "2026-05-01-markirovka-piva-roznica",
+            "body": 0.02,
+            "topic": 0.21332672865763624,
+            "verdict": "ok"
+          },
+          "checkedAt": "2027-01-02T02:32:37.265Z"
+        },
+        {
+          "slug": "ausn-v-2027-godu-komu-podhodit-i-kak-pereyti",
+          "status": "release_rejected",
+          "score": 91,
+          "detail": "dates: pubDate нового материала должен совпадать с датой прохода: 2026-12-25",
+          "blockers": [
+            "dates"
+          ],
+          "failedChecks": [
+            {
+              "id": "dates",
+              "ok": false,
+              "weight": 10,
+              "detail": "pubDate нового материала должен совпадать с датой прохода: 2026-12-25"
+            }
+          ],
+          "duplication": {
+            "slug": "patent-dlya-ip-na-2027-god-limit-dohoda-i-podacha",
+            "body": 0.02,
+            "topic": 0.15621119236996045,
+            "verdict": "ok"
+          },
+          "checkedAt": "2027-01-02T02:32:37.684Z"
+        },
+        {
+          "slug": "seed-kontrolnaya-zakupka-fns-kak-prohodit-proverka-kassy-i-chto-grozit",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "vznosy-ip-za-sebya-v-2027-godu-summa-sroki-i-1",
+          "status": "published",
+          "score": 100,
+          "detail": "из очереди ожидания"
+        },
+        {
+          "slug": "seed-efs-1-v-sfr-sroki-sdachi-dogovory-gph-i-shtrafy",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "operator-edo-kak-vybrat-i-pereyti-k-drugomu",
+          "status": "accepted_waiting_release",
+          "score": 100
+        },
+        {
+          "slug": "seed-licenziya-na-alkogol-dlya-kafe-stoimost-i-sroki-polucheniya",
+          "status": "accepted_waiting_release",
+          "score": 100
+        }
+      ],
+      "links": {
+        "linksInserted": 1,
+        "orphansBefore": 22,
+        "orphansAfter": 22
+      }
+    },
+    "built": {
+      "at": "2027-01-02T02:36:13.239Z",
+      "checked": true,
+      "ok": true,
+      "code": 0,
+      "corpusSha256": "fe59078626d31acabc38f7dc2a6c1134d2282975a27636cc8388b78828776ee5",
+      "scope": "blog Markdown/MDX bytes at build start"
+    }
+  },
+  "orders": [],
+  "history": [
+    {
+      "stage": "planned",
+      "at": "2027-01-02T02:19:21.105Z"
+    },
+    {
+      "stage": "written",
+      "at": "2027-01-02T02:27:24.442Z"
+    },
+    {
+      "stage": "gated",
+      "at": "2027-01-02T02:36:13.336Z"
+    },
+    {
+      "stage": "built",
+      "at": "2027-01-02T02:36:13.940Z"
+    }
+  ],
+  "meta": {}
+}
