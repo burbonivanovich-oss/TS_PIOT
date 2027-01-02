@@ -3,7 +3,7 @@
   "date": "2027-01-02",
   "kind": "day",
   "createdAt": "2027-01-02T02:19:19.884Z",
-  "updatedAt": "2027-01-02T02:36:13.941Z",
+  "updatedAt": "2027-01-02T02:40:32.134Z",
   "stages": {
     "planned": {
       "at": "2027-01-02T02:19:21.105Z",
@@ -133,6 +133,12 @@
       "code": 0,
       "corpusSha256": "fe59078626d31acabc38f7dc2a6c1134d2282975a27636cc8388b78828776ee5",
       "scope": "blog Markdown/MDX bytes at build start"
+    },
+    "committed": {
+      "at": "2027-01-02T02:40:32.130Z",
+      "commit": "5ec8b27ca9cc6da865ea9b0f40aacb2af41b056a",
+      "tree": "182072030f9de7c0ba8eab89c28781bb1aab93fa",
+      "stateOnly": false
     }
   },
   "orders": [],
@@ -152,6 +158,10 @@
     {
       "stage": "built",
       "at": "2027-01-02T02:36:13.940Z"
+    },
+    {
+      "stage": "committed",
+      "at": "2027-01-02T02:40:32.130Z"
     }
   ],
   "meta": {}
